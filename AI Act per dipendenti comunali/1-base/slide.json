@@ -1,0 +1,512 @@
+{
+ "stile": "aziendale_scuro",
+ "corso": "L'AI Act nel Comune · Livello base",
+ "slides": [
+  {
+   "tipo": "copertina",
+   "livello": "Livello base",
+   "titolo": "L'AI Act nel Comune",
+   "sottotitolo": "Le basi per usare l'intelligenza artificiale in modo corretto",
+   "dati": "Formazione per il personale comunale · Giovanni D'Addabbo · dicembre 2026",
+   "note": "Presentazione del docente e dei partecipanti. Chiedere a ciascuno se usa già strumenti di IA, al lavoro o a casa. Durata complessiva: 6 ore. Il corso è una delle misure formative richieste dall'art. 14, comma 3, della L. 132/2025."
+  },
+  {
+   "tipo": "obiettivi",
+   "titolo": "Alla fine saprai",
+   "punti": [
+    "Riconoscere un sistema di IA (criterio dell'inferenza)",
+    "Descrivere i quattro livelli di rischio",
+    "Riconoscere pratiche vietate e ambiti ad alto rischio",
+    "Distinguere fornitore e deployer",
+    "Applicare le regole di trasparenza verso il cittadino",
+    "Usare l'IA generativa in ufficio in modo sicuro"
+   ],
+   "note": "Sono i sette obiettivi del libro, raggruppati. Libro: Come usare questo libro."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 0,
+   "titolo": "Le fonti in due pagine",
+   "sottotitolo": "Capitolo 0"
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Regolamento o direttiva?",
+   "sinistra": {
+    "titolo": "Regolamento (es. AI Act, GDPR)",
+    "punti": [
+     "Vincola in tutti i suoi elementi",
+     "Direttamente applicabile",
+     "Regole uguali in tutta l'UE"
+    ]
+   },
+   "destra": {
+    "titolo": "Direttiva",
+    "punti": [
+     "Vincola sul risultato",
+     "Va recepita con legge nazionale",
+     "Regole simili, non identiche"
+    ]
+   },
+   "note": "Caso: la collega che dice 'finché l'Italia non lo recepisce non vale'. Risposta: falso, l'AI Act è un regolamento, vale anche per il Comune. La L. 132/2025 lo affianca e va interpretata in conformità (art. 1, c. 2). Tempo: 10 minuti. Libro cap. 0."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 1,
+   "titolo": "Che cos'è un sistema di IA",
+   "sottotitolo": "Capitolo 1"
+  },
+  {
+   "tipo": "definizione",
+   "termine": "Sistema di IA (art. 3, punto 1)",
+   "definizione": "Sistema automatizzato, con livelli di autonomia variabili, che per obiettivi espliciti o impliciti deduce dall'input come generare output (previsioni, contenuti, raccomandazioni, decisioni) che influenzano ambienti fisici o virtuali.",
+   "in_parole": "Un software che ha imparato dai dati come arrivare al risultato: nessuno ha scritto tutte le regole che usa.",
+   "note": "Il cuore è l'inferenza. Il considerando 12 esclude i sistemi basati solo su regole scritte da persone. Libro cap. 1."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "È un sistema di IA?",
+   "intestazioni": [
+    "Strumento",
+    "IA?",
+    "Perché"
+   ],
+   "righe": [
+    [
+     "Foglio di calcolo per i punteggi",
+     "No",
+     "Formule scritte da persone"
+    ],
+    [
+     "Software che smista le PEC, addestrato",
+     "Sì",
+     "Ha imparato dai casi passati"
+    ],
+    [
+     "Chatbot a risposte preimpostate",
+     "No",
+     "Regole fisse per parole chiave"
+    ],
+    [
+     "Chatbot generativo",
+     "Sì",
+     "Modello linguistico addestrato"
+    ],
+    [
+     "Gestionale con 300 regole scritte",
+     "No",
+     "Complesso, ma senza inferenza"
+    ]
+   ],
+   "note": "Far votare l'aula riga per riga prima di mostrare le risposte. Errore tipico: complesso = IA. Ricordare che fuori dall'AI Act restano GDPR, L. 241/1990, CAD. Introdurre qui i modelli di IA per finalità generali: modelli addestrati su grandi quantità di dati, capaci di molti compiti, alla base dei chatbot generativi (libro cap. 1)."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Un software di videosorveglianza riconosce i veicoli che passano col rosso dopo essere stato addestrato su migliaia di filmati. È un sistema di IA?",
+   "opzioni": [
+    "A. Sì, perché ricava dagli esempi come riconoscere",
+    "B. No, perché è solo una telecamera"
+   ],
+   "note": "Risposta: A. C'è inferenza: il sistema ha imparato dai filmati. Libro cap. 1, domanda 2."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 2,
+   "titolo": "Perché una legge: l'approccio basato sul rischio",
+   "sottotitolo": "Capitolo 2"
+  },
+  {
+   "tipo": "punti",
+   "titolo": "I rischi dell'IA",
+   "punti": [
+    "Errori su larga scala",
+    "Discriminazioni (bias) imparate dai dati",
+    "Opacità: non si capisce il perché",
+    "Allucinazioni: risposte plausibili ma false",
+    "Sorveglianza e manipolazione"
+   ],
+   "note": "Raccontare il caso olandese dei sussidi per l'infanzia: famiglie accusate ingiustamente di frode anche con sistemi di analisi del rischio; governo dimissionario a gennaio 2021. Libro cap. 2."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "I quattro livelli di rischio",
+   "intestazioni": [
+    "Livello",
+    "Conseguenza",
+    "Esempio"
+   ],
+   "righe": [
+    [
+     "Inaccettabile",
+     "Vietato (art. 5)",
+     "Punteggio sociale dei cittadini"
+    ],
+    [
+     "Alto",
+     "Obblighi stringenti",
+     "Valutare chi ha diritto a un contributo"
+    ],
+    [
+     "Trasparenza",
+     "Informare (art. 50)",
+     "Chatbot per i cittadini"
+    ],
+    [
+     "Minimo",
+     "Nessun obbligo specifico",
+     "Filtro antispam"
+    ]
+   ],
+   "note": "Precisare che la piramide è una semplificazione: gli obblighi possono sommarsi. 'Minimo' non vuol dire senza regole."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Alfabetizzazione in materia di IA",
+   "punti": [
+    "AI Act art. 4: misure per sostenere le competenze del personale",
+    "Digital Omnibus 2026: niente livello garantito per ogni persona",
+    "L. 132/2025 art. 14 c. 3: misure formative obbligatorie per la PA",
+    "Questo corso è una di quelle misure"
+   ],
+   "note": "Il testo originale chiedeva di garantire 'nella misura del possibile' un livello sufficiente; dopo l'Omnibus si chiede di adottare misure di sostegno. Per il Comune la formazione resta necessaria per la legge italiana."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 3,
+   "titolo": "Ciò che è vietato",
+   "sottotitolo": "Capitolo 3"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Pratiche vietate più vicine al Comune",
+   "intestazioni": [
+    "Pratica (art. 5)",
+    "Esempio"
+   ],
+   "righe": [
+    [
+     "Punteggio sociale (lett. c)",
+     "Indice di affidabilità per l'asilo nido"
+    ],
+    [
+     "Emozioni al lavoro o a scuola (lett. f)",
+     "Telecamere che misurano lo stress allo sportello"
+    ],
+    [
+     "Biometria in tempo reale (lett. h)",
+     "Riconoscere i passanti in piazza"
+    ],
+    [
+     "Banche dati di volti (lett. e)",
+     "Scaricare foto dai social"
+    ],
+    [
+     "Deepfake sessuali (lett. b-bis)",
+     "Vietati dal 2 dicembre 2026"
+    ]
+   ],
+   "note": "Divieti in vigore dal 2 febbraio 2025; due nuovi divieti dal 2 dicembre 2026 (deepfake sessuali non consensuali e materiale pedopornografico). Il divieto vale anche per chi usa il sistema. Libro cap. 3."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Discussione",
+   "domanda": "Un sistema di IA abbassa il punteggio per gli alloggi pubblici a chi ha ricevuto segnalazioni dai vicini per rumori. È lecito?",
+   "opzioni": [
+    "A. Sì, premia chi rispetta le regole",
+    "B. No, è un punteggio sociale vietato"
+   ],
+   "note": "Risposta: B. Valuta il comportamento sociale e penalizza in un contesto scollegato e in modo sproporzionato (art. 5, lett. c)."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 4,
+   "titolo": "L'alto rischio in parole semplici",
+   "sottotitolo": "Capitolo 4"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Allegato III: gli ambiti del Comune",
+   "intestazioni": [
+    "Ambito",
+    "Esempio",
+    "Ufficio"
+   ],
+   "righe": [
+    [
+     "1. Biometria",
+     "Riconoscimento delle emozioni",
+     "Polizia locale"
+    ],
+    [
+     "3. Istruzione",
+     "Ammissione, valutazione",
+     "Servizi educativi"
+    ],
+    [
+     "4. Personale",
+     "Filtrare i curricula di un concorso",
+     "Personale"
+    ],
+    [
+     "5. Servizi pubblici essenziali",
+     "Ammissione ai contributi sociali",
+     "Servizi sociali"
+    ]
+   ],
+   "note": "Ammesso ma con obblighi. Non basta 'lavorare in un ufficio sensibile' per essere alto rischio; la deroga per i compiti di supporto si vede al livello medio. Obblighi dal 2 dicembre 2027; sistemi pubblici già in uso: entro il 2 agosto 2030. Libro cap. 4."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Se il sistema è ad alto rischio, il Comune deve",
+   "punti": [
+    "Usarlo secondo le istruzioni del fornitore",
+    "Affidare la sorveglianza umana a persone competenti",
+    "Inserire dati pertinenti e monitorare",
+    "Conservare i log, informare persone e lavoratori",
+    "Registrare l'uso e valutare l'impatto sui diritti"
+   ],
+   "note": "Sono gli obblighi del deployer (art. 26) e, per gli enti pubblici, registrazione (art. 49) e FRIA (art. 27): dettagli al livello medio."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 5,
+   "titolo": "Chi fa che cosa: fornitore e deployer",
+   "sottotitolo": "Capitolo 5"
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Ciascuno risponde di ciò che controlla",
+   "sinistra": {
+    "titolo": "Fornitore",
+    "punti": [
+     "Progetta e addestra il sistema",
+     "Qualità e rappresentatività dei dati",
+     "Documentazione e istruzioni",
+     "Controlli prima della vendita"
+    ]
+   },
+   "destra": {
+    "titolo": "Deployer (il Comune)",
+    "punti": [
+     "Usa secondo le istruzioni",
+     "Dati pertinenti in ingresso",
+     "Sorveglianza umana",
+     "Monitoraggio e segnalazione"
+    ]
+   },
+   "note": "Caso PEC che sbaglia con l'inglese: problema nei dati di addestramento (fornitore), ma il Comune deve accorgersene, segnalarlo e organizzare un controllo umano. Errore tipico: pensare che il Comune addestri il sistema."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Quando il Comune diventa fornitore",
+   "punti": [
+    "Sviluppa un sistema proprio e lo usa col suo nome",
+    "Mette il suo nome su un sistema ad alto rischio",
+    "Modifica in modo sostanziale un sistema ad alto rischio",
+    "Ne cambia lo scopo rendendolo ad alto rischio"
+   ],
+   "note": "Gli ultimi tre casi sono nell'art. 25, approfondito al livello medio. Messaggio: non riconfigurare un sistema per scopi diversi senza il responsabile e il RTD."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 6,
+   "titolo": "Trasparenza verso il cittadino",
+   "sottotitolo": "Capitolo 6"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Art. 50: chi deve informare",
+   "intestazioni": [
+    "Situazione",
+    "Chi",
+    "Che cosa"
+   ],
+   "righe": [
+    [
+     "Chatbot",
+     "Fornitore",
+     "Far sapere che è un'IA"
+    ],
+    [
+     "Contenuti sintetici",
+     "Fornitore",
+     "Marcatura leggibile da macchina"
+    ],
+    [
+     "Deepfake",
+     "Deployer",
+     "Dichiararlo"
+    ],
+    [
+     "Testi di interesse pubblico",
+     "Deployer",
+     "Dichiararli, salvo revisione umana"
+    ]
+   ],
+   "note": "Dal 2 agosto 2026. Il Comune verifica che l'avviso del chatbot ci sia e sia chiaro. Comunicato riletto e firmato: rientra nell'eccezione. L. 132/2025 art. 14 c. 1: conoscibilità e tracciabilità. Libro cap. 6."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Un comunicato scritto con l'IA, riletto e firmato dalla responsabile dell'ufficio stampa, va dichiarato come generato dall'IA (art. 50)?",
+   "opzioni": [
+    "A. Sì, sempre",
+    "B. No, c'è revisione umana con responsabilità editoriale"
+   ],
+   "note": "Risposta: B. Resta il principio di conoscibilità della L. 132/2025 e le indicazioni interne del Comune."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 7,
+   "titolo": "Usare l'IA generativa in ufficio",
+   "sottotitolo": "Capitolo 7"
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Il caso dell'istanza di accesso agli atti",
+   "testo": "Un istruttore incolla l'istanza, con dati personali, in un chatbot gratuito e firma la risposta.",
+   "passi": [
+    [
+     "Errore 1: dati personali in uno strumento non autorizzato",
+     "Il trasferimento avviene subito"
+    ],
+    [
+     "Errore 2: valutazione giuridica affidata all'IA",
+     "Decide la persona (L. 132/2025)"
+    ],
+    [
+     "Errore 3: citazione normativa inventata",
+     "Allucinazione non verificata"
+    ],
+    [
+     "Modo corretto: decide lui, usa strumenti autorizzati",
+     "Verifica le norme e firma"
+    ]
+   ],
+   "note": "Far individuare gli errori all'aula prima di mostrare i passi. Libro cap. 7."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Le sei regole",
+   "intestazioni": [
+    "Regola",
+    "Domanda da farsi"
+   ],
+   "righe": [
+    [
+     "1. Strumenti autorizzati",
+     "È indicato dal Comune?"
+    ],
+    [
+     "2. Niente dati personali o riservati",
+     "Si riconosce qualcuno?"
+    ],
+    [
+     "3. Verifica",
+     "Ho controllato norme e numeri?"
+    ],
+    [
+     "4. Decisione umana",
+     "Ho deciso io, con i miei criteri?"
+    ],
+    [
+     "5. Tracciabilità",
+     "Si ricostruisce l'uso dell'IA?"
+    ],
+    [
+     "6. Segnalazione",
+     "Ho visto errori ricorrenti?"
+    ]
+   ],
+   "note": "Regola 4: L. 132/2025 art. 14 c. 2, la persona resta l'unica responsabile. Codice di comportamento (DPR 62/2013, aggiornato 2023) sugli strumenti informatici."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 8,
+   "titolo": "Chi vigila e quando",
+   "sottotitolo": "Capitolo 8"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Le date da ricordare",
+   "intestazioni": [
+    "Data",
+    "Che cosa"
+   ],
+   "righe": [
+    [
+     "2 febbraio 2025",
+     "Divieti e alfabetizzazione"
+    ],
+    [
+     "2 agosto 2025",
+     "Modelli per finalità generali, sanzioni"
+    ],
+    [
+     "2 agosto 2026",
+     "Trasparenza (art. 50)"
+    ],
+    [
+     "2 dicembre 2026",
+     "Nuovi divieti sui deepfake sessuali"
+    ],
+    [
+     "2 dicembre 2027",
+     "Alto rischio (Allegato III)"
+    ],
+    [
+     "2 agosto 2030",
+     "Sistemi pubblici ad alto rischio già in uso"
+    ]
+   ],
+   "note": "Calendario dopo il Digital Omnibus (Reg. UE 2026/1744, in vigore dal 27 luglio 2026). L. 132/2025 in vigore dal 10 ottobre 2025. Vigilano ACN (vigilanza del mercato) e AgID (notifica); il Garante resta competente sui dati. Nel Comune: responsabile del servizio, RTD, DPO."
+  },
+  {
+   "tipo": "sintesi",
+   "titolo": "Da ricordare",
+   "punti": [
+    "Un sistema di IA ricava dai dati come arrivare al risultato; più alto è il rischio, più severe sono le regole",
+    "Alcuni usi sono vietati, altri ad alto rischio: il Comune, di norma deployer, ne risponde",
+    "Con l'IA generativa: strumenti autorizzati, niente dati personali, verifica, decide la persona"
+   ],
+   "prossimo": "Livello medio: classificare i sistemi e applicare gli obblighi del Comune",
+   "note": "Chiudere con il test di livello (60 minuti)."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Fonti",
+   "intestazioni": [
+    "Fonte",
+    "Dove trovarla"
+   ],
+   "righe": [
+    [
+     "AI Act, Reg. (UE) 2024/1689",
+     "EUR-Lex: data.europa.eu/eli/reg/2024/1689/oj"
+    ],
+    [
+     "Digital Omnibus, Reg. (UE) 2026/1744",
+     "EUR-Lex: data.europa.eu/eli/reg/2026/1744/oj"
+    ],
+    [
+     "GDPR, Reg. (UE) 2016/679",
+     "EUR-Lex: data.europa.eu/eli/reg/2016/679/oj"
+    ],
+    [
+     "L. 132/2025 e d.lgs. 179/2026",
+     "Normattiva: normattiva.it"
+    ],
+    [
+     "Linee guida AgID, Det. 169/2026",
+     "agid.gov.it/it/linee-guida"
+    ],
+    [
+     "Linee guida della Commissione (2025)",
+     "digital-strategy.ec.europa.eu"
+    ]
+   ],
+   "note": "Fonti verificate l'8 dicembre 2026 sui siti ufficiali. Elenco completo, con i link, nella sezione Fonti del libro. Prima di citare una norma in un atto, controllare il testo vigente."
+  }
+ ]
+}

@@ -1,0 +1,535 @@
+{
+ "stile": "aziendale_scuro",
+ "corso": "L'AI Act nel Comune · Livello medio",
+ "slides": [
+  {
+   "tipo": "copertina",
+   "livello": "Livello medio",
+   "titolo": "L'AI Act nel Comune",
+   "sottotitolo": "Classificare, acquisire e gestire i sistemi di IA",
+   "dati": "Responsabili di servizio e RUP · Giovanni D'Addabbo · dicembre 2026",
+   "note": "Durata 7 ore. Presentare il caso guida SostegnoCasa: software che propone punteggi per il contributo affitto. Tornerà in ogni capitolo."
+  },
+  {
+   "tipo": "obiettivi",
+   "titolo": "Alla fine saprai",
+   "punti": [
+    "Applicare definizione, ambito e art. 25",
+    "Classificare con art. 6 e Allegato III, deroga compresa",
+    "Applicare gli obblighi del deployer (art. 26, art. 86)",
+    "Impostare FRIA e DPIA e registrare l'uso",
+    "Scrivere i requisiti di un capitolato",
+    "Motivare un provvedimento assistito dall'IA"
+   ],
+   "note": "Sette obiettivi del livello medio, raggruppati. Libro: Come usare questo libro."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Correzione: non una piramide, ma blocchi di regole",
+   "punti": [
+    "Divieti (art. 5)",
+    "Alto rischio (capo III)",
+    "Trasparenza (art. 50)",
+    "Modelli per finalità generali (capo V)",
+    "Alfabetizzazione (art. 4)",
+    "Si applicano insieme allo stesso sistema"
+   ],
+   "note": "Ripasso del livello base (cap. 0 del libro medio) e correzione esplicita: classificare significa passare in rassegna tutti i blocchi."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 1,
+   "titolo": "Definizione e ambito con precisione",
+   "sottotitolo": "Capitolo 1"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "È IA? Tre casi del Comune",
+   "intestazioni": [
+    "Sistema",
+    "IA?",
+    "Perché"
+   ],
+   "righe": [
+    [
+     "SostegnoCasa: modello addestrato che stima un rischio",
+     "Sì",
+     "Ha ricavato dai dati fattori e pesi"
+    ],
+    [
+     "Graduatoria con punteggi del bando",
+     "No",
+     "Regole scritte da persone"
+    ],
+    [
+     "Previsione domande con media triennale",
+     "Di regola no",
+     "Previsione semplice (linee guida)"
+    ]
+   ],
+   "note": "Linee guida della Commissione, febbraio 2025: sette elementi della definizione; non vincolanti. Il nome commerciale non conta. La sperimentazione su casi reali non è esclusa dall'art. 2."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Art. 25: quando il Comune diventa fornitore",
+   "punti": [
+    "Mette il proprio nome su un sistema ad alto rischio",
+    "Lo modifica in modo sostanziale (resta ad alto rischio)",
+    "Ne cambia la finalità rendendolo ad alto rischio",
+    "Esempio: assistente generativo usato per pre-valutare domande"
+   ],
+   "note": "Parametrizzare secondo le istruzioni: resta deployer. Riaddestrare il modello: probabile modifica sostanziale. Usare l'assistente di scrittura per proporre accoglimenti: cambio di finalità verso l'Allegato III punto 5. Libro cap. 1."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Il Comune inserisce le proprie soglie ISEE nei campi di configurazione previsti da SostegnoCasa. Diventa fornitore?",
+   "opzioni": [
+    "A. Sì, ha modificato il sistema",
+    "B. No, è un uso secondo le istruzioni"
+   ],
+   "note": "Risposta: B. La configurazione prevista dalle istruzioni non è una modifica sostanziale."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 2,
+   "titolo": "Classificare l'alto rischio",
+   "sottotitolo": "Capitolo 2"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "La procedura in sette domande (1-4)",
+   "intestazioni": [
+    "N.",
+    "Domanda",
+    "Norma"
+   ],
+   "righe": [
+    [
+     "1",
+     "È un sistema di IA?",
+     "Art. 3, punto 1"
+    ],
+    [
+     "2",
+     "È una pratica vietata?",
+     "Art. 5"
+    ],
+    [
+     "3",
+     "È componente di un prodotto regolato?",
+     "Art. 6(1), Allegato I"
+    ],
+    [
+     "4",
+     "Rientra nell'Allegato III?",
+     "Art. 6(2)"
+    ]
+   ],
+   "note": "Le prime due domande possono chiudere la valutazione. Libro cap. 2."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "La procedura in sette domande (5-7)",
+   "intestazioni": [
+    "N.",
+    "Domanda",
+    "Norma"
+   ],
+   "righe": [
+    [
+     "5",
+     "Si applica la deroga? (mai se profila)",
+     "Art. 6(3)-(4)"
+    ],
+    [
+     "6",
+     "Interagisce, genera contenuti, emozioni?",
+     "Art. 50"
+    ],
+    [
+     "7",
+     "Usa un modello per finalità generali?",
+     "Capo V"
+    ]
+   ],
+   "note": "La deroga la documenta il fornitore e la registra (art. 49(2)); il Comune la chiede e la verifica."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Deroga dell'art. 6, par. 3",
+   "intestazioni": [
+    "Lettera",
+    "Condizione",
+    "Esempio"
+   ],
+   "righe": [
+    [
+     "a)",
+     "Compito procedurale limitato",
+     "Trascrivere i dati dei moduli"
+    ],
+    [
+     "b)",
+     "Migliora un'attività umana completata",
+     "Rendere più chiara una lettera già scritta"
+    ],
+    [
+     "c)",
+     "Rileva schemi senza sostituire la revisione",
+     "Controllo di coerenza a posteriori"
+    ],
+    [
+     "d)",
+     "Compito preparatorio",
+     "Tradurre gli allegati"
+    ]
+   ],
+   "note": "Basta una condizione, ma la deroga non si applica mai se il sistema effettua profilazione."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "SostegnoCasa: è ad alto rischio?",
+   "testo": "Il fornitore dice: 'non è ad alto rischio, decide sempre l'operatore'.",
+   "passi": [
+    [
+     "È IA e non è una pratica vietata",
+     "Dati solo della domanda e dell'ISEE"
+    ],
+    [
+     "Allegato III, punto 5, lettera a)",
+     "Ammissibilità a prestazioni di assistenza"
+    ],
+    [
+     "Propone punteggio e rischio della persona",
+     "Non è un compito limitato o preparatorio"
+    ],
+    [
+     "Valuta la situazione economica della persona",
+     "È profilazione: deroga esclusa"
+    ],
+    [
+     "Conclusione: alto rischio",
+     "La firma umana è un obbligo, non una via d'uscita"
+    ]
+   ],
+   "note": "Errore di classificazione più frequente. Libro cap. 2, esempio svolto."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Discussione",
+   "domanda": "Un sistema seleziona le posizioni IMU da sottoporre ad accertamento. È ad alto rischio per l'AI Act? Quali regole si applicano comunque?",
+   "note": "Non rientra nell'Allegato III (punto 5 riguarda le prestazioni di assistenza, punto 6 le autorità di contrasto). Restano GDPR (profilazione, DPIA, artt. 21-22), L. 241/1990, principi del Consiglio di Stato."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 3,
+   "titolo": "Gli obblighi del Comune come deployer",
+   "sottotitolo": "Capitolo 3"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Art. 26 in sintesi",
+   "intestazioni": [
+    "Par.",
+    "Obbligo"
+   ],
+   "righe": [
+    [
+     "1-2",
+     "Istruzioni per l'uso; sorveglianza umana competente"
+    ],
+    [
+     "4-5",
+     "Dati di input pertinenti; monitoraggio e segnalazione"
+    ],
+    [
+     "6",
+     "Log conservati almeno sei mesi"
+    ],
+    [
+     "7",
+     "Informare rappresentanti e lavoratori"
+    ],
+    [
+     "8-9",
+     "Registrazione (PA); DPIA con le informazioni del fornitore"
+    ],
+    [
+     "11-12",
+     "Informare le persone; cooperare con le autorità"
+    ]
+   ],
+   "note": "Applicazione: dal 2 dicembre 2027; sistemi pubblici già in uso entro il 2 agosto 2030. Libro cap. 3. Art. 86: chi riceve una decisione basata su un sistema ad alto rischio dell'Allegato III ha diritto a spiegazioni chiare e significative sul ruolo dell'IA e sui principali elementi della decisione; una buona motivazione è la prima risposta."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Sorveglianza umana efficace",
+   "punti": [
+    "Chi: persone nominate e competenti",
+    "Formazione su funzionamento e limiti",
+    "Autorità di discostarsi dalla proposta",
+    "Tempo per un controllo reale",
+    "Strumenti per capire l'output e registrare il dissenso"
+   ],
+   "note": "Distorsione dell'automazione (art. 14): tendenza ad accettare l'output. Misurarla: percentuale di proposte modificate, tempo medio di revisione. Se si conferma il 99% in pochi secondi la sorveglianza è solo formale."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Il Comune introduce un sistema di IA per valutare le prestazioni del personale. Chi deve informare prima dell'uso?",
+   "opzioni": [
+    "A. Solo il DPO",
+    "B. Rappresentanti dei lavoratori e lavoratori interessati"
+   ],
+   "note": "Risposta: B (art. 26, par. 7), più gli obblighi informativi italiani (art. 1-bis d.lgs. 152/1997, richiamato dall'art. 11 L. 132/2025)."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 4,
+   "titolo": "FRIA e DPIA",
+   "sottotitolo": "Capitolo 4"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "I sei contenuti della FRIA (art. 27)",
+   "intestazioni": [
+    "Lett.",
+    "Contenuto"
+   ],
+   "righe": [
+    [
+     "a)",
+     "Processi in cui il sistema è usato"
+    ],
+    [
+     "b)",
+     "Periodo e frequenza d'uso"
+    ],
+    [
+     "c)",
+     "Persone e gruppi interessati"
+    ],
+    [
+     "d)",
+     "Rischi specifici di danno"
+    ],
+    [
+     "e)",
+     "Misure di sorveglianza umana"
+    ],
+    [
+     "f)",
+     "Misure se i rischi si concretizzano, reclami"
+    ]
+   ],
+   "note": "Obbligatoria per organismi di diritto pubblico (il Comune) e privati che forniscono servizi pubblici, prima del primo uso; notifica all'autorità di vigilanza del mercato (ACN). Si può integrare con la DPIA (art. 27, par. 4)."
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "FRIA e DPIA",
+   "sinistra": {
+    "titolo": "FRIA (AI Act, art. 27)",
+    "punti": [
+     "Tutti i diritti fondamentali",
+     "Sistemi ad alto rischio, Allegato III",
+     "Fatta dal deployer",
+     "Notifica all'ACN"
+    ]
+   },
+   "destra": {
+    "titolo": "DPIA (GDPR, art. 35)",
+    "punti": [
+     "Protezione dei dati personali",
+     "Trattamenti a rischio elevato",
+     "Fatta dal titolare, sentito il DPO",
+     "Garante solo se il rischio resta elevato"
+    ]
+   },
+   "note": "Soluzione pratica: documento integrato con parte comune, sezione GDPR, sezione diritti fondamentali, piano di misure, parere DPO. Non copiare la valutazione del fornitore. Libro cap. 4."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 5,
+   "titolo": "Registrazione e documentazione",
+   "sottotitolo": "Capitolo 5"
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Registrazione nella banca dati dell'UE",
+   "punti": [
+    "Il fornitore registra se stesso e il sistema (art. 49, par. 1-2)",
+    "Il Comune si registra, seleziona il sistema, registra l'uso (art. 49, par. 3)",
+    "Sistema non registrato: non si usa (art. 26, par. 8)",
+    "Biometria, contrasto, migrazione: sezione non pubblica"
+   ],
+   "note": "Anche i sistemi con deroga dell'art. 6(3) restano da registrare dopo l'Omnibus: il Comune può verificare la motivazione del fornitore. Fascicolo del sistema e inventario: libro cap. 5."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 6,
+   "titolo": "Acquistare l'IA",
+   "sottotitolo": "Capitolo 6"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Capitolato: requisiti essenziali",
+   "intestazioni": [
+    "Area",
+    "Requisito"
+   ],
+   "righe": [
+    [
+     "Conformità",
+     "Dichiarazione UE, marcatura CE, registrazione"
+    ],
+    [
+     "Informazioni",
+     "Istruzioni per l'uso; classificazione motivata"
+    ],
+    [
+     "Spiegabilità",
+     "Elementi principali di ogni output"
+    ],
+    [
+     "Log e dati",
+     "Accesso ai log; niente addestramento sui dati"
+    ],
+    [
+     "Assistenza",
+     "Correzione errori; supporto a FRIA e DPIA"
+    ],
+    [
+     "Verifiche e uscita",
+     "Diritto di verifica; restituzione dei dati"
+    ]
+   ],
+   "note": "D.lgs. 36/2023, art. 30 (sintesi, verificare su Normattiva): codice sorgente e documentazione, assistenza e manutenzione, conoscibilità, non esclusività, non discriminazione, elenco delle soluzioni in Amministrazione trasparente. Linee guida AgID su procurement in consultazione nel 2026: verificarne l'adozione. Altri requisiti nel libro: modifiche comunicate in anticipo, formazione, sicurezza. Per l'IA generativa: licenza professionale, niente addestramento sui dati, localizzazione."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 7,
+   "titolo": "Decidere con l'IA",
+   "sottotitolo": "Capitolo 7"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Consiglio di Stato: tre principi",
+   "intestazioni": [
+    "Principio",
+    "Che cosa richiede"
+   ],
+   "righe": [
+    [
+     "Conoscibilità e comprensibilità",
+     "Logica conoscibile e spiegabile al cittadino"
+    ],
+    [
+     "Non esclusività",
+     "Un umano può controllare e smentire"
+    ],
+    [
+     "Non discriminazione",
+     "Misure contro effetti discriminatori"
+    ]
+   ],
+   "note": "Sez. VI, n. 2270 dell'8 aprile 2019 (algoritmo come atto amministrativo informatico, piena conoscibilità) e n. 8472 del 13 dicembre 2019 (i tre principi, anche per l'attività discrezionale), sulla mobilità dei docenti. Oggi gli stessi principi sono nell'art. 30, comma 3, d.lgs. 36/2023. Art. 22 GDPR: niente decisioni unicamente automatizzate; la firma senza esame non basta."
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Due motivazioni a confronto",
+   "sinistra": {
+    "titolo": "Insufficiente",
+    "punti": [
+     "'Punteggio del sistema inferiore alla soglia'",
+     "Rinvia a una scatola nera",
+     "Nessuna valutazione umana visibile"
+    ]
+   },
+   "destra": {
+    "titolo": "Adeguata",
+    "punti": [
+     "Dichiara l'uso di SostegnoCasa e dove informarsi",
+     "Elementi del caso e regole del bando",
+     "Mostra la verifica dell'istruttore"
+    ]
+   },
+   "note": "Leggere in aula la motivazione adeguata del libro (cap. 7): ISEE 10 punti, canone 12, nucleo 20, totale 42 sotto la soglia di 50. La segnalazione di 'rischio' non è mai da sola motivo di rigetto."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 8,
+   "titolo": "Il calendario dopo il Digital Omnibus",
+   "sottotitolo": "Capitolo 8"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Da quando valgono gli obblighi dell'alto rischio",
+   "intestazioni": [
+    "Situazione",
+    "Obblighi"
+   ],
+   "righe": [
+    [
+     "In servizio dal 2 dicembre 2027",
+     "Dal primo uso"
+    ],
+    [
+     "Già in uso prima, senza modifiche",
+     "Entro il 2 agosto 2030"
+    ],
+    [
+     "Già in uso, modificato in modo significativo",
+     "Dalla modifica"
+    ]
+   ],
+   "note": "Art. 111, par. 2. Già oggi: divieti, alfabetizzazione, trasparenza, L. 132/2025, GDPR, L. 241/1990. Il 2030 è un termine ultimo, non un obiettivo: anticipare FRIA e registrazione."
+  },
+  {
+   "tipo": "sintesi",
+   "titolo": "Da ricordare",
+   "punti": [
+    "Classifica con le sette domande: la firma dell'operatore non esclude l'alto rischio",
+    "Deployer pubblico: sorveglianza reale, log, informazione, FRIA, registrazione, fascicolo",
+    "Scrivi gli obblighi nel capitolato e motiva sugli elementi del caso, non sul punteggio"
+   ],
+   "prossimo": "Livello avanzato: governance dell'IA nel Comune, casi difficili, responsabilità",
+   "note": "Test di livello: 75 minuti."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Fonti",
+   "intestazioni": [
+    "Fonte",
+    "Dove trovarla"
+   ],
+   "righe": [
+    [
+     "AI Act e Digital Omnibus",
+     "EUR-Lex: reg. (UE) 2024/1689 e 2026/1744"
+    ],
+    [
+     "GDPR e direttiva (UE) 2024/2853",
+     "EUR-Lex: eur-lex.europa.eu"
+    ],
+    [
+     "L. 132/2025, d.lgs. 179/2026",
+     "Normattiva: normattiva.it"
+    ],
+    [
+     "D.lgs. 36/2023 art. 30, L. 241/1990",
+     "Normattiva: normattiva.it"
+    ],
+    [
+     "Cons. Stato, VI, n. 2270 e 8472/2019",
+     "giustizia-amministrativa.it"
+    ],
+    [
+     "Linee guida AgID e Commissione",
+     "agid.gov.it; digital-strategy.ec.europa.eu"
+    ]
+   ],
+   "note": "Fonti verificate l'8 dicembre 2026 sui siti ufficiali. Elenco completo, con i link, nella sezione Fonti del libro. Prima di citare una norma in un atto, controllare il testo vigente."
+  }
+ ]
+}

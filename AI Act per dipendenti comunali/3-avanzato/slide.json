@@ -1,0 +1,529 @@
+{
+ "stile": "aziendale_scuro",
+ "corso": "L'AI Act nel Comune · Livello avanzato",
+ "slides": [
+  {
+   "tipo": "copertina",
+   "livello": "Livello avanzato",
+   "titolo": "L'AI Act nel Comune",
+   "sottotitolo": "Governance, casi difficili e responsabilità",
+   "dati": "Segretario, legale, RTD, DPO · Giovanni D'Addabbo · dicembre 2026",
+   "note": "Durata 7 ore, metà sui casi. Tono: decidere in condizioni di incertezza, indicando sempre da che cosa dipende la risposta."
+  },
+  {
+   "tipo": "obiettivi",
+   "titolo": "Alla fine saprai",
+   "punti": [
+    "Qualificare casi ambigui con il sillogismo giuridico",
+    "Integrare AI Act e GDPR",
+    "Progettare la governance dell'IA del Comune",
+    "Valutare responsabilità, sanzioni e vizi degli atti",
+    "Pianificare l'adeguamento dopo l'Omnibus",
+    "Criticare una FRIA o un capitolato"
+   ],
+   "note": "Sette obiettivi del livello avanzato, raggruppati."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Ripasso: dove sbagliano anche i professionisti",
+   "intestazioni": [
+    "Punto",
+    "Errore tipico"
+   ],
+   "righe": [
+    [
+     "Deroga art. 6(3)",
+     "'Decide l'operatore'"
+    ],
+    [
+     "Art. 25",
+     "Riadattare senza accorgersi di diventare fornitore"
+    ],
+    [
+     "Sorveglianza umana",
+     "Firma a catena"
+    ],
+    [
+     "FRIA e DPIA",
+     "Copiare la valutazione del fornitore"
+    ],
+    [
+     "Motivazione",
+     "Rinvio al punteggio"
+    ]
+   ],
+   "note": "Libro cap. 0. Chiedere all'aula esempi visti nel proprio ente."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 1,
+   "titolo": "L'architettura delle fonti",
+   "sottotitolo": "Capitolo 1"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Fonti e loro valore",
+   "intestazioni": [
+    "Fonte",
+    "Valore"
+   ],
+   "righe": [
+    [
+     "AI Act, GDPR",
+     "Direttamente applicabili, primato"
+    ],
+    [
+     "Atti delegati e di esecuzione",
+     "Vincolanti nei limiti della delega"
+    ],
+    [
+     "Norme armonizzate",
+     "Volontarie, presunzione di conformità"
+    ],
+    [
+     "Linee guida della Commissione",
+     "Non vincolanti, autorevoli"
+    ],
+    [
+     "L. 132/2025 e decreti",
+     "Vincolanti, in conformità all'AI Act"
+    ],
+    [
+     "Linee guida AgID (art. 71 CAD)",
+     "Vincolanti per le PA"
+    ]
+   ],
+   "note": "Primato e disapplicazione (Corte cost. n. 170/1984). AI Act e GDPR cumulativi (art. 2, par. 7). Margini nazionali: autorità, sanzioni PA (art. 99(8)), biometria (art. 5(5)), lavoro (art. 2(11))."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 2,
+   "titolo": "Casi difficili di qualificazione",
+   "sottotitolo": "Capitolo 2"
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Caso A: il sistema che ordina le pratiche",
+   "testo": "Ordina le domande per 'urgenza'; non propone l'esito; i fondi sono limitati.",
+   "passi": [
+    [
+     "Fatto: l'ordine decide chi trova fondi",
+     "Incide sull'esito"
+    ],
+    [
+     "Norma: All. III 5(a); deroga 6(3) lett. a o d?",
+     "Compito procedurale o preparatorio?"
+    ],
+    [
+     "Qualificazione: influenza il risultato e profila",
+     "Stima l'urgenza della famiglia"
+    ],
+    [
+     "Conclusione: alto rischio",
+     "Deroga solo se l'ordine non incide e non profila"
+    ]
+   ],
+   "note": "Messaggio: la qualificazione dipende anche da come il Comune organizza il procedimento. Libro cap. 2."
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Caso B: polizia locale e biometria",
+   "sinistra": {
+    "titolo": "In tempo reale, in piazza",
+    "punti": [
+     "Art. 5(1)(h): vietata salvo eccezioni",
+     "Tre obiettivi tassativi",
+     "D.lgs. 160/2026: solo Forze di polizia",
+     "Autorizzazione del procuratore"
+    ]
+   },
+   "destra": {
+    "titolo": "A posteriori, su registrazioni",
+    "punti": [
+     "Non vietata: alto rischio (All. III, 1)",
+     "Cautele dell'art. 26(10)",
+     "D.lgs. 160/2026, art. 10: autorizzazione del GIP",
+     "Mai per iniziativa dell'ufficio"
+    ]
+   },
+   "note": "D.lgs. 160/2026: art. 8, tempo reale (richiesta del questore o dei comandanti provinciali, autorizzazione del procuratore, aree delimitate, massimo 15 giorni); art. 10, riconoscimento a posteriori per la ricerca mirata di un indiziato (il PM chiede al GIP entro 48 ore). Moratoria: art. 9, c. 9, d.l. 139/2021 fino al 31/12/2027; non si applica ai trattamenti di polizia con parere favorevole del Garante (c. 12)."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Altri casi difficili",
+   "intestazioni": [
+    "Caso",
+    "Conclusione più difendibile"
+   ],
+   "righe": [
+    [
+     "Chatbot che dice 'hai diritto'",
+     "Incerto: riprogettarlo come solo informativo"
+    ],
+    [
+     "Selezione dei beneficiari per il recupero",
+     "Alto rischio: All. III 5(a) cita il recupero"
+    ],
+    [
+     "Graduatorie dei nidi con modello predittivo",
+     "Alto rischio (punto 3 o 5)"
+    ]
+   ],
+   "note": "Antifrode: l'esclusione per le frodi finanziarie riguarda il punto 5(b), merito creditizio, non le prestazioni pubbliche. Nidi: sistema integrato 0-6 (d.lgs. 65/2017)."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Discussione",
+   "domanda": "La polizia locale vuole identificare in diretta un borseggiatore abituale con le telecamere del mercato. Che cosa rispondete?",
+   "note": "No: non rientra nei tre obiettivi tassativi; manca la legge nazionale abilitante; vige la moratoria fino al 31 dicembre 2027."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 3,
+   "titolo": "AI Act e GDPR",
+   "sottotitolo": "Capitolo 3"
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Due logiche, due serie di ruoli",
+   "sinistra": {
+    "titolo": "AI Act",
+    "punti": [
+     "Prodotto e suo uso",
+     "Fornitore, deployer",
+     "Classificazione per rischio",
+     "ACN, AgID"
+    ]
+   },
+   "destra": {
+    "titolo": "GDPR",
+    "punti": [
+     "Trattamento dei dati",
+     "Titolare, responsabile",
+     "Principi, basi giuridiche, diritti",
+     "Garante"
+    ]
+   },
+   "note": "Il fornitore che usa i dati del Comune per addestrare diventa titolare autonomo. Base giuridica: art. 6(1)(e) GDPR e art. 2-ter Codice privacy; proporzionalità della scelta di usare l'IA."
+  },
+  {
+   "tipo": "definizione",
+   "termine": "Art. 22 GDPR dopo SCHUFA (C-634/21)",
+   "definizione": "Il calcolo automatizzato di un punteggio è una decisione ai sensi dell'art. 22 quando chi lo riceve ne fa dipendere in modo determinante la propria decisione.",
+   "in_parole": "Se l'operatore recepisce il punteggio senza valutarlo davvero, la decisione è automatizzata anche se la firma una persona.",
+   "note": "CGUE 7 dicembre 2023. Vedi anche C-203/22 (27 febbraio 2025) sulla spiegazione della logica. ECLI:EU:C:2023:957."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Bias e dati particolari: art. 4-bis",
+   "punti": [
+    "Per misurare una discriminazione servono dati sul gruppo",
+    "Omnibus: nuovo art. 4-bis (prima art. 10, par. 5)",
+    "Par. 1 fornitori di alto rischio; par. 2 anche deployer, in via eccezionale",
+    "Condizioni cumulative: stretta necessità, garanzie, cancellazione"
+   ],
+   "note": "Art. 4-bis, par. 1 e 2, Reg. (UE) 2026/1744. È una facoltà, non un obbligo di cercare i bias. Tensione con la minimizzazione: scrivere nel capitolato chi fa l'analisi dei bias e come il Comune ne riceve i risultati."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 4,
+   "titolo": "La governance dell'IA nel Comune",
+   "sottotitolo": "Capitolo 4"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Il modello organizzativo in sei componenti",
+   "intestazioni": [
+    "Componente",
+    "Atto"
+   ],
+   "righe": [
+    [
+     "1. Indirizzo",
+     "Delibera di Giunta, PIAO"
+    ],
+    [
+     "2. Ruoli",
+     "Disposizione organizzativa"
+    ],
+    [
+     "3. Inventario",
+     "Registro tenuto dall'UTD"
+    ],
+    [
+     "4. Processo di introduzione",
+     "Procedura interna ('cancello')"
+    ],
+    [
+     "5. Policy d'uso",
+     "Disciplinare interno"
+    ],
+    [
+     "6. Formazione e controllo",
+     "Piano formativo, controlli interni"
+    ]
+   ],
+   "note": "Linee guida AgID (Det. 169/2026, art. 71 CAD), quattro macro-aree: classificazione del rischio; modello di adozione con ciclo PDCA, riferimento a ISO/IEC 42001 e autovalutazione della maturità; qualità dei dati e sicurezza; codice etico e competenze, con profili specialistici nell'UTD. Il modello in sei componenti è una proposta didattica che le traduce nel Comune."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Chi fa che cosa",
+   "intestazioni": [
+    "Ruolo",
+    "Responsabilità"
+   ],
+   "righe": [
+    [
+     "Giunta e Sindaco",
+     "Indirizzo e scelte strategiche"
+    ],
+    [
+     "Segretario",
+     "Legittimità, controlli, anticorruzione"
+    ],
+    [
+     "RTD e UTD",
+     "Inventario, valutazione tecnica, fornitori"
+    ],
+    [
+     "DPO",
+     "Pareri su DPIA e trattamenti"
+    ],
+    [
+     "Responsabili di servizio",
+     "Titolari del sistema: FRIA, procedura, sorveglianti"
+    ],
+    [
+     "RUP e legale",
+     "Capitolati; pareri e contenzioso"
+    ]
+   ],
+   "note": "Gruppo di lavoro sull'IA: UTD, DPO, segretario o delegato, un responsabile a rotazione. Controllo successivo di regolarità (art. 147-bis TUEL) su un campione di atti assistiti dall'IA."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Esercitazione",
+   "domanda": "Nel vostro ente, chi oggi saprebbe dire quali sistemi di IA sono in uso? Che cosa manca per avere un inventario?",
+   "note": "Far emergere le funzioni di IA arrivate con aggiornamenti di software già in uso e gli strumenti gratuiti usati dal personale. 10 minuti."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 5,
+   "titolo": "Vigilanza e sanzioni",
+   "sottotitolo": "Capitolo 5"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Autorità e sanzioni",
+   "intestazioni": [
+    "Voce",
+    "Contenuto"
+   ],
+   "righe": [
+    [
+     "ACN",
+     "Vigilanza del mercato, ispezioni, sanzioni, notifiche FRIA"
+    ],
+    [
+     "AgID",
+     "Notifica, promozione, linee guida PA"
+    ],
+    [
+     "Garante",
+     "GDPR anche per i sistemi di IA"
+    ],
+    [
+     "Divieti",
+     "Fino a 35 mln o 7%"
+    ],
+    [
+     "Obblighi del deployer, trasparenza",
+     "Fino a 15 mln o 3%"
+    ],
+    [
+     "PA",
+     "Nessuna regola specifica (art. 99(8)): parere legale"
+    ]
+   ],
+   "note": "Regime italiano: d.lgs. 179/2026, artt. 19-25: sanzioni dell'ACN, misure non pecuniarie per violazioni lievi, e per gli artt. 27 e 86 fino a 1 mln o 0,5%. Reclamo all'autorità di vigilanza: art. 85; whistleblowing: art. 87. Difesa in ispezione: il fascicolo del sistema."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 6,
+   "titolo": "Responsabilità e contenzioso",
+   "sottotitolo": "Capitolo 6"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Vizi tipici del provvedimento algoritmico",
+   "intestazioni": [
+    "Vizio",
+    "Norma o principio"
+   ],
+   "righe": [
+    [
+     "Difetto di motivazione",
+     "Art. 3 L. 241/1990; conoscibilità"
+    ],
+    [
+     "Difetto di istruttoria, recepimento acritico",
+     "Non esclusività; art. 14 L. 132/2025"
+    ],
+    [
+     "Decisione unicamente automatizzata",
+     "Art. 22 GDPR; SCHUFA"
+    ],
+    [
+     "Disparità di trattamento",
+     "Non discriminazione; art. 3 Cost."
+    ],
+    [
+     "Violazioni dell'AI Act",
+     "Artt. 5, 26, 27"
+    ]
+   ],
+   "note": "Quattro piani di responsabilità: legittimità, civile, contabile, disciplinare. Il fornitore: direttiva (UE) 2024/2853 sui prodotti difettosi include il software; rivalsa contrattuale."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Le dodici famiglie al TAR",
+   "testo": "Esclusioni concentrate su redditi intermittenti; motivazioni standard; conferme al 98%.",
+   "passi": [
+    [
+     "Vizi: motivazione, istruttoria, decisione automatizzata",
+     "Possibile disparità di trattamento"
+    ],
+    [
+     "Previsione: annullamento probabile",
+     "Il 98% smentisce la 'decisione umana'"
+    ],
+    [
+     "Sospendere l'uso per i casi interessati",
+     "Art. 26, par. 5"
+    ],
+    [
+     "Riesame d'ufficio di tutte le esclusioni simili",
+     "Autotutela, non solo i ricorrenti"
+    ],
+    [
+     "Aggiornare FRIA e procedura; valutare la rivalsa",
+     "Clausole di garanzia del contratto"
+    ]
+   ],
+   "note": "Difendere atti con vizi evidenti espone a spese, risarcimenti e responsabilità erariale."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 7,
+   "titolo": "Progetto integrato",
+   "sottotitolo": "Capitolo 7"
+  },
+  {
+   "tipo": "punti",
+   "titolo": "AssistiSmart: le decisioni di progetto",
+   "punti": [
+    "Alto rischio: All. III 5(a), anche recupero; profilazione",
+    "Esclusi i dati tributari dalle variabili predittive",
+    "Adempimenti completi dall'avvio, non dal 2030",
+    "Nessun recupero sulla sola segnalazione del sistema"
+   ],
+   "note": "Comune di fantasia Valleverde. Piano dei documenti con responsabili e scadenze nel libro, cap. 7."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "La FRIA difettosa: trova gli errori",
+   "intestazioni": [
+    "Bozza",
+    "Errore"
+   ],
+   "righe": [
+    [
+     "'Persone interessate: i richiedenti'",
+     "Mancano i sottogruppi"
+    ],
+    [
+     "'Accuratezza 94%, nessun bias: rischio basso'",
+     "Rischio delegato al fornitore"
+    ],
+    [
+     "'Decisione sempre firmata'",
+     "Sorveglianza ridotta alla firma"
+    ],
+    [
+     "'Sostituisce la DPIA'",
+     "La integra, non la sostituisce"
+    ],
+    [
+     "'Non serve notifica: ente pubblico'",
+     "La notifica è dovuta"
+    ]
+   ],
+   "note": "Mostrare prima solo la colonna di sinistra (bozza nel libro, cap. 7) e far lavorare i gruppi 15 minuti. Altri errori: processi e frequenza generici, misure vaghe."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 8,
+   "titolo": "Questioni aperte e dove aggiornarsi",
+   "sottotitolo": "Capitolo 8"
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Le questioni aperte",
+   "punti": [
+    "Confini della definizione",
+    "Autovalutazione della deroga da parte del fornitore",
+    "Efficacia reale della sorveglianza umana",
+    "Decisione assistita o automatizzata dopo SCHUFA",
+    "Sanzioni alle PA dopo il d.lgs. 179/2026",
+    "IA generativa e dipendenza tecnologica"
+   ],
+   "note": "Fonti: EUR-Lex, Commissione (AI Office), Normattiva, AgID, ACN, Garante, EDPB, curia.europa.eu, giustizia-amministrativa.it."
+  },
+  {
+   "tipo": "sintesi",
+   "titolo": "Da ricordare",
+   "punti": [
+    "Qualifica con fatto, norma, qualificazione, conclusione: il contesto del Comune può cambiare la risposta",
+    "Governa l'IA con un modello: indirizzo, ruoli, inventario, cancello, policy, formazione e controlli",
+    "La responsabilità resta all'amministrazione: fascicolo, sorveglianza reale e autotutela tempestiva"
+   ],
+   "prossimo": "Pratica consigliata: inventario dei sistemi del vostro Comune e prima scheda di classificazione",
+   "note": "Test di livello: 90 minuti."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Fonti",
+   "intestazioni": [
+    "Fonte",
+    "Dove trovarla"
+   ],
+   "righe": [
+    [
+     "AI Act e Digital Omnibus",
+     "EUR-Lex: reg. (UE) 2024/1689 e 2026/1744"
+    ],
+    [
+     "GDPR e direttiva (UE) 2024/2853",
+     "EUR-Lex: eur-lex.europa.eu"
+    ],
+    [
+     "L. 132/2025, d.lgs. 160 e 179/2026",
+     "Normattiva: normattiva.it"
+    ],
+    [
+     "D.l. 139/2021, L. 1/2026, CAD, TUEL",
+     "Normattiva: normattiva.it"
+    ],
+    [
+     "CGUE C-634/21 (SCHUFA), C-203/22",
+     "curia.europa.eu"
+    ],
+    [
+     "Cons. Stato 2270 e 8472/2019; AgID",
+     "giustizia-amministrativa.it; agid.gov.it"
+    ]
+   ],
+   "note": "Fonti verificate l'8 dicembre 2026 sui siti ufficiali. Elenco completo, con i link, nella sezione Fonti del libro. Prima di citare una norma in un atto, controllare il testo vigente."
+  }
+ ]
+}
