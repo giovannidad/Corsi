@@ -15,7 +15,7 @@ Corso di formazione sul protocollo informatico e sulla gestione documentale per 
 ## File di ogni livello
 
 - `libro.pdf` / `libro.md`: il libro del livello, stampabile, con glossario, soluzioni e fonti.
-- `slide.pptx`: le slide per l'aula, con note per il docente; `slide.json` è il sorgente.
+- `slide.pptx`: le slide per l'aula, con note per il docente; `slide.pdf` è la versione da stampare o distribuire; `slide.json` è il sorgente.
 - `test-discente.pdf` / `.md`: il test da somministrare.
 - `test-docente.pdf` / `.md`: soluzioni, griglie di correzione e matrice di copertura degli obiettivi.
 
