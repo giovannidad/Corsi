@@ -1,0 +1,469 @@
+{
+ "stile": "aziendale_scuro",
+ "corso": "Il GDPR nella PA · Livello base",
+ "slides": [
+  {
+   "tipo": "copertina",
+   "livello": "Livello base",
+   "titolo": "Il GDPR nella Pubblica Amministrazione",
+   "sottotitolo": "Le basi per trattare i dati personali in modo corretto",
+   "dati": "Formazione per il personale e gli amministratori · Giovanni D'Addabbo · dicembre 2026",
+   "note": "Presentazione del docente e dei partecipanti. Chiedere a ciascuno quali dati personali tratta nel proprio lavoro. Durata complessiva: 6 ore. Il corso è parte della formazione del personale autorizzato (art. 29 e art. 32, par. 4 GDPR)."
+  },
+  {
+   "tipo": "obiettivi",
+   "titolo": "Alla fine saprai",
+   "punti": [
+    "Riconoscere dati personali, particolari e giudiziari",
+    "Riconoscere titolare, responsabile, autorizzato, DPO",
+    "Spiegare i principi e perché la PA non chiede il consenso",
+    "Pubblicare e comunicare con le regole giuste",
+    "Riconoscere una richiesta del cittadino e un data breach"
+   ],
+   "note": "Sono i sette obiettivi del libro, raggruppati. Il test finale li verifica tutti."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 1,
+   "titolo": "Perché proteggere i dati",
+   "sottotitolo": "Capitoli 0 e 1",
+   "note": "Capitolo 0 (fonti) e capitolo 1. Tempo: 30 minuti."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Un diritto fondamentale, una responsabilità in più",
+   "punti": [
+    "Art. 8 Carta UE: diritto alla protezione dei dati personali",
+    "Protegge il controllo sulle proprie informazioni, non solo i segreti",
+    "Il cittadino spesso non può rifiutarsi di dare i dati alla PA",
+    "La logica del GDPR: prevenire i rischi, non solo punire"
+   ],
+   "note": "Fonti in breve (capitolo 0): GDPR, Reg. (UE) 2016/679, direttamente applicabile dal 25 maggio 2018; Codice privacy, D.lgs. 196/2003 riscritto dal D.lgs. 101/2018; Garante ed EDPB; testi su EUR-Lex, Normattiva, garanteprivacy.it. Poi raccontare il caso dell'elenco delle famiglie inviato all'associazione (capitolo 1) e chiedere quali danni ha subito chi era nell'elenco."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 2,
+   "titolo": "Che cos'è un dato personale",
+   "sottotitolo": "Capitolo 2",
+   "note": "Tempo: 40 minuti."
+  },
+  {
+   "tipo": "definizione",
+   "termine": "Dato personale",
+   "definizione": "Qualsiasi informazione riguardante una persona fisica identificata o identificabile, anche indirettamente (art. 4, n. 1 GDPR).",
+   "in_parole": "Ogni informazione da cui si può risalire a una persona: nome, targa, foto, IP, importo, valutazione.",
+   "note": "Caso del numero civico all'ufficio tributi: senza nomi, ma la persona è identificabile. Ricordare che trattamento è anche solo leggere o conservare, su carta o computer."
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Anonimo o pseudonimizzato?",
+   "sinistra": {
+    "titolo": "Dato anonimo",
+    "punti": [
+     "Non si può risalire alla persona con mezzi ragionevoli",
+     "È fuori dal GDPR",
+     "Es.: 412 contributi erogati nel 2026"
+    ]
+   },
+   "destra": {
+    "titolo": "Dato pseudonimizzato",
+    "punti": [
+     "Il nome è sostituito da un codice",
+     "Chi ha la chiave può risalire alla persona",
+     "Per l'ente resta un dato personale"
+    ]
+   },
+   "note": "Togliere il nome non basta: 'donna, 34 anni, via Garibaldi, due figli, invalidità' identifica in un piccolo Comune. Il livello avanzato precisa la sentenza CGUE sui dati pseudonimizzati."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Le categorie di dati",
+   "intestazioni": [
+    "Categoria",
+    "Esempi nella PA"
+   ],
+   "righe": [
+    [
+     "Comuni",
+     "Nome, indirizzo, codice fiscale, IBAN, ISEE, targa"
+    ],
+    [
+     "Particolari (art. 9)",
+     "Salute, invalidità, sindacato, religione"
+    ],
+    [
+     "Giudiziari (art. 10)",
+     "Condanne penali, reati, casellario"
+    ]
+   ],
+   "note": "Categorie particolari: origine etnica, opinioni politiche, convinzioni religiose o filosofiche, sindacato, dati genetici, biometrici identificativi, salute, vita e orientamento sessuale. ISEE e debiti: comuni ma delicati (D.lgs. 33/2013, art. 26, c. 4)."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Una tabella con i beneficiari indicati da un codice, tenuta dall'ufficio che ha anche l'elenco dei codici, contiene dati anonimi?",
+   "opzioni": [
+    "A. Sì, perché non ci sono nomi",
+    "B. No, sono dati pseudonimizzati e restano personali"
+   ],
+   "note": "Risposta: B. Per chi ha la chiave i dati restano personali."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 3,
+   "titolo": "Ruoli e principi",
+   "sottotitolo": "Capitoli 3 e 4",
+   "note": "Tempo: 70 minuti per i due capitoli."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "I ruoli del GDPR",
+   "intestazioni": [
+    "Ruolo",
+    "Chi è nella PA"
+   ],
+   "righe": [
+    [
+     "Interessato",
+     "Il cittadino, il dipendente, il candidato"
+    ],
+    [
+     "Titolare",
+     "L'ente: Comune, Regione, ASL, scuola"
+    ],
+    [
+     "Responsabile del trattamento",
+     "Il fornitore esterno che tratta dati per l'ente"
+    ],
+    [
+     "Persona autorizzata",
+     "Tu: chi tratta dati sotto l'autorità dell'ente"
+    ],
+    [
+     "DPO (RPD)",
+     "Consiglia e sorveglia; obbligatorio nella PA"
+    ]
+   ],
+   "note": "Il titolare è l'ente, non il sindaco come persona né il dirigente. Il dirigente non è 'il responsabile del trattamento' in senso tecnico: è interno all'organizzazione del titolare. DPO (artt. 37-39): informa e consiglia, sorveglia, dà pareri sulla DPIA, è il contatto di Garante e cittadini; non decide al posto dell'ente. Indicare dove sono pubblicati i suoi contatti."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Il trasporto scolastico affidato a una cooperativa",
+   "testo": "Il Comune affida alla cooperativa il trasporto degli alunni con disabilità e le passa elenco, indirizzi, esigenze",
+   "passi": [
+    [
+     "Titolare: il Comune",
+     "decide finalità e mezzi"
+    ],
+    [
+     "Responsabile: la cooperativa",
+     "tratta i dati per conto del Comune"
+    ],
+    [
+     "Autorizzata: l'impiegata dell'ufficio scuola",
+     "tratta i dati sotto l'autorità dell'ente"
+    ],
+    [
+     "Interessati: alunni e genitori",
+     "sono le persone a cui si riferiscono i dati"
+    ],
+    [
+     "DPO: consiglia sul contratto",
+     "ma non decide"
+    ]
+   ],
+   "note": "Esempio svolto del capitolo 3. Ricordare il ruolo di amministratori e dirigenti: con atti, regolamenti e contratti decidono come l'ente tratta i dati."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "I principi dell'art. 5",
+   "intestazioni": [
+    "Principio",
+    "In una frase"
+   ],
+   "righe": [
+    [
+     "Liceità, correttezza, trasparenza",
+     "Base giuridica, nessun inganno, persone informate"
+    ],
+    [
+     "Limitazione della finalità",
+     "Solo per gli scopi per cui i dati sono raccolti"
+    ],
+    [
+     "Minimizzazione",
+     "Solo i dati necessari, solo a chi servono"
+    ],
+    [
+     "Esattezza",
+     "Dati corretti e aggiornati"
+    ],
+    [
+     "Limitazione della conservazione",
+     "Solo per il tempo necessario"
+    ],
+    [
+     "Integrità e riservatezza",
+     "Dati protetti"
+    ]
+   ],
+   "note": "Chiedere un esempio di violazione per ciascun principio. Le copie di comodo (cassetti, desktop, Download) violano la limitazione della conservazione. Accountability (art. 5, par. 2): il titolare deve poter dimostrare di rispettare i principi, con documenti, procedure, registri, formazione."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Caso",
+   "domanda": "L'ufficio personale crea un gruppo WhatsApp con i cellulari personali dei dipendenti presi dai fascicoli. Quali principi viola?",
+   "note": "Risposta: limitazione della finalità (numeri raccolti per altro), minimizzazione e riservatezza (tutti vedono i numeri di tutti), trasparenza (nessuna informazione), sicurezza (strumento non scelto dall'ente). Soluzione: canali dell'ente, o canale facoltativo valutato con il DPO."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 4,
+   "titolo": "Basi giuridiche, pubblicare e comunicare",
+   "sottotitolo": "Capitoli 5 e 6",
+   "note": "Tempo: 75 minuti per i due capitoli. Il capitolo 6 è il più operativo: dedicare tempo agli esempi dell'ente."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Le basi giuridiche (art. 6)",
+   "intestazioni": [
+    "Base",
+    "Nella PA"
+   ],
+   "righe": [
+    [
+     "a. Consenso",
+     "Solo attività facoltative"
+    ],
+    [
+     "b. Contratto",
+     "Lavoro, fornitori persone fisiche"
+    ],
+    [
+     "c. Obbligo legale",
+     "Anagrafe, stato civile, fisco"
+    ],
+    [
+     "d. Interessi vitali",
+     "Emergenze"
+    ],
+    [
+     "e. Compito di interesse pubblico",
+     "Servizi sociali, edilizia, tributi"
+    ],
+    [
+     "f. Legittimo interesse",
+     "Non per i compiti delle autorità pubbliche"
+    ]
+   ],
+   "note": "Le basi normali della PA sono c ed e, previste da legge, regolamento o atto amministrativo generale (art. 2-ter Codice privacy)."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Consenso e informativa",
+   "punti": [
+    "Il consenso deve essere libero: se il cittadino non può rifiutare, non lo è",
+    "Considerando 43: squilibrio quando il titolare è un'autorità pubblica",
+    "L'informativa si consegna sempre, ma non si firma per consenso",
+    "Informativa: titolare e DPO, finalità e base, destinatari, tempi, diritti"
+   ],
+   "note": "Il modulo di 'consenso privacy' per protocollare una domanda è un errore: confonde il cittadino e non rende più lecito il trattamento. Il consenso è corretto per newsletter, foto agli eventi, indagini volontarie."
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Comunicazione e diffusione",
+   "sinistra": {
+    "titolo": "Comunicazione",
+    "punti": [
+     "A soggetti determinati",
+     "Es.: fascicolo inviato all'INPS",
+     "Es.: risposta a un avvocato"
+    ]
+   },
+   "destra": {
+    "titolo": "Diffusione",
+    "punti": [
+     "A soggetti indeterminati",
+     "Es.: atto all'albo pretorio",
+     "Es.: pagina del sito"
+    ]
+   },
+   "note": "Art. 2-ter, c. 4, Codice privacy. Per gli enti pubblici serve una norma. I dati genetici, biometrici e sulla salute non si diffondono mai (art. 2-septies, c. 8)."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Pubblicare online: quattro regole",
+   "punti": [
+    "Pubblica dati personali solo se una norma lo prevede",
+    "Anche se è obbligatorio, solo i dati necessari",
+    "Mai salute, mai il disagio economico-sociale dei beneficiari",
+    "Rispetta i tempi: alla scadenza togli o rendi anonimo"
+   ],
+   "note": "Linee guida del Garante, provv. n. 243 del 15 maggio 2014. Albo: le deliberazioni dei Comuni per 15 giorni (art. 124 TUEL). Tecnica: dati non necessari negli allegati non pubblicati."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "La determina sui contributi dopo l'alluvione",
+   "testo": "Contributo straordinario a tre famiglie in difficoltà: va pubblicata all'albo e in Amministrazione trasparente",
+   "passi": [
+    [
+     "C'è una norma? Sì",
+     "albo e D.lgs. 33/2013, artt. 26-27"
+    ],
+    [
+     "Dati necessari: importo, finalità, graduatoria",
+     "i nomi non servono"
+    ],
+    [
+     "Limite: art. 26, comma 4",
+     "vietato rivelare il disagio economico-sociale"
+    ],
+    [
+     "Beneficiari A, B, C",
+     "elenco nominativo in allegato non pubblicato"
+    ]
+   ],
+   "note": "Esempio svolto del capitolo 6. Richieste di accesso con dati di terzi: riconoscerle e passarle al responsabile del procedimento; il bilanciamento è nel livello medio."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Si può pubblicare all'albo una determina con la percentuale di invalidità di un dipendente?",
+   "opzioni": [
+    "A. Sì, se la determina è un atto obbligatorio",
+    "B. No, i dati sulla salute non si diffondono"
+   ],
+   "note": "Risposta: B (art. 2-septies, c. 8, Codice privacy). Il dato va in un allegato non pubblicato."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 5,
+   "titolo": "I diritti del cittadino",
+   "sottotitolo": "Capitolo 7",
+   "note": "Tempo: 30 minuti."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "I diritti dell'interessato",
+   "intestazioni": [
+    "Diritto",
+    "In parole semplici"
+   ],
+   "righe": [
+    [
+     "Accesso (art. 15)",
+     "Sapere quali dati ha l'ente e averne copia"
+    ],
+    [
+     "Rettifica (art. 16)",
+     "Correggere i dati sbagliati"
+    ],
+    [
+     "Cancellazione (art. 17)",
+     "Nei casi previsti; limiti per gli obblighi di legge"
+    ],
+    [
+     "Limitazione e opposizione (artt. 18, 21)",
+     "Congelare il trattamento, opporsi"
+    ],
+    [
+     "Decisioni automatizzate (art. 22)",
+     "Non subire decisioni solo automatiche"
+    ]
+   ],
+   "note": "Più il reclamo al Garante (art. 77). La portabilità (art. 20) non si applica ai compiti pubblici. Esempio: non si cancella un nome dall'anagrafe, ma si rettifica un dato errato."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Riconoscere e smistare una richiesta",
+   "punti": [
+    "Arriva in qualsiasi forma, anche senza parole tecniche",
+    "Risposta entro un mese, prorogabile di due nei casi complessi",
+    "Il mese decorre dall'arrivo all'ente, non all'ufficio giusto",
+    "Protocolla, inoltra secondo la procedura, non rispondere nel merito se non tocca a te"
+   ],
+   "note": "Art. 12 GDPR. Mai dare dati a chi dice di essere l'interessato senza verifica. Smistare le tre richieste del libro: cognome errato (rettifica), fascicolo dei servizi sociali (accesso, con attenzione ai dati di terzi), foto su Facebook (revoca o cancellazione)."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 6,
+   "titolo": "Sicurezza e data breach",
+   "sottotitolo": "Capitoli 8 e 9",
+   "note": "Tempo: 60 minuti per i due capitoli."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Sicurezza nel lavoro quotidiano",
+   "punti": [
+    "Password lunghe e personali, autenticazione a più fattori, schermo bloccato",
+    "Accedi solo ai dati che ti servono: la curiosità è accesso non autorizzato",
+    "Controlla i destinatari; Ccn per gli invii multipli",
+    "Phishing: urgenza, mittente simile, link e allegati strani",
+    "IA generativa solo autorizzata e senza dati personali"
+   ],
+   "note": "Art. 32 GDPR. Se hai cliccato su un link sospetto, avvisa subito i servizi informatici. Scrivania pulita, stampanti, distruggi-documenti. Rinvio al corso sull'AI Act."
+  },
+  {
+   "tipo": "definizione",
+   "termine": "Data breach",
+   "definizione": "Violazione di sicurezza che comporta, in modo accidentale o illecito, distruzione, perdita, modifica, divulgazione non autorizzata o accesso ai dati personali (art. 4, n. 12).",
+   "in_parole": "Non serve un hacker: un'e-mail sbagliata, una chiavetta persa, un atto pubblicato male.",
+   "note": "Elencare gli esempi della tabella del capitolo 9, compreso il collega che consulta pratiche per curiosità."
+  },
+  {
+   "tipo": "numero",
+   "titolo": "Il termine per notificare al Garante",
+   "numero": "72 ore",
+   "testo": "da quando l'ente viene a conoscenza della violazione, se c'è un rischio per le persone",
+   "fonte": "art. 33 GDPR; comunicazione agli interessati se il rischio è elevato (art. 34)",
+   "note": "Chi notifica è l'ente, con il DPO. Il dipendente non decide la gravità: segnala subito, descrive i fatti, limita il danno, non cancella le tracce. Le proposte del Digital Omnibus di portare il termine a 96 ore non sono legge."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Caso",
+   "domanda": "Hai mandato una PEC con dati sanitari al destinatario sbagliato. Quali sono le prime tre cose da fare?",
+   "note": "Risposta: 1) segnalare subito secondo la procedura; 2) chiedere al destinatario di cancellare e confermarlo per iscritto; 3) descrivere i fatti a chi gestisce l'incidente, senza cancellare le tracce. Nascondere aggrava sempre. Sanzioni del Garante anche alle PA; per il dipendente conseguenze disciplinari, civili, penali."
+  },
+  {
+   "tipo": "sintesi",
+   "titolo": "Da ricordare",
+   "punti": [
+    "Dato personale è ogni informazione su una persona identificabile; salute e giudiziari richiedono più cautele",
+    "La PA tratta i dati per legge, non per consenso; pubblica solo ciò che una norma prevede, e solo il necessario",
+    "Richieste dei cittadini e incidenti si riconoscono e si segnalano subito"
+   ],
+   "prossimo": "Livello medio: basi giuridiche, informative, diritti, trasparenza, fornitori e data breach passo per passo",
+   "note": "Chiudere con il test di livello (60 minuti)."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Fonti",
+   "intestazioni": [
+    "Fonte",
+    "Dove trovarla"
+   ],
+   "righe": [
+    [
+     "GDPR, Reg. (UE) 2016/679",
+     "EUR-Lex: data.europa.eu/eli/reg/2016/679/oj"
+    ],
+    [
+     "Codice privacy, D.lgs. 196/2003",
+     "Normattiva: normattiva.it"
+    ],
+    [
+     "D.lgs. 33/2013 e L. 241/1990",
+     "Normattiva: normattiva.it"
+    ],
+    [
+     "Garante, Linee guida trasparenza 2014",
+     "garanteprivacy.it, provv. n. 243/2014"
+    ],
+    [
+     "Garante, pagine su RPD e data breach",
+     "garanteprivacy.it"
+    ]
+   ],
+   "note": "Fonti verificate l'8 dicembre 2026. Elenco completo nella sezione Per approfondire del libro. Prima di citare una norma in un atto, controllare il testo vigente."
+  }
+ ]
+}
