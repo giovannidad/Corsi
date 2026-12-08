@@ -1,0 +1,631 @@
+{
+ "stile": "aziendale_scuro",
+ "corso": "Diritto tributario · Livello avanzato",
+ "slides": [
+  {
+   "tipo": "copertina",
+   "livello": "Livello avanzato",
+   "titolo": "Diritto tributario",
+   "sottotitolo": "Processo, prova, abuso, reati, fiscalità internazionale e IVA complessa",
+   "dati": "Formazione interna · Giovanni D'Addabbo · dicembre 2026",
+   "note": "Durata 7 ore. Il livello presuppone il medio: istruttoria, contraddittorio, metodi, autotutela, sanzioni, riscossione. Chiedere ai partecipanti l'area (grandi contribuenti, legale, contenzioso, verifiche). Libro: Come usare questo libro."
+  },
+  {
+   "tipo": "obiettivi",
+   "titolo": "Alla fine saprai",
+   "punti": [
+    "Valutare la tenuta di un atto nel processo tributario",
+    "Ripartire l'onere della prova (art. 52, c. 5, TU giustizia)",
+    "Distinguere abuso, simulazione, evasione e risparmio lecito",
+    "Coordinare procedimento tributario e penale",
+    "Risolvere casi internazionali e di frode IVA",
+    "Gestire compliance, responsabilità e questioni aperte"
+   ],
+   "note": "Sono gli otto obiettivi del libro, raggruppati. Libro: Come usare questo libro."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Il cambio di prospettiva",
+   "punti": [
+    "Livello medio: come si emette un atto corretto",
+    "Livello avanzato: l'atto reggerà davanti a un giudice?",
+    "Contraddittorio, motivazione e prove utilizzabili decidono le liti",
+    "Nel contenzioso 2027-2030 conta ancora la fonte storica"
+   ],
+   "note": "Ripasso dei punti critici: art. 6-bis, art. 7 (niente integrazione in giudizio), art. 7-quinquies, termini art. 293 TU (già art. 43), sanzioni riformate, riscossione frazionata. Libro: cap. 0."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 1,
+   "titolo": "Il processo tributario",
+   "sottotitolo": "Capitolo 1"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Le scadenze del primo grado",
+   "intestazioni": [
+    "Atto",
+    "Termine",
+    "Norma (TU giustizia)"
+   ],
+   "righe": [
+    [
+     "Ricorso",
+     "60 giorni dalla notifica dell'atto",
+     "art. 67 (già art. 21)"
+    ],
+    [
+     "Costituzione del ricorrente",
+     "30 giorni dal ricorso",
+     "art. 68 (già art. 22)"
+    ],
+    [
+     "Controdeduzioni dell'Ufficio",
+     "60 giorni dalla notifica del ricorso",
+     "art. 69 (già art. 23)"
+    ],
+    [
+     "Giudice monocratico",
+     "liti fino a 5.000 euro",
+     "art. 49 (già art. 4-bis)"
+    ],
+    [
+     "Difesa tecnica",
+     "obbligatoria oltre 3.000 euro",
+     "art. 57 (già art. 12)"
+    ]
+   ],
+   "note": "L'Agenzia sta in giudizio con i propri funzionari nei gradi di merito; in Cassazione con l'Avvocatura dello Stato. Con le controdeduzioni si propongono le eccezioni non rilevabili d'ufficio. Reclamo-mediazione abrogato dal D.Lgs. 220/2023. Libro: cap. 1."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "La prova in giudizio (art. 52 TU giustizia)",
+   "punti": [
+    "Poteri istruttori del giudice nei limiti dei fatti dedotti",
+    "Giuramento escluso; consulenza tecnica ammessa",
+    "Testimonianza scritta, anche senza accordo delle parti",
+    "Non sui fatti attestati in atti facenti fede fino a querela di falso"
+   ],
+   "note": "Già art. 7 D.Lgs. 546/1992, riformato dalla L. 130/2022. Nel PVC distinguere fatti constatati e valutazioni: è il primo atto difensivo. Le dichiarazioni di terzi sono indizi da riscontrare. Libro: cap. 1."
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Cautela e appello",
+   "sinistra": {
+    "titolo": "Sospensione (art. 96)",
+    "punti": [
+     "Danno grave e irreparabile",
+     "Udienza entro 30 giorni, separata dal merito",
+     "Anche parziale e con garanzia",
+     "Merito entro 90 giorni se sospeso"
+    ]
+   },
+   "destra": {
+    "titolo": "Appello (art. 112)",
+    "punti": [
+     "Niente nuove prove, salvo indispensabili",
+     "O non prodotte per causa non imputabile",
+     "Deleghe di firma e notifiche: mai in appello",
+     "Termine breve: 60 giorni dalla notifica"
+    ]
+   },
+   "note": "Art. 96 già art. 47; art. 112 già art. 58 D.Lgs. 546/1992. Nell'udienza cautelare contestare fumus e periculum: capienza del patrimonio, rateazione possibile. Garanzia esclusa con ISA almeno 9 negli ultimi tre periodi. Libro: cap. 1."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "La conciliazione (artt. 99-102 TU giustizia)",
+   "intestazioni": [
+    "Momento",
+    "Sanzioni dovute"
+   ],
+   "righe": [
+    [
+     "Primo grado",
+     "40% del minimo"
+    ],
+    [
+     "Secondo grado",
+     "50% del minimo"
+    ],
+    [
+     "Cassazione",
+     "60% del minimo"
+    ]
+   ],
+   "note": "Fuori udienza (art. 99), in udienza (art. 100), su proposta della corte (art. 101). Pagamento o prima rata entro 20 giorni. Per l'Ufficio è una scelta motivata sul rischio di soccombenza, i costi e i tempi: proporzionalità (art. 10-ter Statuto). Libro: cap. 1."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "L'Ufficio deposita in appello la delega di firma dell'avviso, che esiste ed è regolare. Il documento è utilizzabile?",
+   "opzioni": [
+    "A. Sì, è un documento indispensabile",
+    "B. No, se poteva essere prodotto in primo grado",
+    "C. Sì, con il consenso del contribuente"
+   ],
+   "note": "Risposta: B. Art. 112, comma 3, TU giustizia tributaria: deleghe, procure e notifiche mai in appello. Libro: cap. 1."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 2,
+   "titolo": "La prova",
+   "sottotitolo": "Capitolo 2"
+  },
+  {
+   "tipo": "definizione",
+   "termine": "Onere della prova (art. 52, c. 5)",
+   "definizione": "L'amministrazione prova le violazioni contestate. Il giudice annulla se la prova manca, è contraddittoria o è insufficiente a dimostrare in modo circostanziato e puntuale le ragioni della pretesa e delle sanzioni. Il contribuente prova le ragioni del rimborso.",
+   "in_parole": "Chi pretende deve dimostrare, con fatti precisi, non con formule.",
+   "note": "Già art. 7, c. 5-bis, D.Lgs. 546/1992 (L. 130/2022), per i giudizi dal 16 settembre 2022. Le presunzioni legali restano. Questione aperta: quanto la regola inasprisca la prova delle presunzioni semplici. Libro: cap. 2."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Chi prova che cosa",
+   "intestazioni": [
+    "Strumento",
+    "Ufficio",
+    "Contribuente"
+   ],
+   "righe": [
+    [
+     "Presunzione legale",
+     "prova il fatto noto",
+     "prova contraria"
+    ],
+    [
+     "Presunzione semplice",
+     "indizi gravi, precisi, concordanti",
+     "smentisce gli indizi"
+    ],
+    [
+     "Agevolazioni e rimborsi",
+     "contesta",
+     "prova i presupposti"
+    ],
+    [
+     "Dichiarazioni di terzi",
+     "indizi da riscontrare",
+     "può portare testimoni"
+    ]
+   ],
+   "note": "Prove acquisite oltre i termini dell'art. 12 o in violazione di legge: inutilizzabili (art. 7-quinquies Statuto). Accesso domiciliare senza valida autorizzazione: Cass. SS.UU. 16424/2002. Esempio del bar: grammatura, sfridi, prezzo praticato vanno motivati. Libro: cap. 2."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 3,
+   "titolo": "Abuso del diritto ed elusione",
+   "sottotitolo": "Capitolo 3"
+  },
+  {
+   "tipo": "definizione",
+   "termine": "Abuso del diritto (art. 10-bis Statuto)",
+   "definizione": "Una o più operazioni prive di sostanza economica che, pur nel rispetto formale delle norme fiscali, realizzano essenzialmente vantaggi fiscali indebiti. Non sono abusive le operazioni giustificate da valide ragioni extrafiscali non marginali.",
+   "in_parole": "Tutto è lecito sulla carta, ma l'operazione esiste solo per pagare meno.",
+   "note": "Introdotto dal D.Lgs. 128/2015, che ha abrogato l'art. 37-bis D.P.R. 600/1973. Radici: CGUE Halifax (C-255/02, 2006); Cass. SS.UU. 30055/2008. Resta libera la scelta tra regimi opzionali: legittimo risparmio d'imposta. Libro: cap. 3."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "La diagnosi viene prima dello strumento",
+   "intestazioni": [
+    "Figura",
+    "Strumento",
+    "Rilevanza penale"
+   ],
+   "righe": [
+    [
+     "Legittimo risparmio",
+     "nessuno",
+     "no"
+    ],
+    [
+     "Abuso del diritto",
+     "art. 10-bis, procedura speciale",
+     "no (comma 13)"
+    ],
+    [
+     "Simulazione",
+     "accertamento sull'operazione reale",
+     "sì, sopra le soglie"
+    ],
+    [
+     "Evasione",
+     "accertamento ordinario",
+     "sì, sopra le soglie"
+    ]
+   ],
+   "note": "L'abuso è residuale: si usa solo se il vantaggio non si disconosce con norme specifiche. Contestare come abuso una simulazione sacrifica la rilevanza penale e impone la procedura speciale. Libro: cap. 3."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "La procedura dell'art. 10-bis",
+   "punti": [
+    "Richiesta di chiarimenti a pena di nullità: 60 giorni per rispondere",
+    "Atto specificamente motivato su condotta, norme eluse, chiarimenti",
+    "L'Ufficio prova l'abuso, non rilevabile d'ufficio dal giudice",
+    "Il contribuente prova le valide ragioni extrafiscali",
+    "Inopponibilità; sanzioni amministrative, non penali"
+   ],
+   "note": "Proroga della decadenza per garantire i 60 giorni. Interpello antiabuso: art. 11, c. 1, lett. c, Statuto. Coordinamento con l'art. 6-bis: rispettare entrambe le garanzie. Registro: l'art. 20 non valorizza gli atti collegati (Corte cost. 158/2020); resta l'art. 10-bis. Libro: cap. 3."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Una società vende un immobile a una collegata dichiarando un prezzo inferiore a quello pagato con un accordo occulto. Quale strumento?",
+   "opzioni": [
+    "A. Abuso del diritto, art. 10-bis",
+    "B. Accertamento sulla simulazione del prezzo",
+    "C. Nessuno: è risparmio d'imposta"
+   ],
+   "note": "Risposta: B. C'è un'operazione apparente diversa da quella voluta: simulazione, con possibile rilevanza penale. Libro: cap. 3."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 4,
+   "titolo": "Reati tributari e doppio binario",
+   "sottotitolo": "Capitolo 4"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Reati e soglie (TU sanzioni, titolo penale)",
+   "intestazioni": [
+    "Reato",
+    "Articolo (fonte storica)",
+    "Soglia"
+   ],
+   "righe": [
+    [
+     "Fatture per operazioni inesistenti",
+     "art. 74 (art. 2)",
+     "nessuna"
+    ],
+    [
+     "Infedele dichiarazione",
+     "art. 76 (art. 4)",
+     "imposta evasa oltre 100.000"
+    ],
+    [
+     "Omessa dichiarazione",
+     "art. 77 (art. 5)",
+     "imposta evasa oltre 50.000"
+    ],
+    [
+     "Omesso versamento IVA",
+     "art. 83 (art. 10-ter)",
+     "oltre 250.000 per periodo"
+    ],
+    [
+     "Omesse ritenute certificate",
+     "art. 82 (art. 10-bis)",
+     "oltre 150.000 per periodo"
+    ],
+    [
+     "Indebita compensazione",
+     "art. 84 (art. 10-quater)",
+     "oltre 50.000 annui"
+    ]
+   ],
+   "note": "Altri reati senza soglia: emissione di fatture false (art. 79), occultamento di scritture (art. 81). Fonte storica: D.Lgs. 74/2000. Credito non spettante non punibile se c'è obiettiva incertezza (art. 84, c. 3). Libro: cap. 4."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Non punibilità e attenuanti (artt. 89-90)",
+   "punti": [
+    "Omessi versamenti e crediti non spettanti: pagamento prima del dibattimento",
+    "Reati dichiarativi: pagamento prima della conoscenza dei controlli",
+    "Crisi di liquidità non imputabile: omessi versamenti non punibili",
+    "Pagamento prima della chiusura del dibattimento: pena fino alla metà"
+   ],
+   "note": "Già artt. 13 e 13-bis D.Lgs. 74/2000. Rateazione in corso all'apertura del dibattimento: tre mesi, prorogabili. Particolare tenuità: indici dell'art. 89, c. 5. Confisca anche per equivalente (art. 87); responsabilità dell'ente (art. 25-quinquiesdecies D.Lgs. 231/2001). Libro: cap. 4."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Il doppio binario",
+   "punti": [
+    "Autonomia: accertamento e processo non si sospendono (art. 97)",
+    "Specialità: si applica la norma speciale (art. 96)",
+    "Sanzioni irrogate, esecuzione sospesa nei casi dell'art. 98",
+    "Proporzionalità complessiva delle pene (art. 124 TU giustizia)"
+   ],
+   "note": "Già artt. 19, 20, 21 e 21-ter D.Lgs. 74/2000. Obbligo di denuncia: art. 331 c.p.p.; omessa denuncia: art. 361 c.p. Ne bis in idem: Corte EDU A e B c. Norvegia (2016), connessione sufficiente nella sostanza e nel tempo; CGUE Menci (C-524/15, 2018). Libro: cap. 4."
+  },
+  {
+   "tipo": "definizione",
+   "termine": "Sentenza penale nel processo tributario (art. 119)",
+   "definizione": "L'assoluzione irrevocabile perché il fatto non sussiste o l'imputato non lo ha commesso, pronunciata dopo dibattimento, sugli stessi fatti materiali, ha efficacia di giudicato nel processo tributario quanto a quei fatti.",
+   "in_parole": "Se il giudice penale ha accertato che il fatto non c'è, il giudice tributario non può dire il contrario.",
+   "note": "Già art. 21-bis D.Lgs. 74/2000. Questione aperta: solo sanzioni o anche imposta (Cass. 3800/2025; ord. interlocutoria 5714/2025, Sezioni Unite). Corte cost. n. 50/2026: non fondatezza con interpretazione; esclusi i casi di presunzioni legali tipiche e di assoluzione solo per inutilizzabilità delle prove. Libro: cap. 4."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 5,
+   "titolo": "Fiscalità internazionale",
+   "sottotitolo": "Capitolo 5"
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "La residenza fiscale dopo il D.Lgs. 209/2023",
+   "sinistra": {
+    "titolo": "Persone fisiche (art. 2 TUIR)",
+    "punti": [
+     "Maggior parte del periodo, frazioni di giorno",
+     "Residenza civilistica o presenza fisica",
+     "Domicilio: relazioni personali e familiari",
+     "Presunzione anagrafica: ora relativa"
+    ]
+   },
+   "destra": {
+    "titolo": "Società (art. 82 TUIR 2026)",
+    "punti": [
+     "Maggior parte del periodo d'imposta",
+     "Sede legale",
+     "Sede di direzione effettiva: decisioni strategiche",
+     "Gestione ordinaria in via principale"
+    ]
+   },
+   "note": "Art. 82 già art. 73 D.P.R. 917/1986. Cittadini trasferiti in Stati a fiscalità privilegiata: presunti residenti salvo prova contraria (art. 2, c. 3). Doppia residenza: tie-breaker della convenzione (abitazione permanente, centro degli interessi vitali, soggiorno abituale, nazionalità). Libro: cap. 5."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Stabile organizzazione e convenzioni",
+   "punti": [
+    "Sede fissa di affari; cantiere oltre tre mesi",
+    "Presenza economica significativa e continuativa",
+    "Escluse le attività solo preparatorie o ausiliarie",
+    "Convenzioni: ripartiscono il potere impositivo, non lo creano",
+    "Procedura amichevole e direttiva (UE) 2017/1852"
+   ],
+   "note": "Art. 183 TUIR 2026 (già art. 162). Antiframmentazione tra imprese correlate. Stabile organizzazione personale. Risoluzione controversie UE: artt. 120-129 TU adempimenti e accertamento (già D.Lgs. 49/2020). Libro: cap. 5."
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Prezzi di trasferimento e CFC",
+   "sinistra": {
+    "titolo": "Transfer pricing (art. 119, c. 8)",
+    "punti": [
+     "Valore di libera concorrenza",
+     "Analisi di funzioni, rischi e beni",
+     "Penalty protection: documentazione idonea",
+     "Accordi preventivi (art. 115 TU)"
+    ]
+   },
+   "destra": {
+    "titolo": "CFC (art. 186 TUIR 2026)",
+    "punti": [
+     "Controllo di soggetto non residente",
+     "Tassazione effettiva sotto il 15%",
+     "Oltre un terzo di redditi passivi",
+     "Esimente: attività economica effettiva"
+    ]
+   },
+   "note": "Art. 119, c. 8, già art. 110, c. 7; art. 186 già art. 167. Penalty protection: art. 27, c. 8, TU sanzioni (già art. 1, c. 6, D.Lgs. 471/1997). CFC e Cadbury Schweppes (C-196/04). Imposta minima globale 15% per gruppi da 750 milioni (D.Lgs. 209/2023). Scambio di informazioni: convenzioni e DAC. Libro: cap. 5."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Controllata estera tassata all'8%, attività industriale con 200 dipendenti e redditi quasi tutti da vendite. Si applica la CFC?",
+   "opzioni": [
+    "A. Sì: la tassazione è sotto il 15%",
+    "B. No: mancano i redditi passivi oltre un terzo",
+    "C. Sì, salvo interpello positivo"
+   ],
+   "note": "Risposta: B. Le due condizioni sono congiunte; in ogni caso l'attività economica effettiva sarebbe un'esimente. Libro: cap. 5."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 6,
+   "titolo": "IVA avanzata",
+   "sottotitolo": "Capitolo 6"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Operazioni inesistenti",
+   "intestazioni": [
+    "Tipo",
+    "Emittente",
+    "Destinatario"
+   ],
+   "righe": [
+    [
+     "Oggettivamente inesistente",
+     "IVA dovuta come indicata in fattura",
+     "detrazione sempre negata"
+    ],
+    [
+     "Soggettivamente inesistente",
+     "IVA dovuta come indicata",
+     "negata se sapeva o doveva sapere"
+    ]
+   ],
+   "note": "Art. 72, c. 9, TU IVA (già art. 21, c. 7, D.P.R. 633/1972). CGUE Kittel (C-439/04 e C-440/04, 2006): sapeva o avrebbe dovuto sapere. Mahagében (C-80/11 e C-142/11, 2012): niente obbligo generale di verificare il fornitore. Italmoda (2014): diniego anche senza norma nazionale. Libro: cap. 6."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "La frode carosello (caso Beta)",
+   "testo": "Beta acquista da Alfa 500.000 euro + IVA 110.000, prezzo inferiore del 12% al mercato",
+   "passi": [
+    [
+     "Alfa: 8 mesi di vita, niente dipendenti né IVA versata",
+     "missing trader"
+    ],
+    [
+     "Prezzo anomalo, stesso vettore, pagamenti girati all'estero",
+     "elementi oggettivi"
+    ],
+    [
+     "Beta rivende in Germania e chiede il rimborso",
+     "monetizzazione"
+    ],
+    [
+     "Beta non prova verifiche ragionevoli",
+     "manca la diligenza"
+    ],
+    [
+     "Detrazione di 110.000 negata, rimborso respinto",
+     "Kittel"
+    ]
+   ],
+   "note": "L'Ufficio prova frode e consapevolezza in modo circostanziato (art. 52, c. 5, TU giustizia); il contribuente prova la diligenza. Profilo penale per Beta: art. 74 TU sanzioni. Reverse charge (art. 64 TU IVA, già art. 17) nei settori a rischio. Rimborsi: art. 114 TU IVA (già art. 30). Libro: cap. 6."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 7,
+   "titolo": "Compliance e responsabilità",
+   "sottotitolo": "Capitolo 7"
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Adempimento collaborativo (artt. 143-147 TU)",
+   "punti": [
+    "Tax control framework certificato",
+    "Soglie: 750 milioni dal 2024, 500 dal 2026, 100 dal 2028",
+    "Interlocuzione preventiva e interpello abbreviato (45 giorni)",
+    "Rischi comunicati: niente sanzioni amministrative",
+    "Niente notizia di reato per l'infedele, salvo frode"
+   ],
+   "note": "TU adempimenti e accertamento, già D.Lgs. 128/2015 come modificato dal D.Lgs. 221/2023. Contraddittorio obbligatorio prima di una posizione contraria. Concordato preventivo biennale: artt. 89-111 TU, stabilità del reddito e cause di decadenza. Libro: cap. 7."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Le responsabilità del funzionario",
+   "intestazioni": [
+    "Piano",
+    "Presupposto",
+    "Esempi"
+   ],
+   "righe": [
+    [
+     "Disciplinare",
+     "violazione dei doveri d'ufficio",
+     "codice di comportamento (D.P.R. 62/2013)"
+    ],
+    [
+     "Erariale",
+     "danno con dolo o colpa grave",
+     "decadenza per negligenza; spese di lite"
+    ],
+    [
+     "Penale",
+     "reati contro la PA",
+     "corruzione, segreto d'ufficio, art. 615-ter"
+    ],
+    [
+     "Civile",
+     "danno al contribuente",
+     "risponde l'amministrazione, con rivalsa"
+    ]
+   ],
+   "note": "Abuso d'ufficio abrogato dalla L. 114/2024. Disciplina della colpa grave erariale modificata più volte: verificare il testo vigente. L'autotutela obbligatoria e la conciliazione motivata tutelano anche il funzionario. Libro: cap. 7."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 8,
+   "titolo": "Questioni aperte e casi complessi",
+   "sottotitolo": "Capitolo 8"
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Le fatture della società Delta (caso 1)",
+   "testo": "Costi per 300.000 da fatture di Omega, cartiera; IVA detratta 66.000; denaro restituito in contanti",
+   "passi": [
+    [
+     "Operazioni oggettivamente inesistenti, non abuso",
+     "qualificazione"
+    ],
+    [
+     "IRES 72.000; IVA 66.000 indetraibile",
+     "imposte"
+    ],
+    [
+     "Infedele 70% aumentata da metà al doppio",
+     "art. 27, c. 5, TU sanzioni"
+    ],
+    [
+     "Art. 74 TU sanzioni senza soglia: notizia di reato",
+     "art. 331 c.p.p."
+    ],
+    [
+     "Contraddittorio; decadenza 31/12/2030",
+     "procedimento"
+    ]
+   ],
+   "note": "Minimo 105%: IRES 75.600, IVA 69.300; cumulo per più tributi (art. 13); sanzione alla società (art. 10). Esecuzione delle sanzioni: art. 98, c. 3 (ente responsabile ex D.Lgs. 231/2001). Per Omega: art. 79. Libro: cap. 8."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Questioni aperte",
+   "intestazioni": [
+    "Questione",
+    "Stato"
+   ],
+   "righe": [
+    [
+     "Art. 119 TU giustizia sull'imposta",
+     "Corte cost. 50/2026; Sezioni Unite attese"
+    ],
+    [
+     "Art. 52, c. 5, e presunzioni semplici",
+     "orientamenti non uniformi"
+    ],
+    [
+     "Art. 10-bis e art. 6-bis Statuto",
+     "prassi in evoluzione"
+    ],
+    [
+     "Conferimento e cessione quote nel registro",
+     "giurisprudenza oscillante"
+    ],
+    [
+     "Testi unici e periodi anteriori al 2027",
+     "regole transitorie caso per caso"
+    ]
+   ],
+   "note": "Su una questione aperta: scegliere la posizione più solida, motivarla dando conto degli orientamenti contrari, valutare il rischio di soccombenza anche per la conciliazione. Fonti per aggiornarsi: cortecostituzionale.it, Italgiure, Normattiva, circolari dell'Agenzia. Libro: cap. 8."
+  },
+  {
+   "tipo": "sintesi",
+   "titolo": "Da ricordare",
+   "punti": [
+    "La tenuta dell'atto si costruisce in istruttoria: prova circostanziata, motivazione completa, documenti in primo grado",
+    "La qualificazione decide lo strumento: prima inesistenza e simulazione, poi norme specifiche, infine l'art. 10-bis",
+    "Doppio binario, fiscalità internazionale e frodi IVA chiedono coordinamento, fonti europee e motivazioni rigorose"
+   ],
+   "prossimo": "Test finale del livello avanzato",
+   "note": "Chiudere con il test di livello (90 minuti, soglia 75/100)."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Fonti",
+   "intestazioni": [
+    "Fonte",
+    "Dove trovarla"
+   ],
+   "righe": [
+    [
+     "L. 212/2000 (Statuto), testo vigente",
+     "Normattiva: normattiva.it"
+    ],
+    [
+     "TU 173 e 175/2024, 10, 117 e 141/2026",
+     "Gazzetta Ufficiale: gazzettaufficiale.it"
+    ],
+    [
+     "Corte cost. 158/2020 e 50/2026",
+     "cortecostituzionale.it"
+    ],
+    [
+     "Cass. SS.UU. 16424/2002 e 30055/2008",
+     "italgiure.giustizia.it"
+    ],
+    [
+     "CGUE Halifax, Kittel, Cadbury, Mahagében",
+     "curia.europa.eu"
+    ],
+    [
+     "Corte EDU A e B c. Norvegia (2016)",
+     "hudoc.echr.coe.int"
+    ]
+   ],
+   "note": "Fonti verificate l'8 dicembre 2026. Elenco completo nella sezione Fonti del libro."
+  }
+ ]
+}
