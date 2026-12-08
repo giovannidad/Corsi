@@ -84,7 +84,7 @@ Al dicembre 2026 restano aperti alcuni punti, da monitorare:
 
 - **aggiornamento delle Linee guida.** Con il provvedimento n. 11/2026 (gennaio 2026) AgID ha istituito un gruppo di lavoro per aggiornare le Linee guida e il Regolamento sui criteri per la fornitura dei servizi di conservazione. Alla data del libro non risulta pubblicata una nuova versione. Nel frattempo AgID ha condotto una rilevazione sull'attuazione delle Linee guida presso le PA;
 - **PEC e servizi di recapito qualificati.** L'art. 48 CAD sulla PEC è vigente. È destinato a essere abrogato dall'entrata in vigore di un DPCM, previsto dal D.Lgs. 217/2017 come modificato nel 2018, che adegui la PEC ai servizi elettronici di recapito certificato qualificati del regolamento eIDAS (spesso chiamati REM). Il decreto non risulta adottato;
-- **modifiche al CAD.** La stampa specializzata ha riferito di uno schema di decreto legislativo di modifica del CAD approvato in via preliminare dal Consiglio dei ministri il 25 novembre 2026, con novità anche sulle notifiche tramite SEND. Il testo non è stato verificato per questo libro: va seguito l'iter fino alla pubblicazione in Gazzetta Ufficiale.
+- **modifiche al CAD.** La stampa specializzata ha riferito di uno schema di decreto legislativo di modifica del CAD approvato in via preliminare dal Consiglio dei ministri il 25 novembre 2026, in attuazione dell'art. 11 della L. 167/2025. Le sintesi pubblicate parlano di adeguamento a eIDAS, requisiti più stringenti per SPID, IT-Wallet tra gli strumenti di accesso, e funzioni sulla sicurezza informatica attribuite all'Agenzia per la cybersicurezza nazionale. Citano anche PEC qualificata e SEND, ma senza dettagli. Lo schema è stato trasmesso al Parlamento per i pareri. Il testo non è stato verificato per questo libro: va seguito l'iter fino alla pubblicazione in Gazzetta Ufficiale.
 
 Il **Piano triennale per l'informatica nella PA 2024-2026**, nell'aggiornamento 2026, fissa per la gestione documentale (obiettivo 3.3) il traguardo che tutte le amministrazioni abbiano adottato il manuale di conservazione e nominato il responsabile della conservazione, pubblicando gli atti in "Amministrazione trasparente".
 
@@ -406,7 +406,7 @@ Una cattiva gestione documentale non resta senza conseguenze. Un termine perso p
 | Protezione dei dati | Trattamenti non conformi; violazioni dei dati | GDPR, artt. 82-83; poteri del Garante |
 | Tutela dei beni culturali | Scarto non autorizzato; mancata conservazione | D.Lgs. 42/2004, Parte quarta |
 
-> **Attenzione.** Questa tabella è una mappa per orientarsi, non un catalogo di casi. La qualificazione di un fatto (ad esempio se l'alterazione di una registrazione integra un determinato reato) dipende dalle circostanze concrete e va valutata con l'ufficio legale. Questo libro non cita giurisprudenza sul punto perché non è stata verificata per questa edizione.
+> **Attenzione.** Questa tabella è una mappa per orientarsi, non un catalogo di casi. La qualificazione di un fatto (ad esempio se l'alterazione di una registrazione integra un determinato reato) dipende dalle circostanze concrete e va valutata con l'ufficio legale. Un precedente noto: secondo la massima di Cass. pen. n. 8684 del 26 febbraio 2004, il registro di protocollo è atto di fede privilegiata e il timbro di protocollo ne è la prosecuzione. Perciò apporre con il timbro una falsa data di ricezione integra il falso materiale del pubblico ufficiale in atto pubblico (art. 476 c.p.), anche se il registro non riporta la stessa annotazione. Il precedente è citato dalla massima pubblicata, non dal testo integrale: prima di richiamarlo in un atto va letta la sentenza.
 
 ## Il fascicolo come prova in giudizio
 Nel contenzioso amministrativo il Comune deposita i documenti del procedimento. Un fascicolo informatico completo, con documenti registrati, metadati e ricevute di invio e consegna, è la migliore difesa: dimostra che cosa è stato ricevuto, quando, e che cosa è stato comunicato. Un fascicolo ricostruito a posteriori, con stampe di email e documenti senza registrazione, espone il Comune.
@@ -606,6 +606,7 @@ Verificate l'8 dicembre 2026.
 - Legge 241/1990, artt. 2, 8, 18-bis; D.Lgs. 33/2013, art. 5 (Normattiva).
 - D.L. 76/2020, art. 26 (Normattiva).
 - Regolamento (UE) 910/2014 (eIDAS) e Regolamento (UE) 2016/679 (GDPR), EUR-Lex.
+- Codice penale, artt. 476 e 479; Cass. pen. n. 8684 del 26 febbraio 2004 (massima, avvocato.it).
 
 ## AgID
 - Linee guida sulla formazione, gestione e conservazione dei documenti informatici e allegati 1-6, applicate dal 1° gennaio 2022.

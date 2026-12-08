@@ -468,7 +468,7 @@ Al livello base hai visto la struttura del titolario per titoli e classi. Nella 
 > **Esempio.** Il titolario dei Comuni colloca i cimiteri nel titolo XI (Servizi demografici), classe 4 "Polizia mortuaria e cimiteri"; ma la costruzione di un cimitero è un'opera pubblica (VI.5) e l'edificazione di una tomba da parte di privati è edilizia privata (VI.3). La funzione, non l'oggetto materiale, decide la classe.
 
 ## Il fascicolo informatico
-Le Linee guida (par. 3.3.1) stabiliscono che l'AOO gestisce i flussi documentali mediante **fascicoli informatici** predisposti secondo il piano di classificazione, anche per fascicoli non legati a procedimenti. L'art. 41 del CAD aggiunge che l'amministrazione titolare del procedimento raccoglie nel fascicolo informatico gli atti, i documenti e i dati del procedimento, da chiunque formati.
+Le Linee guida (par. 3.3.1) stabiliscono che l'AOO gestisce i flussi documentali mediante **fascicoli informatici** predisposti secondo il piano di classificazione, anche per fascicoli non legati a procedimenti. L'art. 41 del CAD aggiunge che l'amministrazione titolare del procedimento raccoglie nel fascicolo informatico gli atti, i documenti e i dati del procedimento, da chiunque formati (formula del c. 2, da leggere come "soggetti giuridici" secondo il D.Lgs. 179/2016).
 
 Secondo l'art. 41, c. 2-ter, CAD il fascicolo informatico indica:
 

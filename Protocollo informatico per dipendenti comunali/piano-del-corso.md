@@ -136,7 +136,7 @@ graph TD
 ## Fonti
 Verificate l'8 dicembre 2026, salvo dove indicato.
 - **DPR 28 dicembre 2000, n. 445 (TUDA)**, su Normattiva, aggiornamento al 4 febbraio 2026. Ho controllato il testo degli artt. 50, 53, 54, 55, 56, 57, 61, 62, 63, 64, 67, 68 e 69.
-- **D.Lgs. 7 marzo 2005, n. 82 (CAD)**, su Normattiva, aggiornamento al 22 ottobre 2026. Ho controllato il testo degli artt. 6-bis, 6-ter (in vigore dal 21 aprile 2026), 6-quater, 20, 40, 40-bis, 43, 44, 47, 48, 65 e 71. Gli artt. 3-bis e 41 vanno ricontrollati sul testo integrale prima della stesura.
+- **D.Lgs. 7 marzo 2005, n. 82 (CAD)**, su Normattiva, aggiornamento al 22 ottobre 2026. Ho controllato il testo degli artt. 6-bis, 6-ter (in vigore dal 21 aprile 2026), 6-quater, 20, 40, 40-bis, 43, 44, 47, 48, 65 e 71. Artt. 3-bis (cc. 4, 4-bis, 4-quinquies) e 41 (cc. 2 e 2-ter) ricontrollati su Normattiva l'8 dicembre 2026: il contenuto usato nei libri corrisponde. Al c. 2 dell'art. 41 la formula "da chiunque formati" va letta come "soggetti giuridici" (D.Lgs. 179/2016), nota aggiunta nel libro del livello medio.
 - **AgID, Linee guida sulla formazione, gestione e conservazione dei documenti informatici** (testo con le modifiche del 2021, applicate dal 1° gennaio 2022), copia ufficiale sul portale trasparenza AgID. Ho letto l'intero testo: abrogazioni (salvi gli artt. 2 c. 1, 6, 9, 18 cc. 1 e 5, 20 e 21 del DPCM 3 dicembre 2013 sul protocollo), allegati 1-6, par. 2.1.1, cap. 3 (AOO, responsabile, manuale, registrazione, annullamento, registro giornaliero da trasmettere in conservazione entro la giornata lavorativa successiva), cap. 4 (conservazione, ruoli, pacchetti, scarto).
 - **AgID**: provvedimento n. 11/2026 (20 gennaio 2026), che istituisce un gruppo di lavoro per aggiornare le Linee guida e il Regolamento sulla conservazione. Alla data del piano non risulta pubblicata una nuova versione.
 - **Piano triennale per l'informatica nella PA 2024-2026, aggiornamento 2026**: obiettivo 3.3 su formazione, gestione e conservazione dei documenti informatici.
@@ -144,6 +144,8 @@ Verificate l'8 dicembre 2026, salvo dove indicato.
 - **D.Lgs. 42/2004 (Codice dei beni culturali)**: art. 21, c. 1, lett. d (scarto soggetto ad autorizzazione), riportato nelle Linee guida. Verificati anche gli artt. 10, c. 2, lett. b, e 30 (archivio storico: affari esauriti da oltre quarant'anni, in sezioni separate).
 - **Art. 26 D.L. 76/2020** (piattaforma SEND, gestita da PagoPA S.p.A.): commi 1-10 verificati su Normattiva (aggiornamento al 28 febbraio 2026).
 - **Regolamento (UE) 910/2014 (eIDAS)** e **Regolamento (UE) 2016/679 (GDPR)**, su EUR-Lex.
+- **Giurisprudenza**: Cass. pen. n. 8684 del 26 febbraio 2004, massima su avvocato.it (registro di protocollo atto di fede privilegiata; falsa data di ricezione con il timbro = art. 476 c.p.), citata nel livello avanzato. Non verificate e non citate: Cass. pen. Sez. V n. 10675/2023 (pagina non accessibile) e Cass. ord. n. 14500/2026 (riportata solo da un articolo divulgativo).
+- **Schema di d.lgs. di revisione del CAD** (CdM 25 novembre 2026, esame preliminare, art. 11 L. 167/2025): letti solo comunicato e sintesi di stampa ([Diritto e Giustizia](https://www.dirittoegiustizia.it/dettaglio/16750280/codice-dellamministrazione-digitale-via-libera-del-governo-alle-modifiche-su-spid-it-wallet-e-cybersicurezza), [Agenda Digitale](https://www.agendadigitale.eu/cittadinanza-digitale/nuovo-codice-dellamministrazione-digitale-cosa-prevede-la-riforma-punto-per-punto/)).
 - Altre fonti consultate: [AgID, monitoraggio dell'attuazione delle Linee guida](https://www.agid.gov.it/it/notizie/attuazione-delle-linee-guida-sulla-gestione-documentale-continua-la-raccolta-dei-dati); [Portale trasparenza AgID, gruppo di lavoro 2026](https://trasparenza.agid.gov.it/page/103/details/5529/istituzione-di-un-gruppo-di-lavoro-per-laggiornamento-delle-linee-guida-per-la-formazione-gestione-e-conservazione-dei-documenti-informatici-e-del-regolamento-sui-criteri-per-la-fornitura-dei-servizi-di-conservazione-dei-documenti-informatici.html); [Piano triennale, aggiornamento 2026](https://docs.italia.it/italia/piano-triennale-ict/pianotriennale-ict-doc/it/2024-2026-agg-2026/capitolo-3_servizi/formazione-gestione-e-conservazione-dei-documenti-informatici.html); [Titolario per i Comuni, edizione 2005](https://www.agid.gov.it/sites/default/files/repository_files/documenti_indirizzo/titolario_per_i_comuni.pdf); [Piano di conservazione per i Comuni](https://www.agid.gov.it/sites/default/files/repository_files/documenti_indirizzo/piano_conservazione_-_massimario_scarto_comuni.pdf).
 
 ## Stato
@@ -153,12 +155,12 @@ Verificate l'8 dicembre 2026, salvo dove indicato.
 | 2 Medio | fatto (40 pp.) | fatto (30 slide) | fatto |
 | 3 Avanzato | fatto (37 pp.) | fatto (30 slide) | fatto |
 
-Piano approvato e corso completato l'8 dicembre 2026; PDF controllati, deck senza avvisi. Dopo la produzione, il corso sarà pubblicato nel repository GitHub `giovannidad/Corsi`.
+Piano approvato e corso completato l'8 dicembre 2026; PDF controllati, deck senza avvisi. Pubblicato l'8 dicembre 2026 nel repository GitHub `giovannidad/Corsi`, cartella "Protocollo informatico per dipendenti comunali" (commit 76db575). 
 
 ## Punti da verificare
-- **Art. 48 CAD**: è ancora vigente. La sua abrogazione dipende da un DPCM sul passaggio ai servizi di recapito certificato qualificati (REM, conformi a eIDAS), che non risulta adottato.
-- **Schema di decreto legislativo che modifica il CAD**: approvato in via preliminare dal Consiglio dei ministri il 25 novembre 2026, secondo la stampa specializzata, con novità anche su SEND. Testo e iter da verificare e da monitorare.
-- **Nuova versione delle Linee guida AgID**: in preparazione dal gennaio 2026.
-- **Artt. 3-bis e 41 CAD**: contenuto verificato su Normattiva solo tramite sintesi, non sul testo letterale; da ricontrollare prima di citarli in un atto.
-- **Giurisprudenza penale sul registro di protocollo come atto pubblico**: non verificata, quindi non citata nei libri.
+Ricontrollati l'8 dicembre 2026.
+- **Art. 48 CAD**: ancora vigente. La sua abrogazione dipende da un DPCM sul passaggio ai servizi di recapito certificato qualificati (REM, conformi a eIDAS), che non risulta adottato.
+- **Schema di decreto legislativo che modifica il CAD** (CdM 25 novembre 2026, esame preliminare): le sintesi parlano di eIDAS, SPID, IT-Wallet, ripartizione AgID/ACN, PEC qualificata e SEND; trasmesso al Parlamento per i pareri. Testo non disponibile: da monitorare fino alla Gazzetta Ufficiale e poi aggiornare i libri.
+- **Nuova versione delle Linee guida AgID**: gruppo di lavoro attivo dal gennaio 2026; nessuna consultazione o nuova versione pubblicata.
+- **Giurisprudenza penale**: citata solo Cass. pen. 8684/2004 dalla massima; leggere la sentenza prima di richiamarla in un atto.
 - **Art. 26 D.L. 76/2020 (SEND)**: commi 1-10 verificati sul testo; commi 11-22-bis solo in sintesi.
