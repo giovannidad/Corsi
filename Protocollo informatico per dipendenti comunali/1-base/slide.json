@@ -1,0 +1,455 @@
+{
+ "stile": "aziendale_scuro",
+ "corso": "Il protocollo nel Comune · Livello base",
+ "slides": [
+  {
+   "tipo": "copertina",
+   "livello": "Livello base",
+   "titolo": "Il protocollo nel Comune",
+   "sottotitolo": "Le basi per ricevere, registrare e consegnare i documenti nel modo giusto",
+   "dati": "Formazione per il personale comunale · Giovanni D'Addabbo · dicembre 2026",
+   "note": "Presentazione del docente e dei partecipanti. Chiedere a ciascuno quanti documenti riceve in un giorno e da quali canali. Durata complessiva: 6 ore."
+  },
+  {
+   "tipo": "obiettivi",
+   "titolo": "Alla fine saprai",
+   "punti": [
+    "Spiegare a che cosa serve il protocollo",
+    "Distinguere documento informatico e analogico, originale e copia",
+    "Decidere che cosa si protocolla e che cosa no",
+    "Leggere registrazione e segnatura",
+    "Usare i canali giusti e trattare i documenti fuori posto",
+    "Classificare, fascicolare, evitare gli errori tipici"
+   ],
+   "note": "Sono i sette obiettivi del libro, raggruppati. Libro: Come usare questo libro."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 0,
+   "titolo": "Le fonti in due pagine",
+   "sottotitolo": "Capitolo 0"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Chi dice che cosa",
+   "intestazioni": [
+    "Fonte",
+    "Che cosa ti dice"
+   ],
+   "righe": [
+    [
+     "DPR 445/2000 (TUDA)",
+     "Che cosa si protocolla, con quali dati"
+    ],
+    [
+     "D.Lgs. 82/2005 (CAD)",
+     "Documenti digitali, domicilio digitale"
+    ],
+    [
+     "Linee guida AgID",
+     "Regole tecniche vincolanti dal 1/1/2022"
+    ],
+    [
+     "Manuale del Comune",
+     "Come si fa nel tuo ente"
+    ]
+   ],
+   "note": "Sottolineare che le Linee guida sono vincolanti (parere CdS 2122/2017 richiamato dalle Linee guida). Invitare tutti a cercare il manuale in Amministrazione trasparente. Libro: cap. 0."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 1,
+   "titolo": "Perché si protocolla",
+   "sottotitolo": "Capitolo 1"
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Le quattro funzioni del protocollo",
+   "punti": [
+    "Identificare ogni documento con numero e data",
+    "Provare che cosa è arrivato o partito, e quando",
+    "Far decorrere i termini (art. 2 c. 6 L. 241/1990)",
+    "Governare il percorso negli uffici"
+   ],
+   "note": "Raccontare il caso della domanda consegnata il 28 febbraio e protocollata il 4 marzo. Chiedere all'aula chi ha ragione. Libro: cap. 1. La data di protocollo di un'istanza non può essere diversa da quella di effettiva presentazione (art. 18-bis L. 241/1990)."
+  },
+  {
+   "tipo": "definizione",
+   "termine": "Area organizzativa omogenea (AOO)",
+   "definizione": "Insieme di uffici che gestiscono i documenti in modo unitario, con un unico registro di protocollo (art. 50 c. 4 TUDA).",
+   "in_parole": "Nella maggior parte dei Comuni l'AOO è tutto l'ente: un solo registro, niente protocolli di ufficio.",
+   "note": "Il responsabile della gestione documentale verifica l'eliminazione dei protocolli di settore (Linee guida). Libro: cap. 1. Domanda all'aula: un foglio di calcolo d'ufficio vale come protocollo? No."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 2,
+   "titolo": "Il documento",
+   "sottotitolo": "Capitolo 2"
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Analogico o informatico?",
+   "sinistra": {
+    "titolo": "Documento analogico",
+    "punti": [
+     "Su supporto fisico: carta",
+     "Esempio: lettera firmata a penna",
+     "La scansione ne è una copia"
+    ]
+   },
+   "destra": {
+    "titolo": "Documento informatico",
+    "punti": [
+     "È un file",
+     "Esempio: PDF firmato via PEC",
+     "Il Comune forma così i suoi originali (art. 40 CAD)"
+    ]
+   },
+   "note": "La stampa di un documento informatico è una copia analogica, non l'originale. Libro: cap. 2. Ciclo di vita: formazione, gestione, conservazione. Archivio corrente, di deposito, storico (sezione separata: affari esauriti da oltre 40 anni, art. 30 D.Lgs. 42/2004)."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Originale, duplicato, copia",
+   "intestazioni": [
+    "Che cos'è",
+    "Esempio"
+   ],
+   "righe": [
+    [
+     "Duplicato: file identico",
+     "Lo stesso PDF salvato su chiavetta"
+    ],
+    [
+     "Copia informatica: altro file",
+     "Da Word a PDF"
+    ],
+    [
+     "Copia per immagine",
+     "Scansione di una lettera"
+    ],
+    [
+     "Copia analogica",
+     "Stampa di un PDF"
+    ]
+   ],
+   "note": "Le copie valgono come l'originale se la conformità è attestata o non è disconosciuta (artt. 22-23 CAD). Dettagli al livello medio."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 3,
+   "titolo": "Che cosa si protocolla",
+   "sottotitolo": "Capitolo 3"
+  },
+  {
+   "tipo": "punti",
+   "titolo": "La regola: si protocolla",
+   "punti": [
+    "Documenti ricevuti e spediti",
+    "Tutti i documenti informatici",
+    "Comunicazioni da e verso domicili digitali (art. 40-bis CAD)",
+    "Istanze e dichiarazioni online"
+   ],
+   "note": "Art. 53 c. 5 TUDA. Le eccezioni sono un elenco chiuso. Libro: cap. 3."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Le esclusioni (art. 53 c. 5 TUDA)",
+   "punti": [
+    "Gazzette, bollettini e notiziari della PA",
+    "Note di ricezione di circolari; materiali statistici",
+    "Atti preparatori interni",
+    "Giornali, riviste, libri, pubblicità",
+    "Inviti a manifestazioni",
+    "Documenti in registrazione particolare"
+   ],
+   "note": "Registrazioni particolari: delibere, determinazioni, ordinanze, contratti, albo. Attenzione: l'invito non si protocolla, la richiesta di patrocinio sì."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Il metodo delle tre domande",
+   "testo": "Arriva via PEC l'invito alla cerimonia del 25 aprile",
+   "passi": [
+    [
+     "È ricevuto e rilevante per il Comune?",
+     "sì, è ricevuto"
+    ],
+    [
+     "Rientra nelle esclusioni?",
+     "sì: invito a manifestazione"
+    ],
+    [
+     "Conclusione: non si protocolla",
+     "l'esclusione prevale"
+    ]
+   ],
+   "note": "Ripetere con: reclamo di una cittadina via PEC (si protocolla), catalogo pubblicitario (no), determinazione (registro particolare)."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Una determinazione dirigenziale viene trasmessa a un'impresa con lettera di accompagnamento. Che cosa si protocolla?",
+   "opzioni": [
+    "A. La determinazione",
+    "B. La lettera in uscita",
+    "C. Niente"
+   ],
+   "note": "Risposta: B. La determinazione ha il suo registro particolare; la lettera di trasmissione è un documento spedito e va protocollata."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 4,
+   "titolo": "Leggere una registrazione",
+   "sottotitolo": "Capitolo 4"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "I dati obbligatori (art. 53 c. 1 TUDA)",
+   "intestazioni": [
+    "Elemento",
+    "Modificabile?"
+   ],
+   "righe": [
+    [
+     "Numero (automatico)",
+     "No"
+    ],
+    [
+     "Data (automatica)",
+     "No"
+    ],
+    [
+     "Mittente o destinatario",
+     "No"
+    ],
+    [
+     "Oggetto",
+     "No"
+    ],
+    [
+     "Impronta del file",
+     "No"
+    ],
+    [
+     "Assegnazione e classificazione",
+     "Sì"
+    ]
+   ],
+   "note": "L'impronta è calcolata con una funzione di hash: se il file cambia, cambia l'impronta. Assegnazione e classificazione sono le uniche modificabili (Linee guida par. 3.1.5). Numero: almeno sette cifre, progressivo, ricomincia ogni anno (art. 57): citarlo sempre con la data."
+  },
+  {
+   "tipo": "definizione",
+   "termine": "Segnatura di protocollo",
+   "definizione": "Associazione permanente e non modificabile al documento di numero, data e identificazione dell'ente o dell'AOO (art. 55 TUDA).",
+   "in_parole": "L'etichetta che rende il documento riconoscibile; si fa insieme alla registrazione.",
+   "note": "Registro giornaliero: va in conservazione entro la giornata lavorativa successiva (Linee guida). Libro: cap. 4."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 5,
+   "titolo": "Da dove arrivano i documenti",
+   "sottotitolo": "Capitolo 5"
+  },
+  {
+   "tipo": "punti",
+   "titolo": "I canali del Comune",
+   "punti": [
+    "PEC istituzionale e domicili digitali (pubblicati in IPA)",
+    "Portale dei servizi con SPID, CIE o CNS",
+    "Sportello e ufficio protocollo",
+    "Posta ordinaria e raccomandata",
+    "Email istituzionale ordinaria"
+   ],
+   "note": "Tra PA il fax è escluso (art. 47 CAD). Istanza online valida: firmata, con SPID/CIE/CNS, con copia del documento o dal domicilio digitale (art. 65 CAD)."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Documento arrivato al posto sbagliato",
+   "testo": "Domanda di contributo sulla tua email personale di lavoro",
+   "passi": [
+    [
+     "Non tenerla e non ignorarla",
+     "i termini corrono"
+    ],
+    [
+     "Inoltra subito l'originale al canale ufficiale",
+     "senza modificarlo"
+    ],
+    [
+     "Conserva la prova della data",
+     "inoltra il messaggio, non un riassunto"
+    ],
+    [
+     "Avvisa il mittente se il manuale lo prevede",
+     "userà il canale giusto"
+    ]
+   ],
+   "note": "Art. 18-bis c. 2 L. 241/1990: i termini decorrono dal ricevimento dell'ufficio competente, ma il ritardo genera contenzioso. Consiglio: risposta automatica durante le assenze."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Allo sportello arriva una domanda senza un allegato richiesto dal bando. La protocolli?",
+   "opzioni": [
+    "A. No, la restituisco",
+    "B. Sì, l'ufficio chiederà l'integrazione"
+   ],
+   "note": "Risposta: B. Si protocolla sempre; non spetta allo sportello valutare il merito."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 6,
+   "titolo": "Classificare e fascicolare",
+   "sottotitolo": "Capitolo 6"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Il titolario dei Comuni (ed. 2005)",
+   "intestazioni": [
+    "Titolo",
+    "Funzione"
+   ],
+   "righe": [
+    [
+     "I",
+     "Amministrazione generale"
+    ],
+    [
+     "III",
+     "Risorse umane"
+    ],
+    [
+     "VI",
+     "Pianificazione e gestione del territorio"
+    ],
+    [
+     "VII",
+     "Servizi alla persona"
+    ],
+    [
+     "IX",
+     "Polizia locale e sicurezza pubblica"
+    ],
+    [
+     "XI",
+     "Servizi demografici"
+    ]
+   ],
+   "note": "Esempio: VI.3 = edilizia privata. Usare sempre il titolario allegato al manuale del proprio Comune. La classificazione è obbligatoria anche per i documenti non protocollati."
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Tre operazioni diverse",
+   "sinistra": {
+    "titolo": "Protocollo",
+    "punti": [
+     "Assegna: quale ufficio?",
+     "Classifica: quale funzione?"
+    ]
+   },
+   "destra": {
+    "titolo": "Ufficio (UOR)",
+    "punti": [
+     "Fascicola: quale pratica?",
+     "Apre il fascicolo all'inizio",
+     "Tiene il fascicolo aggiornato"
+    ]
+   },
+   "note": "Esempio: richiesta di accesso su una pratica edilizia, classificata VI.3, assegnata all'edilizia privata, inserita nel fascicolo della pratica. Art. 41 CAD: fascicolo informatico del procedimento."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 7,
+   "titolo": "Errori, riservatezza, buone pratiche",
+   "sottotitolo": "Capitolo 7"
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Errori e blocchi",
+   "punti": [
+    "Dato sbagliato: si annulla, non si corregge (art. 54)",
+    "L'annullamento resta visibile e lo autorizza il responsabile",
+    "Mai protocollare due volte lo stesso documento",
+    "Sistema bloccato: registro di emergenza autorizzato (art. 63)"
+   ],
+   "note": "Registro di emergenza: causa, data e ora di inizio e fine; oltre 24 ore proroghe di massimo una settimana; recupero nel sistema al ripristino."
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Scrivere l'oggetto",
+   "sinistra": {
+    "titolo": "Da evitare",
+    "punti": [
+     "Contributo per Mario Rossi, malato",
+     "Segnalazione violenza in via Verdi 3",
+     "Varie"
+    ]
+   },
+   "destra": {
+    "titolo": "Meglio",
+    "punti": [
+     "Richiesta di contributo economico",
+     "Segnalazione riservata - servizi sociali",
+     "Descrizione chiara del contenuto"
+    ]
+   },
+   "note": "Minimizzazione dei dati (GDPR). I documenti delicati si marcano come riservati secondo il manuale. Dubbi sui dati: DPO."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Hai sbagliato il nome del mittente. Che cosa fai?",
+   "opzioni": [
+    "A. Riprotocollo il documento",
+    "B. Chiedo l'annullamento autorizzato",
+    "C. Correggo il campo"
+   ],
+   "note": "Risposta: B. Il campo non è modificabile; la seconda registrazione crea un doppione."
+  },
+  {
+   "tipo": "sintesi",
+   "titolo": "Da ricordare",
+   "punti": [
+    "Protocolla il giorno stesso: la data di protocollo è una prova",
+    "Un solo registro per AOO; classifica e fascicola sempre",
+    "Errori: annulla con autorizzazione; oggetti senza dati superflui"
+   ],
+   "prossimo": "Livello medio: casi difficili, firme, formati e fascicolo informatico",
+   "note": "Chiudere con le dieci regole d'oro del cap. 7 e distribuire il test."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Fonti",
+   "intestazioni": [
+    "Fonte",
+    "Dove"
+   ],
+   "righe": [
+    [
+     "DPR 445/2000 (TUDA)",
+     "normattiva.it"
+    ],
+    [
+     "D.Lgs. 82/2005 (CAD)",
+     "normattiva.it"
+    ],
+    [
+     "L. 241/1990; D.Lgs. 42/2004",
+     "normattiva.it"
+    ],
+    [
+     "Linee guida AgID documenti informatici",
+     "agid.gov.it"
+    ],
+    [
+     "Titolario dei Comuni, ed. 2005",
+     "agid.gov.it"
+    ],
+    [
+     "Manuale di gestione del Comune",
+     "Amministrazione trasparente"
+    ]
+   ],
+   "note": "Fonti verificate l'8 dicembre 2026. Elenco completo nel libro, sezione Per approfondire."
+  }
+ ]
+}

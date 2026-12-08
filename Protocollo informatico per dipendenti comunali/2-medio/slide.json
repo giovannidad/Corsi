@@ -1,0 +1,501 @@
+{
+ "stile": "aziendale_scuro",
+ "corso": "Il protocollo nel Comune · Livello medio",
+ "slides": [
+  {
+   "tipo": "copertina",
+   "livello": "Livello medio",
+   "titolo": "Il protocollo nel Comune",
+   "sottotitolo": "Registrare, validare, fascicolare e spedire: la pratica quotidiana",
+   "dati": "Formazione per il personale comunale · Giovanni D'Addabbo · dicembre 2026",
+   "note": "Chiedere ai partecipanti il caso più difficile incontrato al protocollo nell'ultimo mese: lo riprenderemo durante la giornata. Durata: 7 ore."
+  },
+  {
+   "tipo": "obiettivi",
+   "titolo": "Alla fine saprai",
+   "punti": [
+    "Usare organizzazione e manuale per risolvere i casi",
+    "Registrare casi difficili; annullare; usare l'emergenza",
+    "Valutare firme, istanze telematiche e comunicazioni tra PA",
+    "Formare documenti in uscita con formati, metadati e copie conformi",
+    "Costruire un fascicolo informatico completo",
+    "Scegliere il domicilio giusto e gestire l'accesso"
+   ],
+   "note": "I sette obiettivi del libro, raggruppati. Ripasso del livello base: cap. 0 del libro."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 1,
+   "titolo": "L'organizzazione documentale",
+   "sottotitolo": "Capitolo 1"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Chi fa che cosa",
+   "intestazioni": [
+    "Figura",
+    "Ruolo"
+   ],
+   "righe": [
+    [
+     "AOO",
+     "Ambito con un solo registro (art. 50 c. 4)"
+    ],
+    [
+     "Servizio art. 61 TUDA",
+     "Protocollo, flussi e archivi"
+    ],
+    [
+     "Responsabile gestione documentale",
+     "Preposto al servizio; manuale"
+    ],
+    [
+     "Vicario / coordinatore",
+     "Sostituisce / più AOO"
+    ],
+    [
+     "UOR e RPA",
+     "Trattano la pratica e il fascicolo"
+    ]
+   ],
+   "note": "Linee guida par. 3.1.2 e 3.4. Il servizio dell'art. 61 autorizza gli annullamenti (lett. g): non il dirigente di settore."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Il manuale: dove trovi le risposte",
+   "punti": [
+    "Organizzazione: chi protocolla, assegnazioni, abilitazioni",
+    "Formati e valutazione di interoperabilità",
+    "Annullamento, emergenza, registri particolari",
+    "Titolario, fascicoli, flussi",
+    "Sicurezza e piano di conservazione"
+   ],
+   "note": "Adottato con atto formale e pubblicato in Amministrazione trasparente (Linee guida par. 3.5). Metodo: qualifica, cerca, applica, segnala la lacuna."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 2,
+   "titolo": "Registrare: procedura e casi",
+   "sottotitolo": "Capitolo 2"
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "La procedura in entrata",
+   "testo": "Dalla ricezione alla presa in carico",
+   "passi": [
+    [
+     "Verifica: va protocollato? è già registrato?",
+     "evita doppioni"
+    ],
+    [
+     "Registrazione e segnatura in unica soluzione",
+     "art. 53 c. 3 TUDA"
+    ],
+    [
+     "Classificazione e assegnazione",
+     "instrada nell'archivio e all'ufficio"
+    ],
+    [
+     "Scansione dei documenti di carta",
+     "copia per immagine associata"
+    ],
+    [
+     "Presa in carico dell'UOR o restituzione motivata",
+     "chiude il circuito"
+    ]
+   ],
+   "note": "L'UOR non competente restituisce con motivazione; il protocollo riassegna. Libro: cap. 2."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Casi difficili",
+   "intestazioni": [
+    "Caso",
+    "Regola"
+   ],
+   "righe": [
+    [
+     "Più destinatari",
+     "Una registrazione; competenza e conoscenza"
+    ],
+    [
+     "Non firmato / anonimo",
+     "Si protocolla; valuta l'RPA"
+    ],
+    [
+     "Pervenuto per errore",
+     "Inoltro con nota protocollata"
+    ],
+    [
+     "Tra PA",
+     "Segnatura XML (allegato 6)"
+    ],
+    [
+     "Gara",
+     "Offerte su piattaforma digitale"
+    ],
+    [
+     "Busta 'non aprire'",
+     "Protocollata chiusa, consegnata integra"
+    ]
+   ],
+   "note": "Whistleblowing (D.Lgs. 24/2023): procedura riservata del Comune. Concorsi: registrazione singola o particolare secondo manuale; conta la data di presentazione. In uscita: si protocolla la versione definitiva e firmata, prima della spedizione; impronta registrata = file spedito."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Caso",
+   "domanda": "Una PEC è indirizzata insieme a tributi e commercio. Quante registrazioni e quali assegnazioni?",
+   "opzioni": [
+    "A. Due registrazioni, una per ufficio",
+    "B. Una registrazione, competenza e conoscenza"
+   ],
+   "note": "Risposta: B, secondo le regole di assegnazione del manuale."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 3,
+   "titolo": "Quando qualcosa va storto",
+   "sottotitolo": "Capitolo 3"
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "La procedura di annullamento",
+   "testo": "Oggetto registrato con i dati di un altro documento",
+   "passi": [
+    [
+     "Richiesta motivata al servizio di protocollo",
+     "forma del manuale"
+    ],
+    [
+     "Autorizzazione del responsabile o delegato",
+     "art. 61 c. 3 lett. g"
+    ],
+    [
+     "Dato annullato visibile con data, operatore, estremi",
+     "art. 54 c. 2"
+    ],
+    [
+     "Nuova registrazione collegata, se serve",
+     "storicizzazione"
+    ]
+   ],
+   "note": "Modificabili solo assegnazione e classificazione (Linee guida par. 3.1.5). L'annullamento non serve a cambiare la data di arrivo: sarebbe illecito."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Registro di emergenza (art. 63)",
+   "punti": [
+    "Autorizzato dal responsabile",
+    "Causa, data e ora di inizio e di ripristino",
+    "Oltre 24 ore: proroghe di massimo una settimana",
+    "Totale giornaliero delle registrazioni; numerazione univoca",
+    "Recupero senza ritardo, con correlazione stabile dei numeri"
+   ],
+   "note": "La data di ricezione è quella del registro di emergenza. Registri particolari: metadati minimi dell'allegato 5, stesse garanzie del protocollo."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 4,
+   "titolo": "Validità dei documenti in arrivo",
+   "sottotitolo": "Capitolo 4"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Le firme elettroniche",
+   "intestazioni": [
+    "Tipo",
+    "Effetto (art. 20 c. 1-bis CAD)"
+   ],
+   "righe": [
+    [
+     "Semplice",
+     "Liberamente valutabile"
+    ],
+    [
+     "Avanzata (FEA)",
+     "Forma scritta, art. 2702 c.c."
+    ],
+    [
+     "Qualificata (FEQ)",
+     "Forma scritta, art. 2702 c.c."
+    ],
+    [
+     "Firma digitale",
+     "Forma scritta, art. 2702 c.c."
+    ]
+   ],
+   "note": "eIDAS e CAD. La firma autografa scansionata non è una firma elettronica avanzata: è un'immagine. Verifica: integrità, identità, certificato valido, marca temporale. Formati CAdES (.p7m) e PAdES."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Istanze telematiche valide (art. 65 CAD)",
+   "punti": [
+    "a) firma dell'art. 20 c. 1-bis",
+    "b) identificazione con SPID, CIE o CNS; b-bis) app IO",
+    "c) firma e copia del documento d'identità",
+    "c-bis) dal domicilio digitale o, in mancanza, da PEC"
+   ],
+   "note": "Con c-bis da PEC personale si elegge un domicilio speciale per il procedimento. Equivalgono alla firma autografa davanti al dipendente."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Valutare un'istanza",
+   "testo": "Email ordinaria, firma a penna scansionata, senza documento",
+   "passi": [
+    [
+     "Lett. a? No",
+     "la scansione non è FEA"
+    ],
+    [
+     "Lett. b, b-bis? No",
+     "nessuna identificazione"
+    ],
+    [
+     "Lett. c? No",
+     "manca la copia del documento"
+    ],
+    [
+     "Lett. c-bis? No",
+     "non è PEC né domicilio"
+    ],
+    [
+     "Si protocolla; l'RPA chiede la regolarizzazione",
+     "il protocollo non giudica"
+    ]
+   ],
+   "note": "Confrontare con: PEC personale senza firma (valida, c-bis) e portale con CIE (valida, b)."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Un altro Comune invia una nota con segnatura XML ma senza firma. È valida ai fini del procedimento?",
+   "opzioni": [
+    "A. No, manca la firma digitale",
+    "B. Sì, la segnatura accerta la provenienza"
+   ],
+   "note": "Risposta: B, art. 47 c. 2 lett. b CAD. Art. 47 c. 2: basta uno tra firma digitale/qualificata, segnatura, provenienza accertabile (mai fax), PEC. Inosservanza: responsabilità dirigenziale e disciplinare."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 5,
+   "titolo": "Produrre documenti informatici",
+   "sottotitolo": "Capitolo 5"
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "La lettera in uscita",
+   "testo": "Sequenza corretta",
+   "passi": [
+    [
+     "Redazione",
+     "file di lavoro"
+    ],
+    [
+     "Conversione nel formato definitivo (es. PDF/A)",
+     "allegato 2"
+    ],
+    [
+     "Firma digitale",
+     "immodificabilità"
+    ],
+    [
+     "Registrazione, segnatura e fascicolo",
+     "metadati associati"
+    ],
+    [
+     "Spedizione e ricevute nel fascicolo",
+     "prova di invio e consegna"
+    ]
+   ],
+   "note": "Mai stampare, firmare a penna e scansionare: si produce solo una copia per immagine. Valutazione di interoperabilità dei formati: ogni anno."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Copie conformi",
+   "intestazioni": [
+    "Da → A",
+    "Conformità"
+   ],
+   "righe": [
+    [
+     "Carta → file",
+     "Raffronto o certificazione; firma"
+    ],
+    [
+     "File → altro file",
+     "Raffronto o certificazione; firma"
+    ],
+    [
+     "File → carta",
+     "Attestazione o contrassegno a stampa"
+    ]
+   ],
+   "note": "Artt. 22, 23, 23-bis CAD; Linee guida, cap. 2. Il contrassegno sostituisce la firma autografa del pubblico ufficiale (art. 23 c. 2-bis). Distruzione degli originali di carta solo nei casi dell'art. 22 cc. 4-5 e secondo il manuale. Metadati minimi: registrazione, classificazione, tempi di conservazione, aggregazione (par. 2.4.1; allegato 5). Accessibilità: art. 23-ter c. 5-bis CAD."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 6,
+   "titolo": "Il fascicolo informatico",
+   "sottotitolo": "Capitolo 6"
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Che cosa indica il fascicolo (art. 41 CAD)",
+   "punti": [
+    "Amministrazione titolare e altre partecipanti",
+    "Responsabile del procedimento",
+    "Oggetto",
+    "Elenco dei documenti",
+    "Identificativo per indicizzazione e ricerca"
+   ],
+   "note": "Aree riservate possibili (c. 2-quater). Tipi: per procedimento, affare, attività, persona. Serie documentarie e serie di fascicoli (Linee guida par. 3.3.2)."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Classificare per funzione",
+   "testo": "Tre documenti che parlano di cimiteri",
+   "passi": [
+    [
+     "Concessione di un loculo",
+     "XI.4 Polizia mortuaria e cimiteri"
+    ],
+    [
+     "Costruzione del cimitero da parte del Comune",
+     "VI.5 Opere pubbliche"
+    ],
+    [
+     "Cappella privata di famiglia",
+     "VI.3 Edilizia privata"
+    ]
+   ],
+   "note": "Dal titolario dei Comuni, ed. 2005. Si classifica per funzione, non per oggetto né per ufficio. Usare il prontuario."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Quando devono passare al sistema di conservazione fascicoli e serie?",
+   "opzioni": [
+    "A. Solo alla chiusura dell'archivio storico",
+    "B. Almeno una volta l'anno, anche se non conclusi"
+   ],
+   "note": "Risposta: B, art. 44 c. 1-bis CAD. Trasferimento annuale al deposito: art. 67 TUDA."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 7,
+   "titolo": "Spedire, notificare, dare accesso",
+   "sottotitolo": "Capitolo 7"
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Dove cercare il domicilio digitale",
+   "intestazioni": [
+    "Indice",
+    "Chi"
+   ],
+   "righe": [
+    [
+     "IPA (art. 6-ter)",
+     "PA e gestori di pubblici servizi"
+    ],
+    [
+     "INI-PEC (art. 6-bis)",
+     "Imprese e professionisti"
+    ],
+    [
+     "INAD (art. 6-quater)",
+     "Persone fisiche e altri"
+    ],
+    [
+     "Domicilio speciale",
+     "Eletto per un procedimento"
+    ]
+   ],
+   "note": "Con chi ha un domicilio digitale si comunica solo lì (art. 3-bis c. 4). Senza domicilio: copia analogica con contrassegno o avviso (c. 4-bis). Spedito/consegnato: art. 45 c. 2. PEC: art. 48 ancora vigente, REM in attesa di DPCM."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "SEND (art. 26 D.L. 76/2020)",
+   "punti": [
+    "Il Comune carica l'atto; gestore PagoPA",
+    "Avviso digitale o cartaceo al destinatario",
+    "Per il Comune: perfezionata alla messa a disposizione",
+    "Per il destinatario: 7° giorno (digitale), 10° (cartaceo) o accesso"
+   ],
+   "note": "Sintesi del c. 9: verificare il testo vigente prima di calcolare una scadenza. La messa a disposizione impedisce decadenze e interrompe la prescrizione (c. 10)."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Le forme di accesso",
+   "intestazioni": [
+    "Forma",
+    "Chi e che cosa"
+   ],
+   "righe": [
+    [
+     "Documentale (L. 241/1990)",
+     "Interessati: documenti del procedimento"
+    ],
+    [
+     "Civico semplice",
+     "Chiunque: ciò che andava pubblicato"
+    ],
+    [
+     "Civico generalizzato",
+     "Chiunque: altro, nei limiti"
+    ],
+    [
+     "Partecipazione",
+     "Parti: atti del fascicolo"
+    ]
+   ],
+   "note": "Dal registro si comunicano solo i dati pertinenti: numero e data della domanda del richiedente, non il registro intero. Limiti: art. 5-bis D.Lgs. 33/2013."
+  },
+  {
+   "tipo": "sintesi",
+   "titolo": "Da ricordare",
+   "punti": [
+    "Una registrazione per documento; annulla con autorizzazione, mai riprotocollare",
+    "Valuta istanze e comunicazioni con l'art. 65 e l'art. 47 CAD",
+    "Documento nativo digitale, firmato, nel fascicolo, al domicilio giusto"
+   ],
+   "prossimo": "Livello avanzato: governance, conservazione, scarto e casi difficili",
+   "note": "Distribuire il test."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Fonti",
+   "intestazioni": [
+    "Fonte",
+    "Dove"
+   ],
+   "righe": [
+    [
+     "DPR 445/2000; D.Lgs. 82/2005",
+     "normattiva.it"
+    ],
+    [
+     "D.L. 76/2020, art. 26 (SEND)",
+     "normattiva.it"
+    ],
+    [
+     "L. 241/1990; D.Lgs. 33/2013",
+     "normattiva.it"
+    ],
+    [
+     "Linee guida AgID e allegati 2, 3, 5, 6",
+     "agid.gov.it"
+    ],
+    [
+     "Reg. (UE) 910/2014 eIDAS; GDPR",
+     "eur-lex.europa.eu"
+    ],
+    [
+     "Titolario dei Comuni, ed. 2005",
+     "agid.gov.it"
+    ]
+   ],
+   "note": "Fonti verificate l'8 dicembre 2026. Elenco completo nel libro."
+  }
+ ]
+}
