@@ -1,0 +1,31 @@
+{
+ "stile": "accademico",
+ "corso": "Scacchi · Livello avanzato",
+ "slides": [
+  {"tipo": "copertina", "livello": "Livello avanzato", "titolo": "Scacchi, da Elo 700 a 1500", "sottotitolo": "Giocare con un piano (da 1200 a 1500)", "dati": "Corso di formazione · dicembre 2026"},
+  {"tipo": "obiettivi", "titolo": "Alla fine saprai", "punti": ["Valutare con cinque criteri", "Fare un piano dalla struttura", "Calcolare 3-5 mosse e gestire il tempo", "Decidere quando attaccare", "Usare Lucena e Philidor", "Diagnosticare i tuoi errori"]},
+  {"tipo": "sezione", "numero": 1, "titolo": "Valutare la posizione", "sottotitolo": "Capitolo 1"},
+  {"tipo": "punti", "titolo": "I cinque criteri", "punti": ["Sicurezza del re", "Materiale", "Attività dei pezzi", "Struttura di pedoni", "Case deboli e spazio"]},
+  {"tipo": "diagramma", "titolo": "Chi sta meglio?", "fen": "r1bq1rk1/pp2bppp/2n1pn2/8/3P4/2NB1N2/PP3PPP/R1BQR1K1 w - - 0 11", "punti": ["Scrivi lo squilibrio principale", "Una frase di sintesi", "Poi il piano"], "note": "Attività bianca contro bersaglio d4."},
+  {"tipo": "sezione", "numero": 2, "titolo": "Le strutture", "sottotitolo": "Capitolo 2"},
+  {"tipo": "diagramma", "titolo": "Il pedone isolato", "fen": "4k3/pp3ppp/4p3/8/3P4/8/PP3PPP/4K3 w - - 0 1", "punti": ["d5 è la casa di blocco", "Chi lo ha cerca attività", "Chi lo affronta cambia pezzi"]},
+  {"tipo": "diagramma", "titolo": "La casa debole", "fen": "4k3/pp3ppp/3p4/2p1p3/4P3/8/PP3PPP/4K3 w - - 0 1", "punti": ["d6 è arretrato", "d5 per un cavallo"]},
+  {"tipo": "sezione", "numero": 3, "titolo": "Fare un piano", "sottotitolo": "Capitolo 3"},
+  {"tipo": "diagramma", "titolo": "L'avamposto", "fen": "r4rk1/pp2bppp/3p4/3Np3/4P3/8/PP3PPP/2R2RK1 w - - 0 1", "punti": ["Protetto da un pedone", "Non attaccabile da pedoni", "Pressione sulla colonna c"]},
+  {"tipo": "diagramma", "titolo": "L'attacco di minoranza", "fen": "rnbqkb1r/ppp2ppp/5n2/3p4/3P4/2N5/PP2PPPP/R1BQKBNR w KQkq - 0 5", "punti": ["Spingi b4-b5", "Crea una debolezza", "Il Nero cerca il re"]},
+  {"tipo": "domanda", "etichetta": "Discussione", "domanda": "Non vedi bersagli: che cosa fai?", "note": "Migliorare il pezzo peggiore."},
+  {"tipo": "sezione", "numero": 4, "titolo": "Attacco e difesa", "sottotitolo": "Capitolo 4"},
+  {"tipo": "punti", "titolo": "Quando attaccare", "punti": ["Più attaccanti che difensori", "Centro chiuso o controllato", "Linee aperte verso il re", "Arrocco indebolito", "Avversario indietro nello sviluppo"], "note": "Ne servono almeno tre."},
+  {"tipo": "diagramma", "titolo": "Il sacrificio in h7", "fen": "rnbq1rk1/pppn1ppp/4p3/3pP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 0 1", "punti": ["Controlla le condizioni", "Calcola 1.Axh7+ Rxh7", "Trova le due mosse successive"], "controlli": "migliore:Axh7+", "note": "2.Cg5+ Rg8 3.Dh5. 3...Dxg5 4.Axg5; 3...Te8 4.Dxf7+ e matto."},
+  {"tipo": "sezione", "numero": 5, "titolo": "Calcolo e tempo", "sottotitolo": "Capitolo 5"},
+  {"tipo": "diagramma", "titolo": "La partita dell'Opera", "fen": "3rkb1r/p2nqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2KR3R w k - 3 13", "punti": ["Calcola fino al matto", "Scrivi ogni mossa"], "controlli": "linea:Txd7 Txd7 Td1 De6 Axd7+ Cxd7 Db8+ Cxb8 Td8#", "note": "Morphy, Parigi 1858."},
+  {"tipo": "tabella", "titolo": "Il tempo nella 15+10", "intestazioni": ["Fase", "Tempo"], "righe": [["Aperture note", "1-2 minuti"], ["Momenti critici", "2-4 minuti"], ["Mosse ovvie", "pochi secondi"], ["Riserva", "almeno 3 minuti"]]},
+  {"tipo": "sezione", "numero": 6, "titolo": "I finali di torre", "sottotitolo": "Capitolo 6"},
+  {"tipo": "diagramma", "titolo": "Lucena: il ponte", "fen": "1K6/1P1k4/8/8/8/8/r7/2R5 w - - 0 1", "punti": ["Caccia il re con lo scacco", "Torre in quarta", "Fai da scudo al tuo re"], "controlli": "linea:Td1+ Re7 Td4 Ta1 Rc7 Tc1+ Rb6 Tb1+ Rc6 Tc1+ Rb5 Tb1+ Tb4"},
+  {"tipo": "diagramma", "titolo": "Philidor: la patta", "fen": "4k3/1R6/r7/4P3/4K3/8/8/8 b - - 0 1", "punti": ["Torre sulla terza traversa", "Dopo e6, torre in fondo", "Scacchi da dietro"], "controlli": "linea:Th6 e6 Th1 Rd5 Td1+"},
+  {"tipo": "sezione", "numero": 7, "titolo": "Repertorio e diagnosi", "sottotitolo": "Capitolo 7"},
+  {"tipo": "tabella", "titolo": "Contro le difese a 1.e4", "intestazioni": ["Difesa", "Linea"], "righe": [["Francese", "3.e5 c5 4.c3"], ["Caro-Kann", "3.e5 Af5 4.Cf3"], ["Siciliana", "2.Cf3 d6 3.c3"], ["Scandinava", "2.exd5 Dxd5 3.Cc3"]]},
+  {"tipo": "tabella", "titolo": "Diagnosi", "intestazioni": ["Causa", "Allenamento"], "righe": [["Sviste", "esercizi veloci"], ["Calcolo", "esercizi scritti"], ["Piano", "partite commentate"], ["Finale", "Lucena, Philidor"], ["Tempo", "budget e cadenze lunghe"]]},
+  {"tipo": "sintesi", "titolo": "Da ricordare", "punti": ["Valuta, scegli lo squilibrio, poi pianifica", "Ogni sacrificio si calcola ogni volta", "Allena la causa più frequente di sconfitta"], "prossimo": "Giocare, analizzare, rifare la diagnosi"}
+ ]
+}
