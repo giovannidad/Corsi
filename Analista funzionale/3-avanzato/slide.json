@@ -1,0 +1,508 @@
+{
+ "stile": "aziendale",
+ "corso": "Analista funzionale · Livello avanzato",
+ "slides": [
+  {
+   "tipo": "copertina",
+   "livello": "Livello avanzato",
+   "titolo": "Analista funzionale",
+   "sottotitolo": "Dal buon analista al senior",
+   "dati": "Corso di formazione · dicembre 2026",
+   "note": "Ultimo livello. Meno procedure, più casi difficili e compromessi. Il caso evolve: Unione 'Valli del Borgo', cinque Comuni fittizi con piattaforma condivisa. Ripasso del capitolo 0: 10 minuti."
+  },
+  {
+   "tipo": "obiettivi",
+   "titolo": "Alla fine saprai",
+   "punti": [
+    "Valutare un progetto in termini di valore",
+    "Progettare linguaggio condiviso e contesti",
+    "Valutare l'effetto dei vincoli architetturali",
+    "Ricostruire e sostituire un sistema legacy",
+    "Integrare privacy, sicurezza e accessibilità",
+    "Valutare capitolati, negoziare e guidare un team"
+   ],
+   "note": "Sono gli otto obiettivi del livello (libro, 'Come usare questo libro')."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 1,
+   "titolo": "Dall'analisi al valore",
+   "sottotitolo": "Capitolo 1",
+   "note": "Tempo: 40 minuti."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Un business case di massima (dati inventati)",
+   "intestazioni": [
+    "Voce",
+    "Importo"
+   ],
+   "righe": [
+    [
+     "Realizzazione (una tantum)",
+     "120.000 €"
+    ],
+    [
+     "Manutenzione e canoni",
+     "15.000 € / anno"
+    ],
+    [
+     "Ore risparmiate (1.500 × 25 €)",
+     "37.500 € / anno"
+    ],
+    [
+     "Meno insoluti",
+     "8.000 € / anno"
+    ],
+    [
+     "Beneficio netto annuo",
+     "30.500 €"
+    ],
+    [
+     "Payback",
+     "≈ 3,9 anni"
+    ]
+   ],
+   "note": "Se l'ente accetta tre anni il progetto non passa. Tre leve oneste: ridurre il perimetro, aumentare i benefici misurabili (condividere con altri enti), dichiarare i benefici non monetari. Mai gonfiare i benefici. Serve la baseline misurata prima."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Impact mapping: quattro domande",
+   "intestazioni": [
+    "Livello",
+    "Domanda",
+    "Esempio"
+   ],
+   "righe": [
+    [
+     "Obiettivo",
+     "Perché?",
+     "-70% iscrizioni allo sportello"
+    ],
+    [
+     "Attori",
+     "Chi influenza il risultato?",
+     "Genitori, ufficio scuola"
+    ],
+    [
+     "Impatti",
+     "Quale comportamento cambia?",
+     "Si iscrivono da soli online"
+    ],
+    [
+     "Consegne",
+     "Che cosa forniamo?",
+     "Iscrizione con identità digitale"
+    ]
+   ],
+   "note": "Si sceglie la consegna più piccola che produce l'impatto; ciò che non porta a un impatto è candidato a Won't. Esempio del cruscotto del sindaco: la decisione da prendere a luglio (secondo turno in mensa) definisce la consegna minima, un report mensile. Gojko Adzic, Impact Mapping."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Discussione",
+   "domanda": "Il payback è 3,9 anni, l'ente ne accetta 3. Che cosa proponi, senza gonfiare i numeri?",
+   "opzioni": [
+    "A. Ridurre il perimetro",
+    "B. Condividere il servizio con altri enti",
+    "C. Dichiarare i benefici non monetari",
+    "D. Tutte e tre, motivando ciascuna"
+   ],
+   "note": "Risposta attesa: D. Sono le tre leve oneste; la scelta spetta a chi decide."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 2,
+   "titolo": "Domain-driven design per analisti",
+   "sottotitolo": "Capitolo 2",
+   "note": "Tempo: 45 minuti."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Stesso termine, tre contesti",
+   "intestazioni": [
+    "Termine",
+    "Mensa",
+    "Scuola",
+    "Contabilità"
+   ],
+   "righe": [
+    [
+     "Iscrizione",
+     "Adesione al servizio",
+     "Ammissione alla scuola",
+     "Non usato: 'posizione'"
+    ],
+    [
+     "Alunno",
+     "Chi consuma i pasti",
+     "Studente con classe",
+     "Il genitore è l'intestatario"
+    ],
+    [
+     "Pagamento",
+     "Credito o saldo",
+     "Non pertinente",
+     "Incasso con capitolo"
+    ]
+   ],
+   "note": "Linguaggio ubiquo e contesto delimitato (Evans). Non imporre un glossario unico: glossari per contesto e mappa dei contesti. Evitare termini astratti 'neutri' (entità, soggetto). Relazioni: cliente-fornitore, conformista, strato anticorruzione, kernel condiviso."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Event storming: l'ordine di lavoro",
+   "punti": [
+    "Scrivere tutti gli eventi, in disordine",
+    "Ordinarli nel tempo",
+    "Segnare i punti dolenti",
+    "Trovare comandi, aggregati e politiche",
+    "Raggruppare in contesti"
+   ],
+   "note": "Brandolini. Colori abituali: eventi arancioni, comandi blu, aggregati gialli, politiche lilla, sistemi esterni rosa, punti dolenti viola o rossi. Il valore non sono i foglietti ma i conflitti di significato e le regole nascoste. Controesempio: un'applicazione con dati e regole semplici non ne ha bisogno."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 3,
+   "titolo": "Architettura e funzione",
+   "sottotitolo": "Capitolo 3",
+   "note": "Tempo: 45 minuti."
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Requisito impossibile o realistico?",
+   "sinistra": {
+    "titolo": "Impossibile",
+    "punti": [
+     "'Saldo sempre aggiornato in tempo reale'",
+     "Con esiti asincroni non si garantisce"
+    ]
+   },
+   "destra": {
+    "titolo": "Realistico",
+    "punti": [
+     "Saldo aggiornato entro 60 s per il 95%",
+     "Nel frattempo: 'in elaborazione'"
+    ]
+   },
+   "note": "Consistenza immediata e finale. Per ogni integrazione asincrona: che cosa vede l'utente mentre aspetta, che cosa succede se l'esito non arriva, arriva due volte o in ordine diverso, chi è la fonte di verità."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Esito di pagamento arrivato due volte",
+   "testo": "Operazione 'aggiungi 10 € al saldo' non è idempotente",
+   "passi": [
+    [
+     "Ogni esito ha un codice univoco",
+     "assegnato dalla piattaforma"
+    ],
+    [
+     "Il sistema ricorda i codici elaborati",
+     "registro degli esiti"
+    ],
+    [
+     "Arriva P-100 per la seconda volta",
+     "già registrato"
+    ],
+    [
+     "Il saldo non cambia; evento 'duplicato' nell'audit",
+     "criterio di accettazione"
+    ]
+   ],
+   "note": "Idempotenza e chiave univoca. Saga: sequenza di passi con compensazioni; che cosa significa 'annullare' è una decisione di dominio (un avviso inviato non si ritira, una scrittura contabile si storna)."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Riscrivi 'il sistema deve usare una coda di messaggi' come requisito di comportamento.",
+   "opzioni": [
+    "A. L'esito è registrato anche se il sistema è non disponibile, senza perdite né duplicati",
+    "B. Il sistema deve essere veloce",
+    "C. Il sistema deve usare tecnologie moderne",
+    "D. La coda deve avere 10 nodi"
+   ],
+   "note": "Risposta: A. Il requisito dichiara il comportamento; la tecnica spetta al progetto, salvo vincolo dichiarato."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 4,
+   "titolo": "Sistemi legacy",
+   "sottotitolo": "Capitolo 4",
+   "note": "Tempo: 40 minuti."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Reverse engineering funzionale",
+   "punti": [
+    "Inventario degli output: chi li usa?",
+    "Inventario di ingressi e integrazioni",
+    "Rifare a mano i calcoli su un campione",
+    "Cercare regole nascoste nei campi liberi",
+    "Classificare: replicare, migliorare, eliminare"
+   ],
+   "note": "Fonti da incrociare: utenti, osservazione, documentazione, dati, report, log, codice. Esempio: arrotondamento al multiplo di 0,50 € nel foglio di calcolo, mai scritto; scoperto confrontando 40 famiglie. Decisione politica e contabile: l'analista scopre, quantifica, porta a chi decide."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Strategie di sostituzione",
+   "intestazioni": [
+    "Strategia",
+    "Pro",
+    "Contro"
+   ],
+   "righe": [
+    [
+     "Big bang",
+     "Un solo passaggio",
+     "Rischio alto, ritorno difficile"
+    ],
+    [
+     "Per fasi",
+     "Rischio distribuito",
+     "Coesistenza lunga"
+    ],
+    [
+     "Parallelo",
+     "Verifica su dati reali",
+     "Doppio lavoro"
+    ],
+    [
+     "Strangler",
+     "Rischio basso, valore precoce",
+     "Serve disciplina"
+    ]
+   ],
+   "note": "Strangler: Martin Fowler. In coesistenza: fonte di verità per ogni dato, sincronizzazione, parity testing, rollback. Ogni differenza tra vecchio e nuovo è un errore del nuovo, un difetto del vecchio o una regola nascosta."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 5,
+   "titolo": "Sicurezza, privacy, accessibilità",
+   "sottotitolo": "Capitolo 5",
+   "note": "Tempo: 50 minuti. Non è consulenza legale: i riferimenti vanno controllati sui testi vigenti."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Privacy by design: le domande",
+   "intestazioni": [
+    "Principio",
+    "Domanda"
+   ],
+   "righe": [
+    [
+     "Minimizzazione",
+     "Serve davvero questo dato?"
+    ],
+    [
+     "Finalità",
+     "Per quale scopo? Si può riusare?"
+    ],
+    [
+     "Conservazione",
+     "Per quanto tempo? Poi?"
+    ],
+    [
+     "Accesso minimo",
+     "Chi vede che cosa?"
+    ],
+    [
+     "Predefinito",
+     "Che cosa è visibile di default?"
+    ],
+    [
+     "Diritti",
+     "Come si esercitano?"
+    ]
+   ],
+   "note": "GDPR art. 25 (by design e by default). Dati sulla salute dei minori (allergie): categorie particolari, art. 9; si registra un punto aperto per il responsabile della protezione dei dati. DPIA (art. 35) quando il rischio è elevato: l'analista la alimenta con i flussi reali e ne riceve le misure come requisiti."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Pensare come un avversario",
+   "punti": [
+    "STRIDE: spoofing, tampering, repudiation",
+    "Information disclosure, denial of service",
+    "Elevation of privilege",
+    "Casi d'abuso accanto ai casi d'uso",
+    "Ogni abuso genera un requisito e un test"
+   ],
+   "note": "Esempio: un genitore cambia l'identificativo nella richiesta per vedere le allergie di un alunno non suo; requisito: accesso solo a genitore o delegato, altrimenti negato e registrato. Accessibilità: requisiti verificabili (tastiera, etichette, messaggi di errore); i controlli automatici non bastano. L. 4/2004, linee guida AgID, EN 301 549: versioni da verificare."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 6,
+   "titolo": "Appalti e capitolati",
+   "sottotitolo": "Capitolo 6",
+   "note": "Tempo: 40 minuti. Il diritto dei contratti pubblici è specialistico: l'analista scrive e valuta requisiti, non sostituisce RUP e ufficio gare."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Leggere un requisito di capitolato",
+   "intestazioni": [
+    "Frase",
+    "Problema",
+    "Riscrittura"
+   ],
+   "righe": [
+    [
+     "Altamente performante",
+     "Non misurabile",
+     "Soglie con percentile e carico"
+    ],
+    [
+     "Di facile utilizzo",
+     "Non verificabile",
+     "4 utenti su 5 in meno di 10 min"
+    ],
+    [
+     "Interfaccia moderna",
+     "Gusto, non requisito",
+     "Requisiti di accessibilità"
+    ],
+    [
+     "Principali sistemi di pagamento",
+     "Chi decide quali?",
+     "Elenco chiuso e specifiche vigenti"
+    ]
+   ],
+   "note": "Per il fornitore ogni voce vaga è rischio: si può chiedere chiarimento nei termini di gara. Distinguere requisiti minimi (ammissibilità) e migliorie (punteggio). Neutralità tecnologica. SLA con metodo di misura. Exit strategy e portabilità dei dati."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Il quadro normativo, da verificare",
+   "punti": [
+    "CAD art. 68: valutazione comparativa del software",
+    "CAD art. 69: riuso con codice e documentazione",
+    "D.Lgs. 36/2023 art. 1: principio del risultato",
+    "D.Lgs. 36/2023 art. 108: offerta economicamente più vantaggiosa",
+    "Finanziamenti (PNRR): scadenze e rendicontazione"
+   ],
+   "note": "Fonti consultate: testo del CAD e linee guida AgID sull'acquisizione e il riuso del software; Codice dei contratti pubblici. Tutto va ricontrollato nei testi vigenti prima di citarlo in un documento reale. Catalogo del riuso su Developers Italia."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 7,
+   "titolo": "Ambiguità, conflitto, negoziazione",
+   "sottotitolo": "Capitolo 7",
+   "note": "Tempo: 40 minuti."
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Posizione e interesse",
+   "sinistra": {
+    "titolo": "Posizione (ciò che si chiede)",
+    "punti": [
+     "Ragioneria: pagamento anticipato",
+     "Genitori: pagare dopo i pasti"
+    ]
+   },
+   "destra": {
+    "titolo": "Interesse (ciò che serve)",
+    "punti": [
+     "Ragioneria: niente insoluti",
+     "Genitori: non anticipare molto"
+    ]
+   },
+   "note": "Fisher e Ury, Getting to Yes. Accordo possibile: credito anticipato con soglia minima (D-012). Strumenti: chiedere perché, generare più opzioni, criteri oggettivi, BATNA. Registro delle decisioni con motivazione e decisore. Test sui requisiti in conflitto: provare a scrivere un caso di test per ciascuno."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Richiesta urgente del vicesindaco",
+   "testo": "Sconto famiglie numerose dal mese prossimo, per una conferenza stampa",
+   "passi": [
+    [
+     "A: solo nuove iscrizioni, verifica manuale",
+     "fattibile, rischio medio"
+    ],
+    [
+     "B: mese successivo, regola automatica",
+     "fattibile, rischio basso"
+    ],
+    [
+     "C: per tutti dal mese prossimo",
+     "non raccomandata"
+    ],
+    [
+     "Raccomandazione B; decisione entro giovedì",
+     "dipende da PA-010"
+    ]
+   ],
+   "note": "Struttura: conclusione prima, opzioni con costi e rischi, raccomandazione, decisione richiesta e data (piramide di Minto). 'Sì se…', 'no perché… ma possiamo…'. Dire sempre di sì è l'errore più pericoloso."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 8,
+   "titolo": "Essere senior",
+   "sottotitolo": "Capitolo 8",
+   "note": "Tempo: 45 minuti, più la sintesi."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Antipattern dell'analista",
+   "intestazioni": [
+    "Antipattern",
+    "Rimedio"
+   ],
+   "righe": [
+    [
+     "Analisi-paralisi",
+     "Consegnare a fette"
+    ],
+    [
+     "Specifica-soluzione",
+     "Tornare ai bisogni"
+    ],
+    [
+     "Requisito orfano",
+     "Tracciabilità, fonte e test"
+    ],
+    [
+     "Documento cimitero",
+     "Poche fonti, una verità"
+    ],
+    [
+     "Il sì ai committenti",
+     "Impatto e opzioni"
+    ],
+    [
+     "Ignorare l'eccezione",
+     "Scenari alternativi"
+    ]
+   ],
+   "note": "Anche i professionisti esperti li commettono. Metriche (percentuale di requisiti con test, volatilità, difetti da analisi, punti aperti scaduti) per fare domande, non per giudicare: una metrica diventata obiettivo smette di funzionare."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Guidare altri analisti",
+   "punti": [
+    "Delegare con obiettivo, ambito e criteri",
+    "Insegnare a fare le domande",
+    "Feedback tempestivo e specifico",
+    "Standard leggeri condivisi",
+    "Alternare i revisori"
+   ],
+   "note": "Crescita in tre direzioni: profondità tecnica, di dominio, ampiezza di influenza. Riferimenti opzionali: BABOK/CBAP (IIBA), IREB CPRE. Consiglio: tenere un diario dei propri errori di analisi, vale più di qualsiasi modello."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Discussione",
+   "domanda": "Il documento è di 300 pagine e il team ha iniziato senza leggerlo. Quale antipattern, e che cosa cambi?",
+   "opzioni": [
+    "A. Documento cimitero",
+    "B. Analisi-paralisi",
+    "C. Requisito orfano",
+    "D. A e B: quadro breve e dettaglio per fette"
+   ],
+   "note": "Risposta attesa: D."
+  },
+  {
+   "tipo": "sintesi",
+   "titolo": "Da ricordare",
+   "punti": [
+    "Parti dal valore: obiettivi, indicatori e consegna minima",
+    "Specifica il comportamento, scopri le regole nascoste, proteggi persone e dati",
+    "Un senior decide con giudizio, negozia con metodo e fa crescere gli altri"
+   ],
+   "prossimo": "Dopo il corso: progetti reali, revisioni tra pari, diario degli errori",
+   "note": "Chiusura del percorso: base, medio, avanzato. Invitare ciascuno a scegliere tre obiettivi di sviluppo per i prossimi sei mesi (capitolo 8)."
+  }
+ ]
+}

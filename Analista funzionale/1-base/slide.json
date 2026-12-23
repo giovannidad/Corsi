@@ -1,0 +1,477 @@
+{
+ "stile": "aziendale",
+ "corso": "Analista funzionale · Livello base",
+ "slides": [
+  {
+   "tipo": "copertina",
+   "livello": "Livello base",
+   "titolo": "Analista funzionale",
+   "sottotitolo": "Le basi per trasformare i bisogni in specifiche",
+   "dati": "Corso di formazione · dicembre 2026",
+   "note": "Presentazione del percorso in tre livelli e del caso fil rouge: il Comune (fittizio) di Borgovalle e il servizio mensa online. Durata del livello: circa una giornata. Ogni capitolo del libro corrisponde a un gruppo di slide."
+  },
+  {
+   "tipo": "obiettivi",
+   "titolo": "Alla fine saprai",
+   "punti": [
+    "Distinguere bisogno, requisito e soluzione",
+    "Scrivere requisiti verificabili",
+    "Condurre un'intervista e registrare i punti aperti",
+    "Disegnare un processo in BPMN",
+    "Scrivere casi d'uso e user story con criteri di accettazione",
+    "Costruire modello del dominio e documento di analisi"
+   ],
+   "note": "Sono gli otto obiettivi del livello (libro, 'Come usare questo libro'). Ricordare ai discenti che il test finale verifica proprio questi."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 1,
+   "titolo": "Il ruolo dell'analista funzionale",
+   "sottotitolo": "Capitolo 1 (il capitolo 0 richiama i prerequisiti)",
+   "note": "Se serve, 10 minuti di ripasso del capitolo 0: ciclo di vita, modello relazionale, UML. Tempo capitolo: 25 minuti."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Tre figure vicine, tre domande",
+   "intestazioni": [
+    "Figura",
+    "Domanda",
+    "Si occupa di"
+   ],
+   "righe": [
+    [
+     "Business analyst",
+     "Perché e con quale valore?",
+     "Obiettivi, processi, business case"
+    ],
+    [
+     "Analista funzionale",
+     "Che cosa deve fare il sistema?",
+     "Requisiti, regole, flussi, dati"
+    ],
+    [
+     "Analista tecnico",
+     "Come lo realizziamo?",
+     "Architettura, tecnologie, prestazioni"
+    ]
+   ],
+   "note": "Nelle aziende i ruoli si sovrappongono: guardare le attività, non il titolo. Il prodotto dell'analista è conoscenza scritta e condivisa. Lavora con utenti, sviluppatori, tester, product owner e project manager."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 2,
+   "titolo": "Dal problema al requisito",
+   "sottotitolo": "Capitolo 2",
+   "note": "Tempo capitolo: 50 minuti."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Dalla soluzione al bisogno",
+   "testo": "La dirigente chiede: 'un'app con un grande pulsante rosso'",
+   "passi": [
+    [
+     "Riconoscere la soluzione imposta",
+     "il pulsante rosso è un 'come'"
+    ],
+    [
+     "Chiedere 'perché?' più volte",
+     "tecnica dei cinque perché"
+    ],
+    [
+     "Emerge il bisogno",
+     "iscrivere i figli senza andare allo sportello"
+    ],
+    [
+     "Scrivere il requisito verificabile",
+     "'Il sistema deve permettere al genitore di...'"
+    ]
+   ],
+   "note": "Una soluzione imposta va tenuta solo se è un vincolo vero, con la sua fonte. Esempio parallelo: 'file Excel' come soluzione, 'invio elenco alla ditta di ristorazione' come bisogno. Libro: capitolo 2, 'Bisogno, requisito, soluzione'."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Funzionale, non funzionale, vincolo",
+   "intestazioni": [
+    "Tipo",
+    "Dice",
+    "Esempio"
+   ],
+   "righe": [
+    [
+     "Funzionale",
+     "Che cosa fa il sistema",
+     "Calcola la tariffa in base alla fascia ISEE"
+    ],
+    [
+     "Non funzionale",
+     "Quanto bene lo fa",
+     "Risponde in meno di 3 s per il 95% delle richieste"
+    ],
+    [
+     "Vincolo",
+     "Che cosa limita le scelte",
+     "Pagamenti tramite la piattaforma nazionale PA"
+    ]
+   ],
+   "note": "I numeri dell'esempio sono inventati a scopo didattico. Sottolineare che i requisiti non funzionali si dimenticano e causano molti fallimenti: sistema giusto ma lento o inaccessibile."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Riscrivere un requisito debole",
+   "testo": "'Veloce e permettere di iscrivere e pagare facilmente'",
+   "passi": [
+    [
+     "Singolare? No: due funzioni e una qualità",
+     "separare iscrizione, pagamento e velocità"
+    ],
+    [
+     "'Veloce' e 'facilmente' non si misurano",
+     "chiedere la soglia al committente"
+    ],
+    [
+     "RF-001 iscrivere; RF-002 pagare",
+     "due requisiti funzionali"
+    ],
+    [
+     "RNF-001 completare in meno di 10 minuti",
+     "verifica con 5 genitori campione"
+    ]
+   ],
+   "note": "Criteri di qualità (ISO/IEC/IEEE 29148): necessario, singolare, non ambiguo, completo, fattibile, verificabile. Parole a rischio: veloce, semplice, intuitivo, adeguato, ecc. Se la soglia non è nota diventa un punto aperto."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "MoSCoW: le priorità",
+   "intestazioni": [
+    "Categoria",
+    "Significato"
+   ],
+   "righe": [
+    [
+     "Must",
+     "Indispensabile: senza, non è accettabile"
+    ],
+    [
+     "Should",
+     "Importante, esiste un'alternativa temporanea"
+    ],
+    [
+     "Could",
+     "Utile se c'è tempo e budget"
+    ],
+    [
+     "Won't (this time)",
+     "Fuori da questa consegna: si rivaluta in futuro"
+    ]
+   ],
+   "note": "'Won't' non significa 'mai': dichiara onestamente il perimetro."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "'Il sistema deve essere intuitivo' è un buon requisito?",
+   "opzioni": [
+    "A. Sì, descrive l'esperienza voluta",
+    "B. No, non è verificabile: serve una soglia misurabile",
+    "C. Sì, ma solo se non funzionale",
+    "D. No, perché è troppo corto"
+   ],
+   "note": "Risposta: B. Si sostituisce con una soglia (per esempio tempo di completamento con utenti campione) o si apre un punto aperto."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 3,
+   "titolo": "Elicitazione dei requisiti",
+   "sottotitolo": "Capitolo 3",
+   "note": "Tempo capitolo: 40 minuti, con un esercizio di intervista a coppie (10 minuti)."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Le tecniche di raccolta",
+   "intestazioni": [
+    "Tecnica",
+    "Quando",
+    "Limite"
+   ],
+   "righe": [
+    [
+     "Intervista",
+     "Capire un ruolo in profondità",
+     "Dipende da ciò che l'intervistato dice"
+    ],
+    [
+     "Osservazione",
+     "Vedere come si lavora davvero",
+     "Richiede tempo"
+    ],
+    [
+     "Analisi documenti",
+     "Moduli, regolamenti, report",
+     "Possono essere superati"
+    ],
+    [
+     "Workshop",
+     "Far convergere più stakeholder",
+     "Serve facilitazione"
+    ]
+   ],
+   "note": "Combinare sempre almeno due tecniche: ciò che si dice e ciò che si fa differiscono. Workshop e prototipi sono approfonditi nel livello medio."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Domande che funzionano quasi sempre",
+   "punti": [
+    "'Mi racconti l'ultima volta, passo per passo'",
+    "'Che cosa succede quando qualcosa va storto?'",
+    "'Chi altro usa questa informazione?'",
+    "'Quanti, quando, con che frequenza?'",
+    "'Che cosa è obbligatorio per legge o regolamento?'"
+   ],
+   "note": "Aperte per scoprire, chiuse per precisare. Evitare domande che suggeriscono la risposta. Ogni lacuna diventa assunzione (A-xxx) o punto aperto (PA-xxx), con un responsabile. Verbale entro 24 ore."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 4,
+   "titolo": "Modellare i processi con BPMN",
+   "sottotitolo": "Capitolo 4",
+   "note": "Tempo capitolo: 45 minuti."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Gli elementi essenziali di BPMN",
+   "intestazioni": [
+    "Elemento",
+    "Significato"
+   ],
+   "righe": [
+    [
+     "Evento di inizio / fine",
+     "Il processo parte / termina"
+    ],
+    [
+     "Attività (task)",
+     "Un lavoro da fare: verbo + oggetto"
+    ],
+    [
+     "Gateway esclusivo (X)",
+     "Si sceglie un solo percorso"
+    ],
+    [
+     "Gateway parallelo (+)",
+     "Si seguono tutti i percorsi insieme"
+    ],
+    [
+     "Corsia (lane)",
+     "Chi esegue le attività"
+    ]
+   ],
+   "note": "BPMN 2.0 è standard OMG e ISO/IEC 19510. Regole: uscite dei gateway etichettate, ogni percorso arriva a un evento di fine, un diagramma in una pagina."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Iscrizione alla mensa oggi (as is)",
+   "testo": "Corsie: Genitore e Ufficio scuola",
+   "passi": [
+    [
+     "Il genitore compila e consegna il modulo",
+     "corsia Genitore"
+    ],
+    [
+     "L'ufficio verifica: modulo completo?",
+     "gateway esclusivo"
+    ],
+    [
+     "ISEE presente? sì tariffa agevolata, no massima",
+     "secondo gateway"
+    ],
+    [
+     "Il genitore paga il bollettino",
+     "fine: iscrizione completata"
+    ]
+   ],
+   "note": "Lacuna da far notare: non è previsto che cosa succede se il genitore non paga (PA-002). Il calcolo a mano è candidato a requisito. Si disegna prima l'as is, poi il to be."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Dopo l'iscrizione si avvisa la ditta E si invia la conferma al genitore, insieme. Quale gateway serve?",
+   "opzioni": [
+    "A. Esclusivo",
+    "B. Parallelo",
+    "C. Nessuno",
+    "D. Dipende dalla corsia"
+   ],
+   "note": "Risposta: B. L'esclusivo sceglierebbe un solo percorso e ne perderebbe uno."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 5,
+   "titolo": "Casi d'uso e scenari",
+   "sottotitolo": "Capitolo 5",
+   "note": "Tempo capitolo: 45 minuti."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Come si scrive un caso d'uso",
+   "punti": [
+    "Nome (verbo + oggetto) e attore principale",
+    "Obiettivo, precondizioni, postcondizioni",
+    "Scenario principale: passi numerati",
+    "Scenari alternativi ed eccezioni",
+    "Regole di business collegate"
+   ],
+   "note": "L'attore è un ruolo, non una persona. Il diagramma mostra il perimetro, il testo porta il valore. Esempio svolto: 'Iscrivere un figlio' (libro, capitolo 5). Gli scenari alternativi sono dove stanno i requisiti nascosti. I dati su allergie sono dati sulla salute di un minore: requisito e punto aperto per il responsabile privacy."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 6,
+   "titolo": "User story e criteri di accettazione",
+   "sottotitolo": "Capitolo 6",
+   "note": "Tempo capitolo: 45 minuti."
+  },
+  {
+   "tipo": "definizione",
+   "termine": "User story",
+   "definizione": "Descrizione breve di una funzione dal punto di vista di chi la usa: 'Come <ruolo>, voglio <obiettivo>, in modo da <beneficio>'.",
+   "in_parole": "Un promemoria per una conversazione, non una specifica completa.",
+   "note": "INVEST (Bill Wake): Independent, Negotiable, Valuable, Estimable, Small, Testable. Dividere per valore e per flusso, mai per strati tecnici."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Criterio di accettazione Given-When-Then",
+   "testo": "Storia: vedere il saldo del credito mensa",
+   "passi": [
+    [
+     "Dato: il saldo è 20 euro",
+     "situazione di partenza"
+    ],
+    [
+     "E: ha pagato 10 euro",
+     "altro dato"
+    ],
+    [
+     "Quando: apre la pagina 'Saldo'",
+     "azione"
+    ],
+    [
+     "Allora: vede 30 euro e il movimento",
+     "risultato osservabile dal tester"
+    ]
+   ],
+   "note": "Ogni criterio deve essere osservabile senza interpretazioni. Storie e casi d'uso non sono alternative: i casi d'uso documentano i flussi, le storie pianificano il lavoro."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Quale lettera di INVEST viola la storia 'Realizzare il database delle iscrizioni'?",
+   "opzioni": [
+    "A. I (indipendente)",
+    "B. V (di valore)",
+    "C. T (verificabile)",
+    "D. S (piccola)"
+   ],
+   "note": "Risposta: B. È un compito tecnico che non dà valore da solo a un utente."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 7,
+   "titolo": "Modello del dominio e glossario",
+   "sottotitolo": "Capitolo 7",
+   "note": "Tempo capitolo: 35 minuti."
+  },
+  {
+   "tipo": "confronto",
+   "titolo": "Dominio o database?",
+   "sinistra": {
+    "titolo": "Modello del dominio",
+    "punti": [
+     "Concetti del mondo reale",
+     "Classi, attributi, relazioni",
+     "Comprensibile agli stakeholder"
+    ]
+   },
+   "destra": {
+    "titolo": "Schema del database",
+    "punti": [
+     "Realizzazione fisica",
+     "Tabelle, chiavi, indici",
+     "Scelta tecnica dei progettisti"
+    ]
+   },
+   "note": "Un termine per concetto, un concetto per termine (glossario). Cardinalità: 1, 0..1, 1..*, 0..*. Gli stati dell'iscrizione vanno nominati. Il modello fa nascere punti aperti (PA-003..005)."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 8,
+   "titolo": "Il documento di analisi funzionale",
+   "sottotitolo": "Capitolo 8",
+   "note": "Tempo capitolo: 40 minuti, più la sintesi."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Ogni requisito ha una scheda",
+   "punti": [
+    "ID e enunciato",
+    "Priorità MoSCoW",
+    "Fonte: chi lo ha chiesto",
+    "Criterio di verifica",
+    "Riferimenti: casi d'uso e regole (tracciabilità)"
+   ],
+   "note": "Senza fonte un requisito è sospetto; senza criterio di verifica non è un requisito. Le regole di business (RB-xxx) si separano dai requisiti. Lista di controllo finale: capitolo 8."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "PA italiana: primi riferimenti",
+   "intestazioni": [
+    "Riferimento",
+    "Che cosa è"
+   ],
+   "righe": [
+    [
+     "CAD (D.Lgs. 82/2005)",
+     "Legge sull'amministrazione digitale"
+    ],
+    [
+     "SPID e CIE",
+     "Identità digitale per i servizi online"
+    ],
+    [
+     "pagoPA",
+     "Piattaforma nazionale dei pagamenti alla PA"
+    ],
+    [
+     "GDPR (Reg. UE 2016/679)",
+     "Protezione dei dati personali"
+    ],
+    [
+     "L. 4/2004 e linee guida AgID",
+     "Accessibilità dei servizi"
+    ]
+   ],
+   "note": "Sono mappe per orientarsi, non consulenza giuridica: prima di citare una norma consultare il testo vigente. Nel caso Borgovalle questi punti diventano requisiti e vincoli con fonte da verificare."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Perché in un documento di analisi per un Comune un riferimento normativo si segna 'da verificare'?",
+   "opzioni": [
+    "A. Le norme cambiano: serve il testo vigente",
+    "B. Le norme non si possono citare",
+    "C. Lo decide lo sviluppatore",
+    "D. Solo se è straniera"
+   ],
+   "note": "Risposta: A."
+  },
+  {
+   "tipo": "sintesi",
+   "titolo": "Da ricordare",
+   "punti": [
+    "Bisogno, requisito e soluzione sono cose diverse: si parte dal perché",
+    "Un requisito buono è singolare, non ambiguo, verificabile e ha una fonte",
+    "Ogni lacuna diventa un'assunzione o un punto aperto, scritti e assegnati"
+   ],
+   "prossimo": "Livello medio: metodi, modelli di comportamento, regole e requisiti non funzionali",
+   "note": "Chiudere con il caso Borgovalle: ora abbiamo i pezzi per il documento di analisi. Nel livello medio li rendiamo più rigorosi e li colleghiamo al collaudo."
+  }
+ ]
+}

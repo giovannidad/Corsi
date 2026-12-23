@@ -1,0 +1,549 @@
+{
+ "stile": "aziendale",
+ "corso": "Analista funzionale · Livello medio",
+ "slides": [
+  {
+   "tipo": "copertina",
+   "livello": "Livello medio",
+   "titolo": "Analista funzionale",
+   "sottotitolo": "Metodi e modelli per progetti di media complessità",
+   "dati": "Corso di formazione · dicembre 2026",
+   "note": "Riprende dal livello base. Il caso Borgovalle si allarga: regole di tariffa, pagamenti, migrazione dal foglio di calcolo. Ripasso del capitolo 0: 15 minuti."
+  },
+  {
+   "tipo": "obiettivi",
+   "titolo": "Alla fine saprai",
+   "punti": [
+    "Scegliere il metodo: cascata, agile o ibrido",
+    "Gestire stakeholder e priorità in conflitto",
+    "Modellare con BPMN completo e UML",
+    "Formalizzare regole con tabelle decisionali",
+    "Scrivere requisiti non funzionali misurabili",
+    "Specificare integrazioni, migrazioni, impatti e collaudo"
+   ],
+   "note": "Sono gli otto obiettivi del livello (libro, 'Come usare questo libro')."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 1,
+   "titolo": "Scegliere il metodo",
+   "sottotitolo": "Capitolo 1",
+   "note": "Tempo: 35 minuti."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Che cosa cambia per l'analista",
+   "intestazioni": [
+    "Aspetto",
+    "Cascata",
+    "Agile",
+    "Ibrido"
+   ],
+   "righe": [
+    [
+     "Documento",
+     "Analisi completa",
+     "Backlog e storie",
+     "Quadro + backlog"
+    ],
+    [
+     "Dettaglio",
+     "Prima dello sviluppo",
+     "Poco prima (refinement)",
+     "Quadro prima, resto a cicli"
+    ],
+    [
+     "Modifiche",
+     "Richiesta formale",
+     "Si riordina il backlog",
+     "Formali al quadro"
+    ],
+    [
+     "Collaudo",
+     "Alla fine",
+     "A ogni ciclo",
+     "Cicli + finale"
+    ]
+   ],
+   "note": "Agile non è 'senza analisi': è analisi continua. Domande guida per scegliere: stabilità dei requisiti, contratto e vincoli, rischio, disponibilità stakeholder, dimensione del team, consegne parziali. Borgovalle: scelta ibrida (quadro approvato a inizio progetto, storie rifinite per iterazione)."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 2,
+   "titolo": "Elicitazione avanzata e stakeholder",
+   "sottotitolo": "Capitolo 2",
+   "note": "Tempo: 50 minuti, con una story map da disegnare in gruppo (15 minuti)."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Griglia potere-interesse",
+   "intestazioni": [
+    "Potere / interesse",
+    "Interesse basso",
+    "Interesse alto"
+   ],
+   "righe": [
+    [
+     "Potere alto",
+     "Tenere soddisfatti",
+     "Coinvolgere strettamente"
+    ],
+    [
+     "Potere basso",
+     "Monitorare",
+     "Tenere informati e ascoltare"
+    ]
+   ],
+   "note": "Potere basso non vuol dire irrilevante: i genitori sono gli utenti e decidono il successo. Workshop: obiettivo, partecipanti giusti (6-10), agenda, facilitatore, esito scritto subito."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Story map di Borgovalle",
+   "testo": "Attività in ordine di tempo, release in orizzontale",
+   "passi": [
+    [
+     "Iscriversi: accedere, figlio, ISEE",
+     "percorso minimo"
+    ],
+    [
+     "Pagare: importo, pagamento online",
+     "percorso minimo"
+    ],
+    [
+     "Seguire i pasti: saldo, assenze",
+     "release 2"
+    ],
+    [
+     "Ufficio: approvare, tariffe, esportare",
+     "approvare in release 1"
+    ]
+   ],
+   "note": "Patton, User Story Mapping. La mappa mostra il minimo completo ed evita il backlog piatto. Prioritizzare con MoSCoW, valore/sforzo e modello di Kano; i conflitti si portano su criteri espliciti e la decisione si registra con chi l'ha presa."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Due stakeholder chiedono cose incompatibili. Che cosa fa l'analista?",
+   "opzioni": [
+    "A. Sceglie il più autorevole",
+    "B. Espone vincoli e alternative e porta la scelta a chi decide",
+    "C. Implementa entrambe",
+    "D. Rinvia senza scriverlo"
+   ],
+   "note": "Risposta: B. La decisione e chi l'ha presa si scrivono nel documento."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 3,
+   "titolo": "Modellare il comportamento",
+   "sottotitolo": "Capitolo 3",
+   "note": "Tempo: 55 minuti."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Quale diagramma per quale domanda",
+   "intestazioni": [
+    "Domanda",
+    "Strumento"
+   ],
+   "righe": [
+    [
+     "Chi fa che cosa, in che ordine?",
+     "BPMN"
+    ],
+    [
+     "Come si compone un'attività complessa?",
+     "UML attività"
+    ],
+    [
+     "Quali messaggi, nel tempo?",
+     "UML sequenza"
+    ],
+    [
+     "Quali stati e transizioni?",
+     "UML stato"
+    ]
+   ],
+   "note": "BPMN completo: eventi intermedi e di confine (timer, errore), pool e flussi di messaggio, sottoprocessi. Ogni diagramma fa emergere punti aperti."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Iscrizione 'to be': eccezioni e timer",
+   "testo": "Pool: Genitore, Sistema, Piattaforma pagamenti",
+   "passi": [
+    [
+     "Validare dati: errori tornano al genitore",
+     "percorso di errore"
+    ],
+    [
+     "Ufficio scuola approva o rifiuta con motivo",
+     "gateway esclusivo"
+    ],
+    [
+     "Gestire pagamento in un sottoprocesso",
+     "diagramma leggibile"
+    ],
+    [
+     "Timer: 15 giorni sollecito, 30 sospensione",
+     "giorni inventati, da concordare"
+    ]
+   ],
+   "note": "Chiude la lacuna PA-002 del livello base (mancato pagamento). I termini sono dati didattici. Un diagramma con più di una dozzina di attività va diviso in sottoprocessi."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Stati dell'iscrizione",
+   "intestazioni": [
+    "Da",
+    "Evento [guardia]",
+    "A"
+   ],
+   "righe": [
+    [
+     "Inizio",
+     "Invia [dati validi]",
+     "In attesa"
+    ],
+    [
+     "In attesa",
+     "Approva [operatore autorizzato]",
+     "Attiva"
+    ],
+    [
+     "In attesa",
+     "Rifiuta [motivo indicato]",
+     "Rifiutata"
+    ],
+    [
+     "Attiva",
+     "Pagamento scaduto da 30 giorni",
+     "Sospesa"
+    ],
+    [
+     "Sospesa",
+     "Pagamento ricevuto",
+     "Attiva"
+    ]
+   ],
+   "note": "Controlli: da ogni stato non finale parte almeno una transizione; nessuna transizione ambigua (stesso evento, guardie sovrapposte). Notazione: evento [guardia] / azione."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Quale diagramma mostra che cosa succede se la piattaforma non invia l'esito del pagamento?",
+   "opzioni": [
+    "A. Diagramma delle classi",
+    "B. Diagramma di sequenza",
+    "C. Diagramma dei casi d'uso",
+    "D. Glossario"
+   ],
+   "note": "Risposta: B (con un percorso di errore o timer in BPMN). Punto aperto PA-007."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 4,
+   "titolo": "Regole di business e tabelle decisionali",
+   "sottotitolo": "Capitolo 4",
+   "note": "Tempo: 40 minuti."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Tariffa del pasto (dati inventati)",
+   "intestazioni": [
+    "Regola",
+    "ISEE dichiarato",
+    "€ per pasto"
+   ],
+   "righe": [
+    [
+     "1",
+     "≤ 6.000",
+     "0,50"
+    ],
+    [
+     "2",
+     "> 6.000 e ≤ 12.000",
+     "2,00"
+    ],
+    [
+     "3",
+     "> 12.000 e ≤ 20.000",
+     "3,50"
+    ],
+    [
+     "4",
+     "> 20.000 o non dichiarato",
+     "5,00"
+    ]
+   ],
+   "note": "Politica di applicazione: unica (U). Il testo originale era ambiguo sulle soglie: convenzione A-002, soglia superiore inclusa. Sconto: primo figlio 0%, secondo 25%, terzo da definire (PA-008). Lo scopo della tabella è far emergere lacune."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Arrotondamento: 9 centesimi di differenza",
+   "testo": "Secondo figlio, fascia 3: 3,50 × 0,75 = 2,625 € per pasto; 18 pasti",
+   "passi": [
+    [
+     "Arrotondo per pasto: 2,63 €",
+     "al centesimo"
+    ],
+    [
+     "18 × 2,63 = 47,34 €",
+     "totale A"
+    ],
+    [
+     "Arrotondo solo il totale: 18 × 2,625",
+     "= 47,25 €"
+    ],
+    [
+     "Differenza: 0,09 € per alunno",
+     "regola RB-003 da fissare"
+    ]
+   ],
+   "note": "Per la ragioneria i conti devono quadrare. Quando e come si arrotonda è una regola da specificare (PA-009). Controllare sempre completezza, coerenza e valori limite (5.999, 6.000, 6.001)."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Calcolo",
+   "domanda": "Secondo figlio, ISEE 8.000 €, 10 pasti, arrotondando per pasto. Quanto paga?",
+   "opzioni": [
+    "A. 20,00 €",
+    "B. 15,00 €",
+    "C. 5,00 €",
+    "D. 12,50 €"
+   ],
+   "note": "Risposta: B. Fascia 2: 2,00 × 0,75 = 1,50; × 10 = 15,00."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 5,
+   "titolo": "Requisiti non funzionali misurabili",
+   "sottotitolo": "Capitolo 5",
+   "note": "Tempo: 40 minuti."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Un RNF misurabile: i cinque campi",
+   "intestazioni": [
+    "Campo",
+    "Esempio"
+   ],
+   "righe": [
+    [
+     "Scala",
+     "Tempo di risposta di 'Conferma iscrizione'"
+    ],
+    [
+     "Condizioni",
+     "500 utenti connessi, apertura iscrizioni"
+    ],
+    [
+     "Soglia",
+     "95° percentile ≤ 3 s; massimo 8 s"
+    ],
+    [
+     "Metodo",
+     "Test di carico con 500 utenti simulati"
+    ],
+    [
+     "Priorità",
+     "Must"
+    ]
+   ],
+   "note": "Modello di qualità: ISO/IEC 25010:2023 come lista di domande (efficienza prestazionale, affidabilità, sicurezza, interazione, ...). Il percentile mostra i casi lenti che la media nasconde. Numeri inventati, da concordare."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Ruoli, audit ed errori",
+   "punti": [
+    "Matrice ruoli-funzioni con minimo privilegio",
+    "Audit: chi, che cosa, quando, esito, conservazione",
+    "Errori: validazione, regola, sistema, sicurezza",
+    "Messaggi specificati, non lasciati al caso",
+    "Disponibilità 99,5% mensile = 3,6 ore di fermo"
+   ],
+   "note": "RTO e RPO: tempo di ripristino e perdita massima di dati. Accessibilità: requisiti da EN 301 549 e linee guida AgID, versioni da verificare sul testo vigente. Trucco: per ogni funzione chiedere quante volte, quanti utenti, che cosa se si ferma, chi non deve usarla."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 6,
+   "titolo": "Interfacce, integrazioni e migrazione",
+   "sottotitolo": "Capitolo 6",
+   "note": "Tempo: 45 minuti."
+  },
+  {
+   "tipo": "punti",
+   "titolo": "Che cosa specificare di un'integrazione",
+   "punti": [
+    "Scopo e direzione: chi manda che cosa a chi",
+    "Modalità: API, file a lotti, eventi",
+    "Frequenza e volumi",
+    "Contenuto e mappatura dei campi",
+    "Errori: ritardo, assenza, risposta errata",
+    "Sicurezza e responsabilità"
+   ],
+   "note": "L'analista specifica che cosa si scambia e quando, il come tecnico lo fissa il progetto. API: scheda per operazione (OpenAPI). Idempotenza: una richiesta ripetuta non deve doppiare un addebito (approfondita nel livello avanzato). File: formato, orari, riga errata scartata o file rifiutato, riconciliazione."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Migrazione dal foglio di calcolo",
+   "testo": "Sei fasi, dalla sorgente al passaggio in produzione",
+   "passi": [
+    [
+     "Analizzare i dati sorgente (profilazione)",
+     "quanti record, quanto puliti"
+    ],
+    [
+     "Mappare i campi e le trasformazioni",
+     "dato mancante: che fare?"
+    ],
+    [
+     "Provare il caricamento in ambiente di test",
+     "confronto dei risultati"
+    ],
+    [
+     "Riconciliare conteggi e totali",
+     "più campione a mano"
+    ],
+    [
+     "Cutover e piano di ritorno",
+     "quando si spegne il vecchio"
+    ]
+   ],
+   "note": "Il criterio di successo è un requisito: tutte le iscrizioni importate o in un elenco di eccezioni; somma delle tariffe uguale al foglio entro 1 centesimo. I dati storici sono sporchi: la mappatura mostra ciò che non si può importare."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 7,
+   "titolo": "Tracciabilità e gestione dei cambiamenti",
+   "sottotitolo": "Capitolo 7",
+   "note": "Tempo: 35 minuti."
+  },
+  {
+   "tipo": "esempio",
+   "titolo": "Richiesta: terzo figlio gratis",
+   "testo": "CR-005: analisi di impatto, nuovo punto aperto bloccante",
+   "passi": [
+    [
+     "Requisiti: cambia il calcolo; nasce l'elenco casi gratuiti",
+     "nessun conflitto"
+    ],
+    [
+     "Regole: completare la tabella sconti, chiude PA-008",
+     "decorrenza dal prossimo anno"
+    ],
+    [
+     "Modello: serve l'ordine dei figli e il nucleo",
+     "PA-010 bloccante"
+    ],
+    [
+     "Test: terzo, quarto figlio, scuole diverse",
+     "nuovi casi di test"
+    ],
+    [
+     "Decidere dopo la risposta a PA-010",
+     "la decisione si registra"
+    ]
+   ],
+   "note": "Tracciabilità in avanti e all'indietro: copertura, giustificazione, impatto. Matrice semplice ma aggiornata. Baseline: versione approvata. Cinque passi: registrare, analizzare l'impatto, decidere, aggiornare, verificare. Non rispondere 'quanto ci vuole?' a caldo."
+  },
+  {
+   "tipo": "sezione",
+   "numero": 8,
+   "titolo": "Collaudo, revisione e servizi PA",
+   "sottotitolo": "Capitolo 8",
+   "note": "Tempo: 50 minuti, più la sintesi."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Valori limite per la tariffa",
+   "intestazioni": [
+    "Classe",
+    "Valori di test",
+    "Atteso"
+   ],
+   "righe": [
+    [
+     "ISEE ≤ 6.000",
+     "0; 5.999; 6.000",
+     "0,50"
+    ],
+    [
+     "6.000 < ISEE ≤ 12.000",
+     "6.001; 12.000",
+     "2,00"
+    ],
+    [
+     "12.000 < ISEE ≤ 20.000",
+     "12.001; 20.000",
+     "3,50"
+    ],
+    [
+     "ISEE > 20.000",
+     "20.001",
+     "5,00"
+    ],
+    [
+     "Non dichiarato",
+     "(vuoto)",
+     "5,00"
+    ]
+   ],
+   "note": "Partizioni di equivalenza + valori limite. Un requisito per cui non si riesce a scrivere un caso di test con risultato atteso non è verificabile. UAT: collaudo di accettazione fatto dagli utenti. Revisione: ambiguità, completezza, coerenza, verificabilità, tracciabilità, fattibilità, terminologia."
+  },
+  {
+   "tipo": "tabella",
+   "titolo": "Servizio PA: da trasformare in requisiti",
+   "intestazioni": [
+    "Tema",
+    "Che cosa implica"
+   ],
+   "righe": [
+    [
+     "SPID e CIE",
+     "Autenticazione; chi agisce per un minore"
+    ],
+    [
+     "pagoPA",
+     "Ciclo del pagamento e riconciliazione"
+    ],
+    [
+     "App IO",
+     "Promemoria e avvisi ai cittadini"
+    ],
+    [
+     "Accessibilità",
+     "Requisiti e dichiarazione di accessibilità"
+    ],
+    [
+     "GDPR",
+     "Minori, dati sulla salute, conservazione"
+    ]
+   ],
+   "note": "Mappa di domande, non parere legale: ogni riga va verificata sul testo vigente (CAD art. 64 e 64-bis; linee guida AgID sull'accessibilità; EN 301 549, versione da verificare; GDPR). Nel documento: 'da verificare' e punto aperto con responsabile."
+  },
+  {
+   "tipo": "domanda",
+   "etichetta": "Verifica",
+   "domanda": "Perché provare 6.000 e 6.001 invece di valori a caso?",
+   "opzioni": [
+    "A. Perché sono numeri tondi",
+    "B. Perché gli errori si annidano sulle soglie",
+    "C. Perché il sistema li richiede",
+    "D. Per ridurre i test a uno"
+   ],
+   "note": "Risposta: B (per esempio '<' al posto di '≤')."
+  },
+  {
+   "tipo": "sintesi",
+   "titolo": "Da ricordare",
+   "punti": [
+    "Il metodo si sceglie sul contesto; l'analisi non sparisce mai",
+    "Regole, RNF e integrazioni si specificano con soglie, tabelle ed errori",
+    "Tracciabilità e revisione rendono il cambiamento sostenibile"
+   ],
+   "prossimo": "Livello avanzato: valore, dominio, architettura, legacy, appalti e leadership",
+   "note": "Collegare al livello avanzato: obiettivi e KPI, domain-driven design, vincoli architetturali, sistemi legacy, privacy by design, capitolati, negoziazione e guida del team."
+  }
+ ]
+}
