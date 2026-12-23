@@ -157,10 +157,10 @@ Fonti reali consultate o consigliate. Le norme sono da verificare sul testo vige
 - IIBA, *A Guide to the Business Analysis Body of Knowledge (BABOK Guide)*, v3.
 - ISO/IEC/IEEE 29148:2018, *Requirements engineering*.
 - IEEE Computer Society, *SWEBOK Guide* (area Software Requirements).
-- OMG, *Unified Modeling Language (UML)* 2.5.1; OMG, *Business Process Model and Notation (BPMN)* 2.0 (ISO/IEC 19510); OMG, *Decision Model and Notation (DMN)*.
+- OMG, *Unified Modeling Language (UML)* 2.5.1; OMG, *Business Process Model and Notation (BPMN)* 2.0.2 (ISO/IEC 19510:2013 corrisponde alla versione 2.0.1); OMG, *Decision Model and Notation (DMN)*.
 - ISO/IEC 25010, modello di qualità del prodotto software (edizione da verificare).
 - K. Wiegers, J. Beatty, *Software Requirements*, 3a ed., Microsoft Press, 2013.
-- A. Cockburn, *Writing Effective Use Cases*, Addison-Wesley, 2000.
+- A. Cockburn, *Writing Effective Use Cases*, Addison-Wesley, 2001.
 - M. Cohn, *User Stories Applied*, Addison-Wesley, 2004; J. Patton, *User Story Mapping*, O'Reilly, 2014; G. Adzic, *Impact Mapping*, 2012; G. Adzic, *Specification by Example*, Manning, 2011.
 - E. Evans, *Domain-Driven Design*, Addison-Wesley, 2003; A. Brandolini, *Introducing EventStorming*.
 - D. Gause, G. Weinberg, *Exploring Requirements*, Dorset House, 1989.
@@ -174,8 +174,10 @@ Fonti reali consultate o consigliate. Le norme sono da verificare sul testo vige
 | 2-medio | completo (PDF) | completo (30 slide) | completo (discente e docente, PDF) |
 | 3-avanzato | completo (PDF) | completo (30 slide) | completo (discente e docente, PDF) |
 
-## Punti da verificare
-- Norme e linee guida citate (CAD artt. 64, 64-bis, 68, 69; D.Lgs. 36/2023 artt. 1 e 108; GDPR artt. 9, 25, 35; L. 4/2004; linee guida AgID sull'accessibilità; EN 301 549, versione) sono state controllate solo su fonti secondarie reperite online: vanno riverificate sul testo vigente prima dell'uso in un progetto reale.
-- Nomi delle caratteristiche di ISO/IEC 25010:2023 e titolo completo dell'opera di B. Minto: da verificare sulle fonti.
-- Tutti i dati del caso fil rouge (Comune di Borgovalle, tariffe, soglie, importi) sono inventati a scopo didattico.
+## Verifica delle fonti (23 dicembre 2026)
+Controllate con ricerche web e, dove accessibili, con le pagine originali. Esiti principali:
+- **Confermati**: i nove criteri di qualità del requisito di ISO/IEC/IEEE 29148:2018; INVEST (B. Wake, 2003); UML 2.5.1 (formal/17-12-05); i nove gruppi di caratteristiche di ISO/IEC 25010:2023, con usabilità diventata capacità di interazione, portabilità diventata flessibilità e sicurezza funzionale aggiunta; le relazioni tra contesti di E. Evans; STRIDE (Microsoft); strangler fig (M. Fowler, 2004); Scrum Guide 2020; le opere di Wiegers e Beatty (3ª ed., 2013), Cohn (2004), Patton (2014), Adzic (2011 e 2012), Gilb (2005), Gause e Weinberg (1989), Fisher, Ury e Patton (3ª ed., 2011), BABOK v3 (2015); EDPB Linee guida 4/2019 (versione 2.0 del 20 ottobre 2020); le tre ipotesi di DPIA obbligatoria dell'art. 35, par. 3, GDPR.
+- **Corretti nei libri**: anno di Cockburn (2001); ISO/IEC 19510:2013 corrisponde a BPMN 2.0.1, l'ultima versione OMG è la 2.0.2; art. 108 D.Lgs. 36/2023 (criterio dell'offerta economicamente più vantaggiosa con qualità/prezzo oppure solo prezzo o costo, comma 2 con i casi obbligatori; modificato dal D.Lgs. 209/2024); art. 68 CAD (sei opzioni, proprietario solo se motivato); art. 69 CAD (licenza aperta, repository pubblico); riferimenti agli artt. 5, 64 e 64-bis CAD; linee guida AgID su acquisizione e riuso (determinazione n. 115 del 9 maggio 2019); Developers Italia ha un catalogo del software riusabile (il «catalogo del riuso» AgID è stato eliminato); colori dell'event storming per punti dolenti (rosa fluo); titolo e edizioni di Minto e Fisher-Ury.
+- **Ancora da verificare dall'utente** (fonti non accessibili o solo secondarie): testi consolidati su Normattiva (le verifiche sul CAD e sul D.Lgs. 36/2023 sono su Brocardi, aggiornato ad agosto-novembre 2026); la versione di EN 301 549 richiamata dalla normativa e dalle linee guida AgID in vigore (V3.2.1 su WCAG 2.1; V4.1.1 su WCAG 2.2 pubblicata nel 2026, stato di armonizzazione non confermato, fonti commerciali); la data dell'ultima versione delle linee guida AgID sull'accessibilità; la numerazione esatta della versione di DMN e di OpenAPI; modifica del 2026 all'art. 64-bis CAD sull'accesso dei minori di almeno 14 anni (da fonte secondaria); le fonti ufficiali ISO/IEC e ANSI non erano consultabili (accesso negato).
+- I dati del caso fil rouge (Comune di Borgovalle, tariffe, soglie, importi) sono inventati a scopo didattico.
 - I libri hanno 43-46 pagine PDF complessive, comprensive di frontespizio, indice, glossario e soluzioni (la parte di testo didattico è di circa 34-38 pagine).

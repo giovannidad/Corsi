@@ -342,7 +342,7 @@ Entro 24 ore invia un breve **verbale**: ciò che hai capito, punti aperti, pros
 Un requisito dice che cosa serve; un processo mostra *in quale sequenza di attività, e da chi*, si arriva al risultato. Le parole in un documento lungo nascondono i buchi; un diagramma li mostra: un percorso senza uscita, un'attività senza responsabile, una decisione dimenticata.
 
 ## Che cos'è BPMN
-**BPMN** (Business Process Model and Notation) è la notazione standard, mantenuta dall'OMG, per disegnare i processi di lavoro. La versione corrente è la 2.0, pubblicata anche come norma ISO/IEC 19510. Un **processo** è una sequenza di attività che porta a un risultato per qualcuno. Un diagramma BPMN è leggibile da persone di business e da sviluppatori.
+**BPMN** (Business Process Model and Notation) è la notazione standard, mantenuta dall'OMG, per disegnare i processi di lavoro. L'ultima versione pubblicata dall'OMG è la 2.0.2; la norma ISO/IEC 19510:2013 ne è la pubblicazione internazionale (corrisponde alla versione 2.0.1). Un **processo** è una sequenza di attività che porta a un risultato per qualcuno. Un diagramma BPMN è leggibile da persone di business e da sviluppatori.
 
 ## Gli elementi essenziali
 
@@ -732,9 +732,9 @@ Il documento comprende **scenari di collaudo** (test case di alto livello): desc
 Chi lavora per un ente pubblico o per un fornitore della PA deve conoscere alcune regole e infrastrutture. In questo livello bastano le mappe; i dettagli sono nel livello medio e avanzato.
 
 - Il **Codice dell'Amministrazione Digitale (CAD)**, D.Lgs. 82/2005, è la legge che disciplina l'amministrazione digitale.
-- **SPID** e **CIE** sono i sistemi di identità digitale usati per accedere ai servizi online pubblici.
-- **pagoPA** è la piattaforma nazionale per i pagamenti verso la PA.
-- L'**app IO** è il canale con cui i cittadini ricevono messaggi e avvisi dagli enti.
+- **SPID** e **CIE** sono i sistemi di identità digitale usati per accedere ai servizi online pubblici (art. 64 del CAD).
+- **pagoPA** è la piattaforma nazionale per i pagamenti verso la PA (art. 5 del CAD).
+- L'**app IO** è il canale con cui i cittadini ricevono messaggi e avvisi dagli enti; è collegata al punto di accesso telematico previsto dall'art. 64-bis del CAD.
 - Il **GDPR** (Regolamento UE 2016/679) disciplina il trattamento dei dati personali, con attenzione particolare ai dati sulla salute e ai minori.
 - L'**accessibilità** dei servizi pubblici online è regolata dalla legge 4/2004 e dalle linee guida dell'AgID.
 
@@ -777,7 +777,7 @@ Prima di consegnare un documento, verifica che:
 
 **Bisogno**: necessità reale di qualcuno, espressa senza indicare la soluzione.
 
-**BPMN**: notazione standard per i processi (OMG, ISO/IEC 19510).
+**BPMN**: notazione standard per i processi (OMG; ISO/IEC 19510).
 
 **Business analysis**: analisi di obiettivi, processi e valore di un'organizzazione.
 
@@ -880,7 +880,7 @@ Prima di consegnare un documento, verifica che:
 - IIBA, *A Guide to the Business Analysis Body of Knowledge (BABOK Guide)*, versione 3.
 - ISO/IEC/IEEE 29148:2018, *Systems and software engineering – Life cycle processes – Requirements engineering*.
 - Wiegers K., Beatty J., *Software Requirements*, 3ª ed., Microsoft Press, 2013.
-- Cockburn A., *Writing Effective Use Cases*, Addison-Wesley, 2000.
+- Cockburn A., *Writing Effective Use Cases*, Addison-Wesley, 2001.
 - Cohn M., *User Stories Applied*, Addison-Wesley, 2004.
 - OMG, specifiche *Business Process Model and Notation (BPMN)* 2.0 e *Unified Modeling Language (UML)* 2.5.1, disponibili sul sito dell'OMG (omg.org).
 - Agenzia per l'Italia Digitale (AgID), linee guida e documentazione sui servizi digitali della PA (agid.gov.it); portale Developers Italia (developers.italia.it).

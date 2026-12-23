@@ -265,7 +265,7 @@
      "Chi esegue le attività"
     ]
    ],
-   "note": "BPMN 2.0 è standard OMG e ISO/IEC 19510. Regole: uscite dei gateway etichettate, ogni percorso arriva a un evento di fine, un diagramma in una pagina."
+   "note": "BPMN è standard OMG (ultima versione 2.0.2); ISO/IEC 19510:2013 ne è la pubblicazione internazionale, corrispondente alla 2.0.1. Regole: uscite dei gateway etichettate, ogni percorso arriva a un evento di fine, un diagramma in una pagina."
   },
   {
    "tipo": "esempio",

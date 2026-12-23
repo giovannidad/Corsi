@@ -66,7 +66,7 @@ Il metodo (cascata, agile, ibrido) si sceglie sul contesto: stabilità dei requi
 Un analista junior si chiede «che cosa deve fare il sistema». Un senior si chiede prima: «perché lo facciamo, e come sapremo che è servito?». Un sistema che implementa perfettamente tutti i requisiti ma non muove nessun indicatore che interessa all'organizzazione è un fallimento ben documentato. E molte richieste, appena si ricostruisce l'obiettivo, si rivelano superflue o sostituibili da soluzioni più economiche.
 
 ## Obiettivi e indicatori
-Un **obiettivo** è un risultato desiderato dell'organizzazione, non una funzione del sistema. Un buon obiettivo è specifico, misurabile, assegnato, realistico e datato (formula SMART). Per misurarlo servono **indicatori** (KPI, Key Performance Indicator) definiti con precisione:
+Un **obiettivo** è un risultato desiderato dell'organizzazione, non una funzione del sistema. Un buon obiettivo è specifico, misurabile, assegnato, realistico e datato (formula SMART; il significato esatto delle lettere varia da una fonte all'altra). Per misurarlo servono **indicatori** (KPI, Key Performance Indicator) definiti con precisione:
 
 | Elemento | Esempio |
 |---|---|
@@ -179,9 +179,11 @@ L'**event storming** (Alberto Brandolini) è un workshop per scoprire il dominio
 | Evento di dominio | Che cosa è successo? (verbo al passato: «Iscrizione approvata») | Arancione |
 | Comando | Che cosa ha causato l'evento? («Approvare iscrizione») | Blu |
 | Aggregato | Chi riceve il comando e ne garantisce le regole? («Iscrizione») | Giallo |
-| Regola o politica | «Quando succede X, allora Y» | Lilla |
+| Regola o politica | «Quando succede X, allora Y» | Lilla (viola chiaro) |
 | Sistema esterno | Chi o che cosa partecipa da fuori? | Rosa |
-| Punto dolente (*hot spot*) | Dubbio, conflitto, domanda aperta | Viola o rosso |
+| Punto dolente (*hot spot*) | Dubbio, conflitto, domanda aperta | Rosa fluo |
+
+I colori sono una convenzione e variano da un facilitatore all'altro; nel glossario dell'event storming curato dalla comunità ddd-crew, ad esempio, il termine «aggregato» è considerato superato e sostituito da «vincolo» (*constraint*), sempre su foglietto giallo pallido.
 
 La sequenza di lavoro tipica: prima si scrivono, in ordine cronologico, **tutti gli eventi** (anche in disordine); poi si ordinano; poi si cercano i punti dolenti; infine si raggruppano gli eventi in contesti e si cercano comandi, aggregati e politiche.
 
@@ -397,7 +399,7 @@ Oltre ai requisiti di ruoli e audit (livello medio), un analista senior usa un p
 Un trucco efficace per l'analisi: scrivere **casi d'abuso** accanto ai casi d'uso. Esempio: «Un genitore modifica l'identificativo nella richiesta per vedere le allergie di un alunno non suo». Da qui nasce un requisito: «Ogni richiesta di dati di un alunno è consentita solo se l'utente è genitore o delegato dell'alunno; altrimenti è negata e registrata nell'audit» (con test: tentare l'accesso a identificativi altrui).
 
 ## Accessibilità
-L'**accessibilità** è la capacità di un servizio di essere usato da persone con disabilità o limitazioni (vista, udito, movimento, cognitive) e con tecnologie assistive (lettori di schermo, navigazione da tastiera). Per i servizi digitali pubblici italiani il quadro comprende la legge 4/2004 e le linee guida dell'Agenzia per l'Italia Digitale (AgID) che fanno riferimento alla norma europea EN 301 549, la quale a sua volta rimanda alle Linee guida per l'accessibilità dei contenuti web (WCAG) del W3C. Versioni, livelli di conformità e obblighi di dichiarazione vanno verificati sui testi vigenti, perché cambiano; l'AgID tiene una pagina dedicata e le linee guida attuali.
+L'**accessibilità** è la capacità di un servizio di essere usato da persone con disabilità o limitazioni (vista, udito, movimento, cognitive) e con tecnologie assistive (lettori di schermo, navigazione da tastiera). Per i servizi digitali pubblici italiani il quadro comprende la legge 4/2004 e le linee guida dell'Agenzia per l'Italia Digitale (AgID) che fanno riferimento alla norma europea EN 301 549, la quale a sua volta rimanda alle Linee guida per l'accessibilità dei contenuti web (WCAG) del W3C. La versione 3.2.1 della EN 301 549 si basa su WCAG 2.1 (livelli A e AA); nel 2026 è stata pubblicata la versione 4.1.1, basata su WCAG 2.2. Quale versione sia richiamata dalla normativa e dalle linee guida AgID in vigore, i livelli di conformità e gli obblighi di dichiarazione vanno verificati sui testi vigenti, perché cambiano; l'AgID tiene una pagina dedicata.
 
 L'analista dovrebbe scrivere requisiti **verificabili**:
 
@@ -432,8 +434,8 @@ Per un fornitore della PA, il capitolato è il contratto: ciò che c'è scritto 
 > **Attenzione.** Il diritto dei contratti pubblici è un campo specialistico. Questo capitolo spiega come l'analista deve scrivere e valutare i requisiti, non sostituisce il responsabile unico del progetto, l'ufficio gare o il legale. Gli articoli citati vanno controllati nel testo vigente.
 
 ## Il quadro essenziale
-- Il **Codice dei contratti pubblici** (D.Lgs. 36/2023) disciplina le procedure di acquisto. Tra i principi, l'art. 1 enuncia il *principio del risultato*: l'affidamento deve perseguire il miglior risultato in modo tempestivo e con il miglior rapporto qualità/prezzo. L'art. 108 indica come criterio principale di aggiudicazione l'offerta economicamente più vantaggiosa, valutata sul miglior rapporto qualità/prezzo (la scelta del criterio e le eccezioni sono definite dal codice: da verificare nel testo vigente).
-- Il **Codice dell'Amministrazione Digitale** (D.Lgs. 82/2005) all'art. 68 impone alle amministrazioni, prima di acquisire software, una **valutazione comparativa** delle soluzioni disponibili: sviluppo su misura, riuso di soluzioni di altre PA, software libero o a codice sorgente aperto, soluzioni in cloud, software proprietario in licenza. L'art. 69 prevede che le amministrazioni titolari di software sviluppato su specifiche del committente pubblico lo rendano disponibile in riuso ad altre amministrazioni, con codice sorgente e documentazione. L'AgID ha adottato le *Linee guida sull'acquisizione e il riuso del software per la pubblica amministrazione*; il catalogo del riuso è su Developers Italia.
+- Il **Codice dei contratti pubblici** (D.Lgs. 36/2023) disciplina le procedure di acquisto. Tra i principi, l'art. 1 enuncia il *principio del risultato*: l'affidamento deve perseguire il miglior risultato in modo tempestivo e con il miglior rapporto qualità/prezzo. L'art. 108 prevede che i contratti siano aggiudicati con il criterio dell'offerta economicamente più vantaggiosa, individuata sulla base del miglior rapporto qualità/prezzo oppure, in alternativa, del solo prezzo o costo (anche del ciclo di vita); per alcune categorie di contratti, elencate nel comma 2, il criterio qualità/prezzo è obbligatorio. Il codice è stato modificato dal D.Lgs. 209/2024 (il cosiddetto correttivo) e da interventi successivi, anche sull'art. 108: il testo vigente va consultato prima di citarlo.
+- Il **Codice dell'Amministrazione Digitale** (D.Lgs. 82/2005) all'art. 68 impone alle amministrazioni, prima di acquisire software, una **valutazione comparativa** delle soluzioni disponibili: sviluppo su misura, riuso di soluzioni di altre PA, software libero o a codice sorgente aperto, soluzioni in cloud, software proprietario in licenza o una combinazione di queste; il ricorso a software proprietario richiede una motivazione. L'art. 69 prevede che le amministrazioni titolari di software sviluppato su specifiche del committente pubblico lo rilascino con licenza aperta, con il codice sorgente in un repository pubblico, a disposizione per il riuso gratuito di altre amministrazioni, salvo eccezioni (per esempio ragioni di sicurezza); gli appalti devono garantire che l'amministrazione committente detenga i diritti necessari. L'AgID ha adottato le *Linee guida sull'acquisizione e il riuso di software per le pubbliche amministrazioni* (determinazione n. 115 del 9 maggio 2019; verificare eventuali aggiornamenti); su Developers Italia è disponibile un catalogo del software riusabile sviluppato dalle PA.
 
 Per l'analista le conseguenze pratiche sono: prima di scrivere requisiti per sviluppare «su misura», chiedersi se esista una soluzione riusabile (e documentarlo); scrivere i requisiti in modo **neutrale rispetto alla tecnologia**; preparare la documentazione in modo che possa essere resa disponibile al riuso.
 
@@ -544,7 +546,7 @@ Una **mappa delle assunzioni** ordina le assunzioni per impatto se sbagliate e p
 ## Parlare al management
 I dirigenti hanno poco tempo e decidono sulla base di rischi, costi e tempi. Una comunicazione efficace:
 
-1. **Parte dalla conclusione** («Chiedo la decisione su X entro il giorno Y») e poi dà le ragioni (principio della piramide, reso noto da Barbara Minto).
+1. **Parte dalla conclusione** («Chiedo la decisione su X entro il giorno Y») e poi dà le ragioni (il «principio della piramide» di Barbara Minto).
 2. **Mostra le opzioni**, con costi, rischi e una raccomandazione motivata.
 3. **Distingue fatti, assunzioni e opinioni.**
 4. **Quantifica** quando può, e dichiara l'incertezza quando non può.
@@ -774,12 +776,12 @@ Per strutturare lo sviluppo esistono riferimenti e certificazioni, utili ma non 
 # Per approfondire
 
 - IIBA, *A Guide to the Business Analysis Body of Knowledge (BABOK Guide)*, versione 3.
-- Adzic G., *Impact Mapping*, 2012; Patton J., *User Story Mapping*, O'Reilly, 2014.
+- Adzic G., *Impact Mapping*, Provoking Thoughts, 2012; Patton J., *User Story Mapping*, O'Reilly, 2014.
 - Evans E., *Domain-Driven Design*, Addison-Wesley, 2003; Brandolini A., *Introducing EventStorming*.
 - Fowler M., articolo «StranglerFigApplication» (martinfowler.com).
-- Fisher R., Ury W., *Getting to Yes*, Penguin; Minto B., *The Pyramid Principle* (titolo completo ed edizione da verificare).
+- Fisher R., Ury W., Patton B., *Getting to Yes*, Penguin, 3ª ed., 2011 (prima edizione 1981); Minto B., *The Minto Pyramid Principle: Logic in Writing, Thinking and Problem Solving* (l'opera è pubblicata in edizioni con titoli leggermente diversi, tra cui *The Pyramid Principle*).
 - Wiegers K., Beatty J., *Software Requirements*, 3ª ed., Microsoft Press, 2013.
 - ISO/IEC/IEEE 29148:2018; ISO/IEC 25010:2023.
 - Linee guida EDPB 4/2019 su protezione dei dati fin dalla progettazione e per impostazione predefinita; Gruppo di lavoro «Articolo 29», Linee guida sulla DPIA (WP 248).
-- AgID, *Linee guida sull'acquisizione e il riuso del software per la pubblica amministrazione*; Linee guida sull'accessibilità degli strumenti informatici; Developers Italia (developers.italia.it).
+- AgID, *Linee guida sull'acquisizione e il riuso di software per le pubbliche amministrazioni* (determinazione n. 115 del 9 maggio 2019); Linee guida sull'accessibilità degli strumenti informatici; Developers Italia (developers.italia.it).
 - Testi vigenti del D.Lgs. 82/2005 (CAD), del D.Lgs. 36/2023, del Regolamento (UE) 2016/679 e della legge 4/2004, su Normattiva ed EUR-Lex.

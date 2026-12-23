@@ -157,7 +157,7 @@
     "Trovare comandi, aggregati e politiche",
     "Raggruppare in contesti"
    ],
-   "note": "Brandolini. Colori abituali: eventi arancioni, comandi blu, aggregati gialli, politiche lilla, sistemi esterni rosa, punti dolenti viola o rossi. Il valore non sono i foglietti ma i conflitti di significato e le regole nascoste. Controesempio: un'applicazione con dati e regole semplici non ne ha bisogno."
+   "note": "Brandolini. Colori abituali: eventi arancioni, comandi blu, aggregati gialli, politiche lilla, sistemi rosa, punti dolenti rosa fluo (le convenzioni variano; nel glossario ddd-crew 'aggregato' è un termine superato, sostituito da 'vincolo'). Il valore non sono i foglietti ma i conflitti di significato e le regole nascoste. Controesempio: un'applicazione con dati e regole semplici non ne ha bisogno."
   },
   {
    "tipo": "sezione",
@@ -324,7 +324,7 @@
     "Casi d'abuso accanto ai casi d'uso",
     "Ogni abuso genera un requisito e un test"
    ],
-   "note": "Esempio: un genitore cambia l'identificativo nella richiesta per vedere le allergie di un alunno non suo; requisito: accesso solo a genitore o delegato, altrimenti negato e registrato. Accessibilità: requisiti verificabili (tastiera, etichette, messaggi di errore); i controlli automatici non bastano. L. 4/2004, linee guida AgID, EN 301 549: versioni da verificare."
+   "note": "Esempio: un genitore cambia l'identificativo nella richiesta per vedere le allergie di un alunno non suo; requisito: accesso solo a genitore o delegato, altrimenti negato e registrato. Accessibilità: requisiti verificabili (tastiera, etichette, messaggi di errore); i controlli automatici non bastano. L. 4/2004, linee guida AgID, EN 301 549 (V3.2.1 su WCAG 2.1; V4.1.1 su WCAG 2.2 pubblicata nel 2026): versione richiamata da verificare."
   },
   {
    "tipo": "sezione",
@@ -370,12 +370,12 @@
    "titolo": "Il quadro normativo, da verificare",
    "punti": [
     "CAD art. 68: valutazione comparativa del software",
-    "CAD art. 69: riuso con codice e documentazione",
+    "CAD art. 69: riuso con licenza aperta",
     "D.Lgs. 36/2023 art. 1: principio del risultato",
     "D.Lgs. 36/2023 art. 108: offerta economicamente più vantaggiosa",
     "Finanziamenti (PNRR): scadenze e rendicontazione"
    ],
-   "note": "Fonti consultate: testo del CAD e linee guida AgID sull'acquisizione e il riuso del software; Codice dei contratti pubblici. Tutto va ricontrollato nei testi vigenti prima di citarlo in un documento reale. Catalogo del riuso su Developers Italia."
+   "note": "Fonti consultate: testo del CAD e linee guida AgID sull'acquisizione e il riuso del software; Codice dei contratti pubblici. Tutto va ricontrollato nei testi vigenti prima di citarlo in un documento reale. Linee guida AgID su acquisizione e riuso: determinazione n. 115 del 9 maggio 2019. Catalogo del software riusabile su Developers Italia. Codice appalti modificato dal D.Lgs. 209/2024: testo vigente da consultare."
   },
   {
    "tipo": "sezione",

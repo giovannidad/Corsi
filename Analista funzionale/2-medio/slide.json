@@ -520,7 +520,7 @@
      "Minori, dati sulla salute, conservazione"
     ]
    ],
-   "note": "Mappa di domande, non parere legale: ogni riga va verificata sul testo vigente (CAD art. 64 e 64-bis; linee guida AgID sull'accessibilità; EN 301 549, versione da verificare; GDPR). Nel documento: 'da verificare' e punto aperto con responsabile."
+   "note": "Mappa di domande, non parere legale: ogni riga va verificata sul testo vigente (CAD artt. 5, 64 e 64-bis; linee guida AgID sull'accessibilità; EN 301 549: V3.2.1 su WCAG 2.1, V4.1.1 su WCAG 2.2 pubblicata nel 2026, versione richiamata da verificare; GDPR). Nel documento: 'da verificare' e punto aperto con responsabile."
   },
   {
    "tipo": "domanda",

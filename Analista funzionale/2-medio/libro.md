@@ -378,7 +378,7 @@ Nel documento di analisi le regole stanno in una sezione dedicata, numerate e co
 Un servizio che funziona ma è lento nel giorno di apertura delle iscrizioni, o che mostra i dati di un bambino a un altro genitore, è fallito, anche se tutte le funzioni sono presenti. I requisiti non funzionali (RNF) sono la parte dell'analisi più spesso dimenticata e più costosa da rimediare dopo.
 
 ## Un modello di qualità come lista di controllo
-Per non dimenticare nulla si usa un modello di qualità del software. Il più noto è la famiglia **ISO/IEC 25010**, che nell'edizione del 2023 organizza la qualità del prodotto in nove caratteristiche (i nomi sono quelli dell'edizione 2023, da verificare sul testo della norma; tra parentesi i nomi dell'edizione 2011 dove cambiati):
+Per non dimenticare nulla si usa un modello di qualità del software. Il più noto è la famiglia **ISO/IEC 25010**, che nell'edizione del 2023 organizza la qualità del prodotto in nove caratteristiche (nomi tradotti in italiano da noi; rispetto all'edizione 2011 la «usabilità» diventa «capacità di interazione» e la «portabilità» diventa «flessibilità», ed è aggiunta la «sicurezza funzionale», in inglese *safety*; il modello della «qualità in uso» è stato spostato in un'altra norma, la ISO/IEC 25019):
 
 | Caratteristica | Che cosa chiede al sistema |
 |---|---|
@@ -411,7 +411,7 @@ Il **95° percentile** significa che il 95% delle richieste è più veloce della
 - **Disponibilità**: «Il servizio deve essere disponibile il 99,5% del tempo, misurato su base mensile, escluse le manutenzioni programmate comunicate con 5 giorni di anticipo.» Il 99,5% su un mese di 30 giorni (720 ore) tollera 0,5% × 720 = 3,6 ore di fermo: va dichiarato, e verificato che sia accettabile nei giorni critici.
 - **Recuperabilità**: «In caso di guasto, il servizio deve essere ripristinato entro 4 ore (RTO) e la perdita di dati non deve superare 1 ora (RPO).» RTO e RPO sono due misure classiche: tempo di ripristino e perdita massima di dati.
 - **Usabilità**: «Almeno 4 genitori su 5 devono completare l'iscrizione senza assistenza, al primo tentativo, in meno di 10 minuti» (prova con prototipo).
-- **Accessibilità**: il servizio deve essere accessibile secondo i requisiti applicabili ai servizi pubblici (norma europea EN 301 549 e linee guida AgID, versioni e livelli da verificare sul testo vigente). Verifica: audit di accessibilità e prove con tecnologie assistive.
+- **Accessibilità**: il servizio deve essere accessibile secondo i requisiti applicabili ai servizi pubblici (norma europea EN 301 549 e linee guida AgID; versioni e livelli da verificare, vedi capitolo 8). Verifica: audit di accessibilità e prove con tecnologie assistive.
 
 ## Ruoli e permessi
 Chi può fare che cosa è un requisito, e va specificato con una **matrice ruoli-funzioni**.
@@ -709,11 +709,11 @@ Applichiamo ciò che abbiamo visto a Borgovalle, che è un servizio pubblico. Al
 | Tema | Che cosa implica per l'analisi | Da verificare |
 |---|---|---|
 | Identità digitale | Accesso con SPID e CIE: requisito di autenticazione e di profilo (chi può agire per un minore?) | Art. 64 CAD e regole di AgID per l'accesso ai servizi |
-| Pagamenti | Pagamenti verso l'ente tramite pagoPA: requisiti sul ciclo di vita del pagamento (creazione, esito, ricevuta, riconciliazione) | Specifiche tecniche pagoPA; CAD |
-| Comunicazioni | Messaggi al cittadino sull'app IO (per esempio promemoria e avvisi di scadenza) | Art. 64-bis CAD; documentazione dell'app IO |
-| Accessibilità | Requisiti di accessibilità e dichiarazione di accessibilità del servizio | L. 4/2004; Linee guida AgID sull'accessibilità; EN 301 549 (versione) |
+| Pagamenti | Pagamenti verso l'ente tramite pagoPA: requisiti sul ciclo di vita del pagamento (creazione, esito, ricevuta, riconciliazione) | Art. 5 CAD; linee guida AgID sui pagamenti; specifiche tecniche pagoPA |
+| Comunicazioni | Messaggi al cittadino sull'app IO (per esempio promemoria e avvisi di scadenza) | Art. 64-bis CAD (punto di accesso telematico); documentazione dell'app IO |
+| Accessibilità | Requisiti di accessibilità e dichiarazione di accessibilità del servizio | L. 4/2004 (art. 11: linee guida AgID); EN 301 549 (la versione 3.2.1 si basa su WCAG 2.1 livelli A e AA; nel 2026 è stata pubblicata la versione 4.1.1, basata su WCAG 2.2: quale sia richiamata dalla normativa e dalle linee guida AgID in vigore va verificato) |
 | Privacy | Base giuridica, informativa, dati dei minori e dati sulla salute (allergie), conservazione, ruoli (titolare e responsabile del trattamento) | GDPR; indicazioni del responsabile della protezione dei dati dell'ente |
-| Riuso e standard | Uso di componenti e piattaforme già esistenti prima di sviluppare ex novo | CAD (riuso del software); Developers Italia |
+| Riuso e standard | Uso di componenti e piattaforme già esistenti prima di sviluppare ex novo | CAD artt. 68 e 69; Linee guida AgID sull'acquisizione e il riuso del software (determinazione n. 115 del 9 maggio 2019: verificare aggiornamenti); catalogo software di Developers Italia |
 
 > **Attenzione.** Questa tabella è una mappa di domande, non un parere legale. Ogni riga va verificata nel testo vigente e, per le questioni di diritto, con chi ne risponde nell'ente (segretario, responsabile per la transizione al digitale, responsabile della protezione dei dati). In un documento di analisi si scrive «da verificare: …» e si apre un punto aperto con responsabile.
 
@@ -841,7 +841,7 @@ Applichiamo ciò che abbiamo visto a Borgovalle, che è un servizio pubblico. Al
 - Schwaber K., Sutherland J., *The Scrum Guide* (scrumguides.org).
 - Patton J., *User Story Mapping*, O'Reilly, 2014.
 - Adzic G., *Specification by Example*, Manning, 2011.
-- Gilb T., *Competitive Engineering*, Butterworth-Heinemann, 2005.
+- Gilb T., *Competitive Engineering*, Elsevier Butterworth-Heinemann, 2005.
 - Wiegers K., Beatty J., *Software Requirements*, 3ª ed., Microsoft Press, 2013.
 - OMG, specifiche *BPMN* 2.0, *UML* 2.5.1 e *DMN* (omg.org); *OpenAPI Specification* (spec.openapis.org).
 - AgID, Linee guida sull'accessibilità degli strumenti informatici e pagina sull'accessibilità e usabilità (agid.gov.it); Developers Italia (developers.italia.it).
